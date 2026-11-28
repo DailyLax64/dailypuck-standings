@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:01:18.944686+00:00",
+  "updated_at": "2026-11-28T17:20:18.789552+00:00",
   "total_season_games": 946,
   "games": [
     {
@@ -7879,17 +7879,6 @@
       "location": "Waterford"
     },
     {
-      "game_code": "U14AA-RS-020",
-      "cohort": "U14 AA",
-      "league": "York-Simcoe",
-      "date": "2026-11-26",
-      "time": "20:15",
-      "status": "played",
-      "home": "Collingwood Jr. Blues 14 AA",
-      "visitor": "Markham Waxers U14 AA",
-      "location": "Eddie Bush Arena"
-    },
-    {
       "game_code": "U14AA-012",
       "cohort": "U14 AA",
       "league": "Lakeshore",
@@ -9714,6 +9703,17 @@
       "home": "CLARINGTON AA U14",
       "visitor": "OSHAWA AA U14",
       "location": "Rickard (Toyota)"
+    },
+    {
+      "game_code": "U14AA-RS-020",
+      "cohort": "U14 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-13",
+      "time": "20:15",
+      "status": "scheduled",
+      "home": "Collingwood Jr. Blues 14 AA",
+      "visitor": "Markham Waxers U14 AA",
+      "location": "Central Park Arena"
     },
     {
       "game_code": "U14AA-RS-118",
