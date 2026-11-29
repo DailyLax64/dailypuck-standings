@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:01:09.414858+00:00",
+  "generated_at": "2026-11-29T17:24:42.292619+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -4692,6 +4692,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3214702",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 5, 2026",
+      "time": "5:45 PM",
+      "status": "scheduled",
+      "location": "Waterford (Waterford)",
+      "home_id": "537289",
+      "home_name": "Norfolk Knights",
+      "home_goals": null,
+      "visitor_id": "534725",
+      "visitor_name": "Flamborough Sabres",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3214751",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 5, 2026",
+      "time": "6:30 PM",
+      "status": "scheduled",
+      "location": "S-H SEC (Sportsplex) (1)",
+      "home_id": "534743",
+      "home_name": "Garden City Minor Falcons",
+      "home_goals": null,
+      "visitor_id": "534747",
+      "visitor_name": "Burlington Eagles",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -7377,6 +7409,22 @@
       "home_goals": null,
       "visitor_id": "534100",
       "visitor_name": "Newmarket Renegades U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3214717",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 5, 2026",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Milliken Mills (Milliken Mills)",
+      "home_id": "534182",
+      "home_name": "Markham Waxers U14 AA",
+      "home_goals": null,
+      "visitor_id": "534148",
+      "visitor_name": "Upper York Admirals U14 AA",
       "visitor_goals": null
     },
     {
