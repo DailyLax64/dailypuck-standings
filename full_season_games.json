@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:01:19.413082+00:00",
+  "updated_at": "2026-11-30T21:55:56.884088+00:00",
   "total_season_games": 946,
   "games": [
     {
@@ -8917,7 +8917,7 @@
       "cohort": "U14 AA",
       "league": "Tri-County",
       "date": "2026-12-19",
-      "time": "17:00",
+      "time": "16:30",
       "status": "scheduled",
       "home": "West Niagara Flying Aces",
       "visitor": "Burlington Eagles",
@@ -9760,17 +9760,6 @@
       "location": "INVISTA (CUPE)"
     },
     {
-      "game_code": "U14AA-RS-062",
-      "cohort": "U14 AA",
-      "league": "York-Simcoe",
-      "date": "2027-01-17",
-      "time": "12:00",
-      "status": "scheduled",
-      "home": "TNT Tornados U14 AA",
-      "visitor": "Stouffville Clippers U14 AA",
-      "location": "Alliston NTRC (1)"
-    },
-    {
       "game_code": "U14AA-051",
       "cohort": "U14 AA",
       "league": "Lakeshore",
@@ -10385,6 +10374,17 @@
       "home": "Upper York Admirals U14 AA",
       "visitor": "King Rebellion U14 AA",
       "location": "Georgina Sutton"
+    },
+    {
+      "game_code": "U14AA-RS-062",
+      "cohort": "U14 AA",
+      "league": "York-Simcoe",
+      "date": "2027-02-06",
+      "time": "13:30",
+      "status": "scheduled",
+      "home": "TNT Tornados U14 AA",
+      "visitor": "Stouffville Clippers U14 AA",
+      "location": "Alliston NTRC (1)"
     },
     {
       "game_code": "U14AA-RS-094",
