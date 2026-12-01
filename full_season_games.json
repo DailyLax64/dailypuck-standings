@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:01:18.684263+00:00",
+  "updated_at": "2026-12-01T09:01:08.729818+00:00",
   "total_season_games": 946,
   "games": [
     {
@@ -2802,7 +2802,7 @@
       "league": "Tri-County",
       "date": "2026-11-30",
       "time": "18:30",
-      "status": "scheduled",
+      "status": "played",
       "home": "Milton Winterhawks",
       "visitor": "Halton Hills Thunder",
       "location": "Milton Sports Centre - Rink D"
@@ -2813,7 +2813,7 @@
       "league": "Tri-County",
       "date": "2026-11-30",
       "time": "18:45",
-      "status": "scheduled",
+      "status": "played",
       "home": "Hamilton Steel",
       "visitor": "Niagara Falls Canucks",
       "location": "Parkdale"
@@ -2824,7 +2824,7 @@
       "league": "Tri-County",
       "date": "2026-11-30",
       "time": "19:00",
-      "status": "scheduled",
+      "status": "played",
       "home": "Garden City Minor Falcons",
       "visitor": "Glancaster Bombers",
       "location": "Seymour-Hannah (1)"
@@ -4238,6 +4238,17 @@
       "location": "Centennial"
     },
     {
+      "game_code": "U11AA-173",
+      "cohort": "U11 AA",
+      "league": "Tri-County",
+      "date": "2027-01-06",
+      "time": "18:30",
+      "status": "scheduled",
+      "home": "Centre Wellington Fusion",
+      "visitor": "Guelph Gryphons",
+      "location": "Jefferson Elora Community Centre"
+    },
+    {
       "game_code": "U11AA-96",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -4247,17 +4258,6 @@
       "home": "Halton Hills Thunder",
       "visitor": "Niagara Falls Canucks",
       "location": "Acton (Townsley)"
-    },
-    {
-      "game_code": "U11AA-173",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2027-01-06",
-      "time": "18:35",
-      "status": "scheduled",
-      "home": "Centre Wellington Fusion",
-      "visitor": "Guelph Gryphons",
-      "location": "Jefferson Elora Community Centre"
     },
     {
       "game_code": "U11AA-106",
@@ -8082,7 +8082,7 @@
       "league": "Lakeshore",
       "date": "2026-11-30",
       "time": "20:00",
-      "status": "scheduled",
+      "status": "played",
       "home": "QUINTE WEST AA U14",
       "visitor": "WHITBY AA U14",
       "location": "Duncan McDonald (1)"
