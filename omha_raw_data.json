@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:01:20.136744+00:00",
+  "generated_at": "2026-12-03T10:58:07.251562+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -10401,6 +10401,38 @@
       "home_goals": null,
       "visitor_id": "534562",
       "visitor_name": "QUINTE WEST AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3224634",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U11 AA",
+      "date": "Dec 9, 2026",
+      "time": "6:15 PM",
+      "status": "scheduled",
+      "location": "Rickard (Toyota)",
+      "home_id": "534494",
+      "home_name": "CLARINGTON AA U11",
+      "home_goals": null,
+      "visitor_id": "534499",
+      "visitor_name": "WHITBY AA U11",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3224635",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 9, 2026",
+      "time": "8:15 PM",
+      "status": "scheduled",
+      "location": "Miskin Law CC (South)",
+      "home_id": "534523",
+      "home_name": "PETERBOROUGH AA U14",
+      "home_goals": null,
+      "visitor_id": "534528",
+      "visitor_name": "WHITBY AA U14",
       "visitor_goals": null
     }
   ]
