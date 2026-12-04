@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:01:33.567667+00:00",
+  "generated_at": "2026-12-04T17:41:39.040081+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5012,6 +5012,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3225891",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 10, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Waterford (Waterford)",
+      "home_id": "537296",
+      "home_name": "Norfolk Knights",
+      "home_goals": null,
+      "visitor_id": "534709",
+      "visitor_name": "Milton Winterhawks",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -7908,6 +7924,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3225887",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Dec 10, 2026",
+      "time": "6:30 PM",
+      "status": "scheduled",
+      "location": "Magna (Scotiabank)",
+      "home_id": "534121",
+      "home_name": "Newmarket Renegades U11 AA",
+      "home_goals": null,
+      "visitor_id": "534175",
+      "visitor_name": "Collingwood Jr. Blues 11 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3225888",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Dec 10, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Aurora CC (1 - Ford)",
+      "home_id": "534090",
+      "home_name": "Aurora Tigers U11 AA",
+      "home_goals": null,
+      "visitor_id": "534122",
+      "visitor_name": "Barrie Colts U11 AA",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032658",
       "league": "Lakeshore",
       "league_id": "15493",
@@ -10433,6 +10481,22 @@
       "home_goals": null,
       "visitor_id": "534528",
       "visitor_name": "WHITBY AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3225860",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 10, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Jack Burger (Jack Burger)",
+      "home_id": "534522",
+      "home_name": "NORTHUMBERLAND AA U14",
+      "home_goals": null,
+      "visitor_id": "534523",
+      "visitor_name": "PETERBOROUGH AA U14",
       "visitor_goals": null
     }
   ]
