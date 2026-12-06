@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:01:13.685259+00:00",
+  "generated_at": "2026-12-06T17:38:38.037237+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5124,6 +5124,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3230557",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 12, 2026",
+      "time": "6:05 PM",
+      "status": "scheduled",
+      "location": "Appleby (1)",
+      "home_id": "534784",
+      "home_name": "Burlington Eagles",
+      "home_goals": null,
+      "visitor_id": "534726",
+      "visitor_name": "Oakville Rangers",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8132,6 +8148,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3230543",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 12, 2026",
+      "time": "6:30 PM",
+      "status": "scheduled",
+      "location": "Magna (Scotiabank)",
+      "home_id": "534100",
+      "home_name": "Newmarket Renegades U14 AA",
+      "home_goals": null,
+      "visitor_id": "534151",
+      "visitor_name": "King Rebellion U14 AA",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032658",
       "league": "Lakeshore",
       "league_id": "15493",
@@ -10785,6 +10817,22 @@
       "home_goals": null,
       "visitor_id": "534522",
       "visitor_name": "NORTHUMBERLAND AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3230541",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 12, 2026",
+      "time": "6:35 PM",
+      "status": "scheduled",
+      "location": "IPSC (3)",
+      "home_id": "534528",
+      "home_name": "WHITBY AA U14",
+      "home_goals": null,
+      "visitor_id": "534524",
+      "visitor_name": "OSHAWA AA U14",
       "visitor_goals": null
     }
   ]
