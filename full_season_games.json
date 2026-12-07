@@ -1,29 +1,7 @@
 {
-  "updated_at": "2026-12-06T21:10:18.529960+00:00",
-  "total_season_games": 901,
+  "updated_at": "2026-12-07T04:01:28.774152+00:00",
+  "total_season_games": 896,
   "games": [
-    {
-      "game_code": "U11AA-RS-04",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-06",
-      "time": "18:00",
-      "status": "played",
-      "home": "Richmond Hill Jaguars U11 AA",
-      "visitor": "Orangeville Flyer U11 AA",
-      "location": "Elvis Stojko"
-    },
-    {
-      "game_code": "U11AA-178",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-06",
-      "time": "18:15",
-      "status": "played",
-      "home": "Burlington Eagles",
-      "visitor": "Stoney Creek Warriors",
-      "location": "Central"
-    },
     {
       "game_code": "U11AA-126",
       "cohort": "U11 AA",
@@ -3743,6 +3721,17 @@
       "location": "Parkdale"
     },
     {
+      "game_code": "U11AA-32",
+      "cohort": "U11 AA",
+      "league": "Tri-County",
+      "date": "2027-01-02",
+      "time": "15:25",
+      "status": "scheduled",
+      "home": "Glancaster Bombers",
+      "visitor": "Halton Hills Thunder",
+      "location": "Morgan Firestone Arena (A Pad)"
+    },
+    {
       "game_code": "U11AA-6",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -3752,17 +3741,6 @@
       "home": "Stoney Creek Warriors",
       "visitor": "Centre Wellington Fusion",
       "location": "Valley Park arena"
-    },
-    {
-      "game_code": "U11AA-32",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2027-01-02",
-      "time": "16:25",
-      "status": "scheduled",
-      "home": "Glancaster Bombers",
-      "visitor": "Halton Hills Thunder",
-      "location": "Morgan Firestone Arena (A Pad)"
     },
     {
       "game_code": "U11AA-116",
@@ -5050,39 +5028,6 @@
       "home": "Barrie Colts U11 AA",
       "visitor": "Collingwood Jr. Blues 11 AA",
       "location": "Peggy Hill (Arena 2)"
-    },
-    {
-      "game_code": "U14AA-54",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-06",
-      "time": "19:00",
-      "status": "played",
-      "home": "Niagara Falls Canucks",
-      "visitor": "Garden City Minor Falcons",
-      "location": "Gale (4 - Centennial)"
-    },
-    {
-      "game_code": "U14AA-67",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-06",
-      "time": "19:30",
-      "status": "played",
-      "home": "Burlington Eagles",
-      "visitor": "Norfolk Knights",
-      "location": "Appleby (1)"
-    },
-    {
-      "game_code": "U14AA-25",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-06",
-      "time": "19:30",
-      "status": "played",
-      "home": "Flamborough Sabres",
-      "visitor": "Milton Winterhawks",
-      "location": "Harry Howell (B)"
     },
     {
       "game_code": "U14AA-5",
