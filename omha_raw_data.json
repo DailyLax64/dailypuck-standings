@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:01:22.666609+00:00",
+  "generated_at": "2026-12-07T22:27:08.442710+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5204,6 +5204,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3232593",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 13, 2026",
+      "time": "7:25 PM",
+      "status": "scheduled",
+      "location": "Appleby (1)",
+      "home_id": "534747",
+      "home_name": "Burlington Eagles",
+      "home_goals": null,
+      "visitor_id": "534709",
+      "visitor_name": "Milton Winterhawks",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3232594",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 13, 2026",
+      "time": "7:55 PM",
+      "status": "scheduled",
+      "location": "Morgan (A)",
+      "home_id": "534746",
+      "home_name": "Glancaster Bombers",
+      "home_goals": null,
+      "visitor_id": "537296",
+      "visitor_name": "Norfolk Knights",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8276,6 +8308,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3232623",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Dec 13, 2026",
+      "time": "6:00 PM",
+      "status": "scheduled",
+      "location": "Innisfil Rec (Red)",
+      "home_id": "534137",
+      "home_name": "South Simcoe Storm U11 AA",
+      "home_goals": null,
+      "visitor_id": "534175",
+      "visitor_name": "Collingwood Jr. Blues 11 AA",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032658",
       "league": "Lakeshore",
       "league_id": "15493",
@@ -11025,6 +11073,38 @@
       "home_goals": null,
       "visitor_id": "534521",
       "visitor_name": "KINGSTON AREA AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3232554",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U11 AA",
+      "date": "Dec 13, 2026",
+      "time": "6:15 PM",
+      "status": "scheduled",
+      "location": "Scugog (2)",
+      "home_id": "534498",
+      "home_name": "NORTH DURHAM AA U11",
+      "home_goals": null,
+      "visitor_id": "534499",
+      "visitor_name": "WHITBY AA U11",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3232531",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 13, 2026",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "CCC (Bowl)",
+      "home_id": "534522",
+      "home_name": "NORTHUMBERLAND AA U14",
+      "home_goals": null,
+      "visitor_id": "534528",
+      "visitor_name": "WHITBY AA U14",
       "visitor_goals": null
     }
   ]
