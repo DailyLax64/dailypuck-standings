@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:01:47.896092+00:00",
+  "generated_at": "2026-12-08T21:07:23.656362+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5236,6 +5236,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3233715",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 14, 2026",
+      "time": "6:15 PM",
+      "status": "scheduled",
+      "location": "WERC (2)",
+      "home_id": "537298",
+      "home_name": "Guelph Gryphons",
+      "home_goals": null,
+      "visitor_id": "534743",
+      "visitor_name": "Garden City Minor Falcons",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3233704",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 14, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Gale (2 - Lifetime)",
+      "home_id": "534795",
+      "home_name": "Niagara Falls Canucks",
+      "home_goals": null,
+      "visitor_id": "534787",
+      "visitor_name": "Hamilton Steel",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8321,6 +8353,22 @@
       "home_goals": null,
       "visitor_id": "534175",
       "visitor_name": "Collingwood Jr. Blues 11 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3233660",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 14, 2026",
+      "time": "6:00 PM",
+      "status": "scheduled",
+      "location": "Aurora Rec Complex (Toyota)",
+      "home_id": "534102",
+      "home_name": "Aurora Tigers U14 AA",
+      "home_goals": null,
+      "visitor_id": "534101",
+      "visitor_name": "Stouffville Clippers U14 AA",
       "visitor_goals": null
     },
     {

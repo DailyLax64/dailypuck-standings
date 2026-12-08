@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:01:36.769947+00:00",
+  "updated_at": "2026-12-08T21:07:14.319538+00:00",
   "total_season_games": 891,
   "games": [
     {
@@ -4139,17 +4139,6 @@
       "location": "Darlington"
     },
     {
-      "game_code": "U11AA-174",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2027-01-10",
-      "time": "15:45",
-      "status": "scheduled",
-      "home": "West Niagara Flying Aces",
-      "visitor": "Halton Hills Thunder",
-      "location": "Fleming Memorial Arena"
-    },
-    {
       "game_code": "U11AA-119",
       "cohort": "U11 AA",
       "league": "Lakeshore",
@@ -4159,6 +4148,17 @@
       "home": "QUINTE WEST AA U11",
       "visitor": "OSHAWA AA U11",
       "location": "McMullen-Frankford"
+    },
+    {
+      "game_code": "U11AA-174",
+      "cohort": "U11 AA",
+      "league": "Tri-County",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "status": "scheduled",
+      "home": "West Niagara Flying Aces",
+      "visitor": "Halton Hills Thunder",
+      "location": "Fleming Memorial Arena"
     },
     {
       "game_code": "U11AA-065",
@@ -9001,17 +9001,6 @@
       "location": "Zancor (CDS Pad)"
     },
     {
-      "game_code": "U14AA-98",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2027-01-10",
-      "time": "17:00",
-      "status": "scheduled",
-      "home": "West Niagara Flying Aces",
-      "visitor": "Milton Winterhawks",
-      "location": "Fleming"
-    },
-    {
       "game_code": "U14AA-17",
       "cohort": "U14 AA",
       "league": "Tri-County",
@@ -9021,6 +9010,17 @@
       "home": "Burlington Eagles",
       "visitor": "Hamilton Steel",
       "location": "Appleby (2)"
+    },
+    {
+      "game_code": "U14AA-98",
+      "cohort": "U14 AA",
+      "league": "Tri-County",
+      "date": "2027-01-10",
+      "time": "18:15",
+      "status": "scheduled",
+      "home": "West Niagara Flying Aces",
+      "visitor": "Milton Winterhawks",
+      "location": "Fleming"
     },
     {
       "game_code": "U14AA-069",
@@ -9196,7 +9196,7 @@
       "status": "scheduled",
       "home": "Guelph Gryphons",
       "visitor": "Halton Hills Thunder",
-      "location": "South End Recreation Centre (2)"
+      "location": "South End Community Centre (2)"
     },
     {
       "game_code": "U14AA-RS-127",
