@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:01:47.021237+00:00",
+  "generated_at": "2026-12-08T09:02:06.900051+00:00",
   "simulations_count": 25000,
   "results": {
     "U11 AA": {
@@ -18,12 +18,12 @@
           "proj_pts_avg": 40.3,
           "proj_finish": 1.3,
           "prob_1st_pct": 82.2,
-          "prob_top2_pct": 94.5,
-          "prob_top4_pct": 99.3,
+          "prob_top2_pct": 94.3,
+          "prob_top4_pct": 99.4,
           "pool_probs": {
-            "Group A": 82.4,
-            "Group B": 12.7,
-            "Group C": 4.9
+            "Group A": 82.3,
+            "Group B": 12.6,
+            "Group C": 5.1
           },
           "completed_games": [
             {
@@ -261,13 +261,13 @@
           "current_t": 2,
           "proj_pts_avg": 34.9,
           "proj_finish": 3.5,
-          "prob_1st_pct": 6.3,
+          "prob_1st_pct": 5.9,
           "prob_top2_pct": 34.9,
           "prob_top4_pct": 74.0,
           "pool_probs": {
-            "Group A": 14.9,
-            "Group B": 42.1,
-            "Group C": 43.0
+            "Group A": 14.3,
+            "Group B": 43.0,
+            "Group C": 42.7
           },
           "completed_games": [
             {
@@ -501,13 +501,13 @@
           "current_t": 1,
           "proj_pts_avg": 34.0,
           "proj_finish": 3.9,
-          "prob_1st_pct": 5.8,
+          "prob_1st_pct": 6.1,
           "prob_top2_pct": 29.0,
           "prob_top4_pct": 64.6,
           "pool_probs": {
-            "Group A": 16.8,
-            "Group B": 41.2,
-            "Group C": 42.0
+            "Group A": 17.1,
+            "Group B": 41.0,
+            "Group C": 41.8
           },
           "completed_games": [
             {
@@ -735,13 +735,13 @@
           "current_t": 5,
           "proj_pts_avg": 33.7,
           "proj_finish": 4.1,
-          "prob_1st_pct": 3.0,
+          "prob_1st_pct": 3.1,
           "prob_top2_pct": 19.5,
-          "prob_top4_pct": 61.3,
+          "prob_top4_pct": 61.4,
           "pool_probs": {
             "Group A": 15.2,
-            "Group B": 36.2,
-            "Group C": 48.6
+            "Group B": 36.1,
+            "Group C": 48.7
           },
           "completed_games": [
             {
@@ -980,12 +980,12 @@
           "proj_pts_avg": 33.2,
           "proj_finish": 4.4,
           "prob_1st_pct": 2.0,
-          "prob_top2_pct": 15.1,
-          "prob_top4_pct": 53.9,
+          "prob_top2_pct": 15.0,
+          "prob_top4_pct": 53.6,
           "pool_probs": {
-            "Group A": 16.6,
-            "Group B": 37.0,
-            "Group C": 46.4
+            "Group A": 17.0,
+            "Group B": 36.9,
+            "Group C": 46.1
           },
           "completed_games": [
             {
@@ -1219,11 +1219,11 @@
           "proj_finish": 5.2,
           "prob_1st_pct": 0.7,
           "prob_top2_pct": 5.9,
-          "prob_top4_pct": 33.4,
+          "prob_top4_pct": 33.3,
           "pool_probs": {
-            "Group A": 24.2,
-            "Group B": 33.8,
-            "Group C": 42.0
+            "Group A": 24.5,
+            "Group B": 34.0,
+            "Group C": 41.6
           },
           "completed_games": [
             {
@@ -1459,15 +1459,15 @@
           "current_w": 8,
           "current_l": 6,
           "current_t": 2,
-          "proj_pts_avg": 29.0,
-          "proj_finish": 7.0,
-          "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.6,
-          "prob_top4_pct": 7.1,
+          "proj_pts_avg": 29.1,
+          "proj_finish": 6.9,
+          "prob_1st_pct": 0.1,
+          "prob_top2_pct": 0.7,
+          "prob_top4_pct": 7.3,
           "pool_probs": {
-            "Group A": 17.2,
-            "Group B": 45.9,
-            "Group C": 36.9
+            "Group A": 17.3,
+            "Group B": 45.6,
+            "Group C": 37.1
           },
           "completed_games": [
             {
@@ -1703,11 +1703,11 @@
           "proj_finish": 7.1,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.6,
-          "prob_top4_pct": 6.2,
+          "prob_top4_pct": 6.4,
           "pool_probs": {
-            "Group A": 16.0,
-            "Group B": 52.3,
-            "Group C": 31.7
+            "Group A": 15.4,
+            "Group B": 52.4,
+            "Group C": 32.1
           },
           "completed_games": [
             {
@@ -1947,9 +1947,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.1,
           "pool_probs": {
-            "Group A": 43.1,
-            "Group B": 52.0,
-            "Group C": 4.9
+            "Group A": 42.4,
+            "Group B": 52.2,
+            "Group C": 5.3
           },
           "completed_games": [
             {
@@ -2189,8 +2189,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 65.2,
-            "Group B": 30.9,
+            "Group A": 65.4,
+            "Group B": 30.6,
             "Group C": 4.0
           },
           "completed_games": [
@@ -2433,9 +2433,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 72.3,
-            "Group B": 9.9,
-            "Group C": 17.7
+            "Group A": 73.1,
+            "Group B": 9.6,
+            "Group C": 17.3
           },
           "completed_games": [
             {
@@ -2675,9 +2675,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 62.1,
-            "Group B": 4.1,
-            "Group C": 33.7
+            "Group A": 62.4,
+            "Group B": 4.2,
+            "Group C": 33.5
           },
           "completed_games": [
             {
@@ -2909,15 +2909,15 @@
           "current_w": 5,
           "current_l": 12,
           "current_t": 0,
-          "proj_pts_avg": 17.6,
+          "proj_pts_avg": 17.7,
           "proj_finish": 12.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 50.3,
-            "Group B": 3.0,
-            "Group C": 46.7
+            "Group A": 50.0,
+            "Group B": 3.1,
+            "Group C": 47.0
           },
           "completed_games": [
             {
@@ -3157,9 +3157,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 2.9,
-            "Group B": 26.9,
-            "Group C": 70.2
+            "Group A": 3.1,
+            "Group B": 26.4,
+            "Group C": 70.6
           },
           "completed_games": [
             {
@@ -3395,9 +3395,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 0.7,
-            "Group B": 72.0,
-            "Group C": 27.3
+            "Group A": 0.6,
+            "Group B": 72.3,
+            "Group C": 27.0
           },
           "completed_games": [
             {
@@ -3868,16 +3868,16 @@
           "current_w": 8,
           "current_l": 2,
           "current_t": 4,
-          "proj_pts_avg": 33.5,
+          "proj_pts_avg": 33.6,
           "proj_finish": 3.4,
           "prob_1st_pct": 3.2,
-          "prob_top2_pct": 36.0,
-          "prob_top4_pct": 76.3,
+          "prob_top2_pct": 36.1,
+          "prob_top4_pct": 77.0,
           "pool_probs": {
             "Pool A": 3.2,
             "Pool B": 33.1,
-            "Pool C": 27.5,
-            "Pool D": 36.3
+            "Pool C": 27.9,
+            "Pool D": 35.8
           },
           "completed_games": [
             {
@@ -4108,13 +4108,13 @@
           "proj_pts_avg": 32.9,
           "proj_finish": 3.7,
           "prob_1st_pct": 1.0,
-          "prob_top2_pct": 25.0,
+          "prob_top2_pct": 24.7,
           "prob_top4_pct": 73.8,
           "pool_probs": {
             "Pool A": 1.0,
-            "Pool B": 24.2,
-            "Pool C": 30.9,
-            "Pool D": 43.9
+            "Pool B": 23.9,
+            "Pool C": 31.1,
+            "Pool D": 44.0
           },
           "completed_games": [
             {
@@ -4346,14 +4346,14 @@
           "current_t": 1,
           "proj_pts_avg": 32.6,
           "proj_finish": 3.9,
-          "prob_1st_pct": 2.6,
-          "prob_top2_pct": 25.4,
-          "prob_top4_pct": 65.9,
+          "prob_1st_pct": 2.5,
+          "prob_top2_pct": 25.6,
+          "prob_top4_pct": 66.0,
           "pool_probs": {
-            "Pool A": 2.6,
-            "Pool B": 23.1,
-            "Pool C": 29.3,
-            "Pool D": 45.0
+            "Pool A": 2.5,
+            "Pool B": 23.5,
+            "Pool C": 29.7,
+            "Pool D": 44.3
           },
           "completed_games": [
             {
@@ -4583,14 +4583,14 @@
           "current_t": 2,
           "proj_pts_avg": 30.5,
           "proj_finish": 4.9,
-          "prob_1st_pct": 0.3,
-          "prob_top2_pct": 9.4,
+          "prob_1st_pct": 0.2,
+          "prob_top2_pct": 9.2,
           "prob_top4_pct": 42.8,
           "pool_probs": {
-            "Pool A": 0.3,
-            "Pool B": 10.6,
-            "Pool C": 32.1,
-            "Pool D": 57.0
+            "Pool A": 0.2,
+            "Pool B": 10.7,
+            "Pool C": 31.0,
+            "Pool D": 58.1
           },
           "completed_games": [
             {
@@ -4823,13 +4823,13 @@
           "proj_pts_avg": 29.2,
           "proj_finish": 5.7,
           "prob_1st_pct": 0.1,
-          "prob_top2_pct": 3.2,
-          "prob_top4_pct": 23.4,
+          "prob_top2_pct": 3.3,
+          "prob_top4_pct": 23.0,
           "pool_probs": {
             "Pool A": 0.1,
             "Pool B": 6.7,
-            "Pool C": 39.0,
-            "Pool D": 54.3
+            "Pool C": 38.1,
+            "Pool D": 55.1
           },
           "completed_games": [
             {
@@ -5061,16 +5061,16 @@
           "current_w": 5,
           "current_l": 5,
           "current_t": 3,
-          "proj_pts_avg": 28.0,
+          "proj_pts_avg": 27.9,
           "proj_finish": 6.4,
           "prob_1st_pct": 0.1,
           "prob_top2_pct": 2.2,
-          "prob_top4_pct": 15.1,
+          "prob_top4_pct": 14.7,
           "pool_probs": {
             "Pool A": 0.1,
-            "Pool B": 13.5,
-            "Pool C": 44.3,
-            "Pool D": 42.1
+            "Pool B": 13.6,
+            "Pool C": 45.4,
+            "Pool D": 40.9
           },
           "completed_games": [
             {
@@ -5300,12 +5300,12 @@
           "proj_finish": 7.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
-          "prob_top4_pct": 1.9,
+          "prob_top4_pct": 2.0,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 36.2,
-            "Pool C": 50.5,
-            "Pool D": 13.3
+            "Pool B": 37.0,
+            "Pool C": 49.4,
+            "Pool D": 13.6
           },
           "completed_games": [
             {
@@ -5537,11 +5537,11 @@
           "proj_finish": 8.5,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 0.8,
+          "prob_top4_pct": 0.7,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 58.4,
-            "Pool C": 34.7,
+            "Pool B": 57.3,
+            "Pool C": 35.9,
             "Pool D": 6.8
           },
           "completed_games": [
@@ -5778,10 +5778,10 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.1,
           "pool_probs": {
-            "Pool A": 1.8,
-            "Pool B": 86.7,
-            "Pool C": 10.6,
-            "Pool D": 1.0
+            "Pool A": 1.5,
+            "Pool B": 86.9,
+            "Pool C": 10.5,
+            "Pool D": 1.1
           },
           "completed_games": [
             {
@@ -6013,8 +6013,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 98.2,
-            "Pool B": 1.8,
+            "Pool A": 98.5,
+            "Pool B": 1.5,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -6481,12 +6481,12 @@
           "current_t": 2,
           "proj_pts_avg": 43.3,
           "proj_finish": 1.2,
-          "prob_1st_pct": 84.2,
-          "prob_top2_pct": 96.3,
+          "prob_1st_pct": 84.0,
+          "prob_top2_pct": 95.9,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Pool A": 85.0,
-            "Pool B": 15.0
+            "Pool A": 84.9,
+            "Pool B": 15.1
           },
           "completed_games": [
             {
@@ -6726,11 +6726,11 @@
           "proj_pts_avg": 37.4,
           "proj_finish": 2.9,
           "prob_1st_pct": 7.9,
-          "prob_top2_pct": 40.5,
-          "prob_top4_pct": 97.3,
+          "prob_top2_pct": 40.6,
+          "prob_top4_pct": 97.4,
           "pool_probs": {
-            "Pool A": 37.0,
-            "Pool B": 63.0
+            "Pool A": 37.3,
+            "Pool B": 62.7
           },
           "completed_games": [
             {
@@ -6967,12 +6967,12 @@
           "current_t": 7,
           "proj_pts_avg": 37.3,
           "proj_finish": 2.9,
-          "prob_1st_pct": 3.5,
-          "prob_top2_pct": 37.9,
-          "prob_top4_pct": 97.0,
+          "prob_1st_pct": 3.6,
+          "prob_top2_pct": 38.3,
+          "prob_top4_pct": 97.3,
           "pool_probs": {
-            "Pool A": 29.6,
-            "Pool B": 70.4
+            "Pool A": 29.2,
+            "Pool B": 70.8
           },
           "completed_games": [
             {
@@ -7211,12 +7211,12 @@
           "current_t": 1,
           "proj_pts_avg": 36.7,
           "proj_finish": 3.2,
-          "prob_1st_pct": 4.3,
-          "prob_top2_pct": 25.1,
-          "prob_top4_pct": 95.7,
+          "prob_1st_pct": 4.4,
+          "prob_top2_pct": 24.9,
+          "prob_top4_pct": 95.5,
           "pool_probs": {
-            "Pool A": 41.1,
-            "Pool B": 58.9
+            "Pool A": 41.6,
+            "Pool B": 58.4
           },
           "completed_games": [
             {
@@ -7456,11 +7456,11 @@
           "proj_pts_avg": 28.4,
           "proj_finish": 5.5,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
-          "prob_top4_pct": 6.0,
+          "prob_top2_pct": 0.2,
+          "prob_top4_pct": 5.6,
           "pool_probs": {
-            "Pool A": 43.5,
-            "Pool B": 56.5
+            "Pool A": 43.4,
+            "Pool B": 56.6
           },
           "completed_games": [
             {
@@ -7701,10 +7701,10 @@
           "proj_finish": 5.6,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
-          "prob_top4_pct": 4.0,
+          "prob_top4_pct": 4.2,
           "pool_probs": {
-            "Pool A": 51.1,
-            "Pool B": 48.9
+            "Pool A": 51.8,
+            "Pool B": 48.2
           },
           "completed_games": [
             {
@@ -7949,8 +7949,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 51.4,
-            "Pool B": 48.6
+            "Pool A": 50.9,
+            "Pool B": 49.1
           },
           "completed_games": [
             {
@@ -8199,8 +8199,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.1,
           "pool_probs": {
-            "Pool A": 61.0,
-            "Pool B": 39.0
+            "Pool A": 60.6,
+            "Pool B": 39.4
           },
           "completed_games": [
             {
@@ -8437,8 +8437,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 12.1,
-            "Pool B": 87.9
+            "Pool A": 12.3,
+            "Pool B": 87.7
           },
           "completed_games": [
             {
@@ -8685,8 +8685,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 88.2,
-            "Pool B": 11.8
+            "Pool A": 88.1,
+            "Pool B": 11.9
           },
           "completed_games": [
             {
@@ -8927,15 +8927,15 @@
           "current_w": 16,
           "current_l": 2,
           "current_t": 0,
-          "proj_pts_avg": 43.0,
+          "proj_pts_avg": 43.1,
           "proj_finish": 1.2,
-          "prob_1st_pct": 82.7,
-          "prob_top2_pct": 97.8,
+          "prob_1st_pct": 82.9,
+          "prob_top2_pct": 97.9,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Group A": 82.7,
-            "Group B": 15.1,
-            "Group C": 2.2
+            "Group A": 82.9,
+            "Group B": 15.0,
+            "Group C": 2.1
           },
           "completed_games": [
             {
@@ -9173,13 +9173,13 @@
           "current_t": 1,
           "proj_pts_avg": 40.2,
           "proj_finish": 2.0,
-          "prob_1st_pct": 15.3,
-          "prob_top2_pct": 88.6,
-          "prob_top4_pct": 100.0,
+          "prob_1st_pct": 15.2,
+          "prob_top2_pct": 88.7,
+          "prob_top4_pct": 99.9,
           "pool_probs": {
-            "Group A": 15.3,
-            "Group B": 73.4,
-            "Group C": 11.3
+            "Group A": 15.2,
+            "Group B": 73.5,
+            "Group C": 11.2
           },
           "completed_games": [
             {
@@ -9413,14 +9413,14 @@
           "current_w": 11,
           "current_l": 2,
           "current_t": 5,
-          "proj_pts_avg": 36.2,
+          "proj_pts_avg": 36.1,
           "proj_finish": 3.0,
-          "prob_1st_pct": 2.0,
-          "prob_top2_pct": 13.2,
-          "prob_top4_pct": 97.0,
+          "prob_1st_pct": 1.9,
+          "prob_top2_pct": 13.0,
+          "prob_top4_pct": 96.8,
           "pool_probs": {
-            "Group A": 2.6,
-            "Group B": 13.6,
+            "Group A": 2.5,
+            "Group B": 13.7,
             "Group C": 83.8
           },
           "completed_games": [
@@ -9660,12 +9660,12 @@
           "proj_pts_avg": 30.2,
           "proj_finish": 4.8,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
+          "prob_top2_pct": 0.2,
           "prob_top4_pct": 46.3,
           "pool_probs": {
-            "Group A": 24.0,
-            "Group B": 27.8,
-            "Group C": 48.2
+            "Group A": 23.8,
+            "Group B": 28.1,
+            "Group C": 48.1
           },
           "completed_games": [
             {
@@ -9899,10 +9899,10 @@
           "proj_finish": 4.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.2,
-          "prob_top4_pct": 36.0,
+          "prob_top4_pct": 36.1,
           "pool_probs": {
-            "Group A": 24.4,
-            "Group B": 39.2,
+            "Group A": 23.8,
+            "Group B": 39.7,
             "Group C": 36.4
           },
           "completed_games": [
@@ -10143,15 +10143,15 @@
           "current_w": 7,
           "current_l": 6,
           "current_t": 4,
-          "proj_pts_avg": 28.3,
+          "proj_pts_avg": 28.2,
           "proj_finish": 5.6,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 19.4,
+          "prob_top4_pct": 19.5,
           "pool_probs": {
-            "Group A": 47.8,
-            "Group B": 27.6,
-            "Group C": 24.6
+            "Group A": 48.1,
+            "Group B": 27.2,
+            "Group C": 24.7
           },
           "completed_games": [
             {
@@ -10389,11 +10389,11 @@
           "proj_finish": 7.7,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 0.7,
+          "prob_top4_pct": 0.8,
           "pool_probs": {
-            "Group A": 45.4,
-            "Group B": 26.5,
-            "Group C": 28.0
+            "Group A": 45.1,
+            "Group B": 26.3,
+            "Group C": 28.6
           },
           "completed_games": [
             {
@@ -10633,11 +10633,11 @@
           "proj_finish": 7.8,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 0.3,
+          "prob_top4_pct": 0.2,
           "pool_probs": {
             "Group A": 37.5,
-            "Group B": 24.3,
-            "Group C": 38.2
+            "Group B": 24.6,
+            "Group C": 37.9
           },
           "completed_games": [
             {
@@ -10883,9 +10883,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.3,
           "pool_probs": {
-            "Group A": 20.3,
-            "Group B": 49.5,
-            "Group C": 30.2
+            "Group A": 20.5,
+            "Group B": 48.8,
+            "Group C": 30.7
           },
           "completed_games": [
             {
@@ -11115,15 +11115,15 @@
           "current_w": 3,
           "current_l": 11,
           "current_t": 4,
-          "proj_pts_avg": 19.1,
+          "proj_pts_avg": 19.0,
           "proj_finish": 10.3,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 16.9,
-            "Group B": 45.8,
-            "Group C": 37.3
+            "Group A": 17.3,
+            "Group B": 45.2,
+            "Group C": 37.5
           },
           "completed_games": [
             {
@@ -11360,14 +11360,14 @@
           "current_l": 9,
           "current_t": 5,
           "proj_pts_avg": 19.0,
-          "proj_finish": 10.5,
+          "proj_finish": 10.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 26.5,
-            "Group B": 40.1,
-            "Group C": 33.4
+            "Group A": 26.6,
+            "Group B": 40.9,
+            "Group C": 32.5
           },
           "completed_games": [
             {
@@ -11607,9 +11607,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 56.5,
-            "Group B": 17.1,
-            "Group C": 26.4
+            "Group A": 56.6,
+            "Group B": 16.9,
+            "Group C": 26.5
           },
           "completed_games": [
             {
@@ -12087,14 +12087,14 @@
           "current_t": 1,
           "proj_pts_avg": 36.6,
           "proj_finish": 2.3,
-          "prob_1st_pct": 41.8,
-          "prob_top2_pct": 63.7,
-          "prob_top4_pct": 89.4,
+          "prob_1st_pct": 42.0,
+          "prob_top2_pct": 64.6,
+          "prob_top4_pct": 89.7,
           "pool_probs": {
-            "Pool A": 41.8,
-            "Pool B": 22.0,
-            "Pool C": 17.0,
-            "Pool D": 19.2
+            "Pool A": 42.0,
+            "Pool B": 22.6,
+            "Pool C": 16.5,
+            "Pool D": 19.0
           },
           "completed_games": [
             {
@@ -12328,14 +12328,14 @@
           "current_t": 1,
           "proj_pts_avg": 35.0,
           "proj_finish": 3.2,
-          "prob_1st_pct": 20.1,
-          "prob_top2_pct": 41.9,
+          "prob_1st_pct": 20.2,
+          "prob_top2_pct": 41.2,
           "prob_top4_pct": 77.0,
           "pool_probs": {
-            "Pool A": 20.1,
-            "Pool B": 21.9,
-            "Pool C": 24.1,
-            "Pool D": 33.9
+            "Pool A": 20.2,
+            "Pool B": 21.2,
+            "Pool C": 24.4,
+            "Pool D": 34.3
           },
           "completed_games": [
             {
@@ -12567,16 +12567,16 @@
           "current_w": 10,
           "current_l": 4,
           "current_t": 1,
-          "proj_pts_avg": 34.9,
-          "proj_finish": 3.3,
-          "prob_1st_pct": 17.1,
-          "prob_top2_pct": 38.5,
-          "prob_top4_pct": 73.8,
+          "proj_pts_avg": 34.8,
+          "proj_finish": 3.4,
+          "prob_1st_pct": 17.0,
+          "prob_top2_pct": 38.2,
+          "prob_top4_pct": 73.0,
           "pool_probs": {
-            "Pool A": 17.1,
-            "Pool B": 21.5,
-            "Pool C": 24.4,
-            "Pool D": 37.0
+            "Pool A": 17.0,
+            "Pool B": 21.3,
+            "Pool C": 24.3,
+            "Pool D": 37.4
           },
           "completed_games": [
             {
@@ -12808,14 +12808,14 @@
           "current_t": 2,
           "proj_pts_avg": 33.4,
           "proj_finish": 4.2,
-          "prob_1st_pct": 8.2,
-          "prob_top2_pct": 20.6,
-          "prob_top4_pct": 54.3,
+          "prob_1st_pct": 8.1,
+          "prob_top2_pct": 20.7,
+          "prob_top4_pct": 54.2,
           "pool_probs": {
-            "Pool A": 8.2,
-            "Pool B": 12.7,
+            "Pool A": 8.1,
+            "Pool B": 12.9,
             "Pool C": 27.5,
-            "Pool D": 51.6
+            "Pool D": 51.5
           },
           "completed_games": [
             {
@@ -13047,16 +13047,16 @@
           "current_w": 9,
           "current_l": 4,
           "current_t": 2,
-          "proj_pts_avg": 33.3,
-          "proj_finish": 4.4,
+          "proj_pts_avg": 33.4,
+          "proj_finish": 4.3,
           "prob_1st_pct": 6.7,
-          "prob_top2_pct": 18.7,
-          "prob_top4_pct": 51.6,
+          "prob_top2_pct": 19.1,
+          "prob_top4_pct": 52.1,
           "pool_probs": {
             "Pool A": 6.7,
-            "Pool B": 12.3,
-            "Pool C": 28.3,
-            "Pool D": 52.7
+            "Pool B": 12.6,
+            "Pool C": 28.4,
+            "Pool D": 52.3
           },
           "completed_games": [
             {
@@ -13287,15 +13287,15 @@
           "current_l": 4,
           "current_t": 1,
           "proj_pts_avg": 31.9,
-          "proj_finish": 5.0,
-          "prob_1st_pct": 5.4,
-          "prob_top2_pct": 13.2,
-          "prob_top4_pct": 36.5,
+          "proj_finish": 5.1,
+          "prob_1st_pct": 5.3,
+          "prob_top2_pct": 12.9,
+          "prob_top4_pct": 36.4,
           "pool_probs": {
-            "Pool A": 5.4,
+            "Pool A": 5.3,
             "Pool B": 9.5,
-            "Pool C": 34.4,
-            "Pool D": 50.7
+            "Pool C": 35.0,
+            "Pool D": 50.2
           },
           "completed_games": [
             {
@@ -13524,13 +13524,13 @@
           "proj_pts_avg": 30.5,
           "proj_finish": 6.1,
           "prob_1st_pct": 0.7,
-          "prob_top2_pct": 3.1,
-          "prob_top4_pct": 16.0,
+          "prob_top2_pct": 3.2,
+          "prob_top4_pct": 16.1,
           "pool_probs": {
             "Pool A": 0.7,
             "Pool B": 5.1,
-            "Pool C": 49.3,
-            "Pool D": 44.9
+            "Pool C": 48.9,
+            "Pool D": 45.3
           },
           "completed_games": [
             {
@@ -13764,12 +13764,12 @@
           "proj_finish": 7.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.2,
-          "prob_top4_pct": 1.2,
+          "prob_top4_pct": 1.4,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 24.9,
-            "Pool C": 67.3,
-            "Pool D": 7.7
+            "Pool B": 24.2,
+            "Pool C": 68.0,
+            "Pool D": 7.8
           },
           "completed_games": [
             {
@@ -14004,8 +14004,8 @@
           "prob_top4_pct": 0.2,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 70.1,
-            "Pool C": 27.7,
+            "Pool B": 70.7,
+            "Pool C": 27.0,
             "Pool D": 2.2
           },
           "completed_games": [
@@ -14240,8 +14240,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 10.3,
-            "Pool B": 89.7,
+            "Pool A": 10.6,
+            "Pool B": 89.4,
             "Pool C": 0.1,
             "Pool D": 0.0
           },
@@ -14710,14 +14710,14 @@
           "current_w": 0,
           "current_l": 13,
           "current_t": 0,
-          "proj_pts_avg": 5.6,
+          "proj_pts_avg": 5.7,
           "proj_finish": 11.7,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 97.3,
-            "Pool B": 2.7,
+            "Pool A": 97.0,
+            "Pool B": 3.0,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -14949,12 +14949,12 @@
           "current_t": 4,
           "proj_pts_avg": 38.4,
           "proj_finish": 1.6,
-          "prob_1st_pct": 58.0,
-          "prob_top2_pct": 87.2,
+          "prob_1st_pct": 58.3,
+          "prob_top2_pct": 87.5,
           "prob_top4_pct": 99.4,
           "pool_probs": {
-            "Pool A": 60.7,
-            "Pool B": 39.3
+            "Pool A": 60.9,
+            "Pool B": 39.1
           },
           "completed_games": [
             {
@@ -15197,12 +15197,12 @@
           "current_t": 4,
           "proj_pts_avg": 37.1,
           "proj_finish": 2.1,
-          "prob_1st_pct": 30.7,
-          "prob_top2_pct": 72.4,
-          "prob_top4_pct": 97.5,
+          "prob_1st_pct": 30.2,
+          "prob_top2_pct": 72.1,
+          "prob_top4_pct": 97.4,
           "pool_probs": {
-            "Pool A": 38.2,
-            "Pool B": 61.8
+            "Pool A": 38.0,
+            "Pool B": 62.0
           },
           "completed_games": [
             {
@@ -15430,12 +15430,12 @@
           "current_t": 0,
           "proj_pts_avg": 32.7,
           "proj_finish": 3.5,
-          "prob_1st_pct": 7.2,
+          "prob_1st_pct": 7.3,
           "prob_top2_pct": 22.2,
-          "prob_top4_pct": 75.0,
+          "prob_top4_pct": 74.5,
           "pool_probs": {
-            "Pool A": 38.4,
-            "Pool B": 61.6
+            "Pool A": 39.2,
+            "Pool B": 60.8
           },
           "completed_games": [
             {
@@ -15666,12 +15666,12 @@
           "current_t": 3,
           "proj_pts_avg": 32.2,
           "proj_finish": 3.8,
-          "prob_1st_pct": 3.5,
-          "prob_top2_pct": 14.3,
-          "prob_top4_pct": 71.2,
+          "prob_1st_pct": 3.7,
+          "prob_top2_pct": 14.5,
+          "prob_top4_pct": 71.5,
           "pool_probs": {
-            "Pool A": 42.5,
-            "Pool B": 57.5
+            "Pool A": 42.8,
+            "Pool B": 57.2
           },
           "completed_games": [
             {
@@ -15910,12 +15910,12 @@
           "current_t": 3,
           "proj_pts_avg": 30.2,
           "proj_finish": 4.7,
-          "prob_1st_pct": 0.6,
-          "prob_top2_pct": 3.4,
-          "prob_top4_pct": 39.6,
+          "prob_1st_pct": 0.5,
+          "prob_top2_pct": 3.3,
+          "prob_top4_pct": 40.1,
           "pool_probs": {
-            "Pool A": 49.8,
-            "Pool B": 50.2
+            "Pool A": 50.0,
+            "Pool B": 50.0
           },
           "completed_games": [
             {
@@ -16154,14 +16154,14 @@
           "current_w": 9,
           "current_l": 8,
           "current_t": 1,
-          "proj_pts_avg": 27.9,
+          "proj_pts_avg": 28.0,
           "proj_finish": 5.4,
-          "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.5,
-          "prob_top4_pct": 17.3,
+          "prob_1st_pct": 0.1,
+          "prob_top2_pct": 0.4,
+          "prob_top4_pct": 17.1,
           "pool_probs": {
-            "Pool A": 65.7,
-            "Pool B": 34.3
+            "Pool A": 64.7,
+            "Pool B": 35.3
           },
           "completed_games": [
             {
@@ -16404,14 +16404,14 @@
           "current_w": 5,
           "current_l": 9,
           "current_t": 3,
-          "proj_pts_avg": 20.4,
+          "proj_pts_avg": 20.3,
           "proj_finish": 7.5,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 32.2,
-            "Pool B": 67.8
+            "Pool A": 32.4,
+            "Pool B": 67.6
           },
           "completed_games": [
             {
@@ -16645,14 +16645,14 @@
           "current_w": 4,
           "current_l": 10,
           "current_t": 2,
-          "proj_pts_avg": 18.2,
+          "proj_pts_avg": 18.3,
           "proj_finish": 8.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 45.9,
-            "Pool B": 54.1
+            "Pool A": 46.5,
+            "Pool B": 53.5
           },
           "completed_games": [
             {
@@ -16891,14 +16891,14 @@
           "current_w": 3,
           "current_l": 11,
           "current_t": 3,
-          "proj_pts_avg": 16.6,
+          "proj_pts_avg": 16.5,
           "proj_finish": 8.8,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 54.8,
-            "Pool B": 45.2
+            "Pool A": 54.2,
+            "Pool B": 45.8
           },
           "completed_games": [
             {
@@ -17140,13 +17140,13 @@
           "current_l": 12,
           "current_t": 1,
           "proj_pts_avg": 14.2,
-          "proj_finish": 9.5,
+          "proj_finish": 9.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 71.9,
-            "Pool B": 28.1
+            "Pool A": 71.4,
+            "Pool B": 28.6
           },
           "completed_games": [
             {
