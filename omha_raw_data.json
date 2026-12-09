@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:07:23.656362+00:00",
+  "generated_at": "2026-12-09T04:01:28.797743+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -69,6 +69,22 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
+      "team_id": "534726",
+      "team_name": "Oakville Rangers",
+      "gp": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pts": 0,
+      "gf": 0,
+      "ga": 0,
+      "diff": 0,
+      "pim": 0
+    },
+    {
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
       "team_id": "534778",
       "team_name": "Stoney Creek Warriors",
       "gp": 0,
@@ -103,22 +119,6 @@
       "cohort": "U11 AA",
       "team_id": "534725",
       "team_name": "Flamborough Sabres",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pts": 0,
-      "gf": 0,
-      "ga": 0,
-      "diff": 0,
-      "pim": 0
-    },
-    {
-      "league": "Tri-County",
-      "league_id": "15497",
-      "cohort": "U11 AA",
-      "team_id": "534726",
-      "team_name": "Oakville Rangers",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -4970,14 +4970,14 @@
       "cohort": "U11 AA",
       "date": "Dec 8, 2026",
       "time": "6:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Trafalgar Park (Trafalgar Park)",
       "home_id": "534726",
       "home_name": "Oakville Rangers",
-      "home_goals": null,
+      "home_goals": 4,
       "visitor_id": "534781",
       "visitor_name": "Brampton 45s",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3224389",
@@ -8122,14 +8122,14 @@
       "cohort": "U14 AA",
       "date": "Dec 8, 2026",
       "time": "7:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Centennial (Centennial)",
       "home_id": "534182",
       "home_name": "Markham Waxers U14 AA",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534165",
       "visitor_name": "Caledon Hawks U14 AA",
-      "visitor_goals": null
+      "visitor_goals": 6
     },
     {
       "game_id": "3222872",
@@ -8138,14 +8138,14 @@
       "cohort": "U14 AA",
       "date": "Dec 8, 2026",
       "time": "8:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Central (Central)",
       "home_id": "534178",
       "home_name": "Collingwood Jr. Blues 14 AA",
-      "home_goals": null,
+      "home_goals": 1,
       "visitor_id": "534166",
       "visitor_name": "Orangeville Flyers U14 AA",
-      "visitor_goals": null
+      "visitor_goals": 6
     },
     {
       "game_id": "3224169",
@@ -8369,6 +8369,22 @@
       "home_goals": null,
       "visitor_id": "534101",
       "visitor_name": "Stouffville Clippers U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3234862",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Dec 15, 2026",
+      "time": "6:00 PM",
+      "status": "scheduled",
+      "location": "Elvis Stojko (Elvis Stojko)",
+      "home_id": "534160",
+      "home_name": "Richmond Hill Jaguars U11 AA",
+      "home_goals": null,
+      "visitor_id": "534123",
+      "visitor_name": "Markham Waxers U11 AA",
       "visitor_goals": null
     },
     {
@@ -10858,14 +10874,14 @@
       "cohort": "U14 AA",
       "date": "Dec 8, 2026",
       "time": "7:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "McKinney (2)",
       "home_id": "534528",
       "home_name": "WHITBY AA U14",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534562",
       "visitor_name": "QUINTE WEST AA U14",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3224634",
