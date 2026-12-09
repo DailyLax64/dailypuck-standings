@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:01:22.340498+00:00",
+  "generated_at": "2026-12-09T23:52:38.806697+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5268,6 +5268,70 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3235205",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 15, 2026",
+      "time": "6:10 PM",
+      "status": "scheduled",
+      "location": "Morgan (B)",
+      "home_id": "534728",
+      "home_name": "Glancaster Bombers",
+      "home_goals": null,
+      "visitor_id": "534787",
+      "visitor_name": "Hamilton Steel",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3235223",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 15, 2026",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Gale (4 - Centennial)",
+      "home_id": "534797",
+      "home_name": "Niagara Falls Canucks",
+      "home_goals": null,
+      "visitor_id": "534710",
+      "visitor_name": "West Niagara Flying Aces",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3235224",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 15, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "SMSC (2)",
+      "home_id": "537295",
+      "home_name": "Oakville Rangers",
+      "home_goals": null,
+      "visitor_id": "534744",
+      "visitor_name": "Flamborough Sabres",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3235206",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 15, 2026",
+      "time": "7:45 PM",
+      "status": "scheduled",
+      "location": "Harry Howell (B)",
+      "home_id": "534725",
+      "home_name": "Flamborough Sabres",
+      "home_goals": null,
+      "visitor_id": "534777",
+      "visitor_name": "Milton Winterhawks",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8164,6 +8228,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3235522",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Dec 9, 2026",
+      "time": "6:00 PM",
+      "status": "scheduled",
+      "location": "",
+      "home_id": "534123",
+      "home_name": "Markham Waxers U11 AA",
+      "home_goals": null,
+      "visitor_id": "534092",
+      "visitor_name": "Stouffville Clippers U11 AA",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3225887",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8385,6 +8465,22 @@
       "home_goals": null,
       "visitor_id": "534123",
       "visitor_name": "Markham Waxers U11 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3235222",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 15, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Peggy Hill (Arena 2)",
+      "home_id": "534128",
+      "home_name": "Barrie Colts U14 AA",
+      "home_goals": null,
+      "visitor_id": "534166",
+      "visitor_name": "Orangeville Flyers U14 AA",
       "visitor_goals": null
     },
     {
