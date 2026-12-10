@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:01:31.175329+00:00",
+  "generated_at": "2026-12-10T09:01:14.954677+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -69,6 +69,22 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
+      "team_id": "537288",
+      "team_name": "Centre Wellington Fusion",
+      "gp": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pts": 0,
+      "gf": 0,
+      "ga": 0,
+      "diff": 0,
+      "pim": 0
+    },
+    {
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
       "team_id": "534726",
       "team_name": "Oakville Rangers",
       "gp": 0,
@@ -87,22 +103,6 @@
       "cohort": "U11 AA",
       "team_id": "534778",
       "team_name": "Stoney Creek Warriors",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pts": 0,
-      "gf": 0,
-      "ga": 0,
-      "diff": 0,
-      "pim": 0
-    },
-    {
-      "league": "Tri-County",
-      "league_id": "15497",
-      "cohort": "U11 AA",
-      "team_id": "537288",
-      "team_name": "Centre Wellington Fusion",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -4986,14 +4986,14 @@
       "cohort": "U11 AA",
       "date": "Dec 9, 2026",
       "time": "6:35 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Elora (Elora)",
       "home_id": "537288",
       "home_name": "Centre Wellington Fusion",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534784",
       "visitor_name": "Burlington Eagles",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3224351",
@@ -8481,6 +8481,22 @@
       "home_goals": null,
       "visitor_id": "534166",
       "visitor_name": "Orangeville Flyers U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3236081",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 16, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Caledon East (1)",
+      "home_id": "534165",
+      "home_name": "Caledon Hawks U14 AA",
+      "home_goals": null,
+      "visitor_id": "534148",
+      "visitor_name": "Upper York Admirals U14 AA",
       "visitor_goals": null
     },
     {
