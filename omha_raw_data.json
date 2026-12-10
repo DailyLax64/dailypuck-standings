@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:52:38.806697+00:00",
+  "generated_at": "2026-12-10T04:01:31.175329+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -309,8 +309,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "534790",
-      "team_name": "Hamilton Steel",
+      "team_id": "534740",
+      "team_name": "Halton Hills Thunder",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -325,8 +325,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "534740",
-      "team_name": "Halton Hills Thunder",
+      "team_id": "534790",
+      "team_name": "Hamilton Steel",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -1125,8 +1125,8 @@
       "league": "Lakeshore",
       "league_id": "15493",
       "cohort": "U14 AA",
-      "team_id": "534526",
-      "team_name": "NORTH DURHAM AA U14",
+      "team_id": "534528",
+      "team_name": "WHITBY AA U14",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -1141,8 +1141,8 @@
       "league": "Lakeshore",
       "league_id": "15493",
       "cohort": "U14 AA",
-      "team_id": "534528",
-      "team_name": "WHITBY AA U14",
+      "team_id": "534526",
+      "team_name": "NORTH DURHAM AA U14",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5002,14 +5002,14 @@
       "cohort": "U14 AA",
       "date": "Dec 9, 2026",
       "time": "7:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Acton (Main)",
       "home_id": "534740",
       "home_name": "Halton Hills Thunder",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534744",
       "visitor_name": "Flamborough Sabres",
-      "visitor_goals": null
+      "visitor_goals": 0
     },
     {
       "game_id": "3225891",
@@ -8234,14 +8234,14 @@
       "cohort": "U11 AA",
       "date": "Dec 9, 2026",
       "time": "6:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "",
       "home_id": "534123",
       "home_name": "Markham Waxers U11 AA",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534092",
       "visitor_name": "Stouffville Clippers U11 AA",
-      "visitor_goals": null
+      "visitor_goals": 9
     },
     {
       "game_id": "3225887",
@@ -10986,14 +10986,14 @@
       "cohort": "U11 AA",
       "date": "Dec 9, 2026",
       "time": "6:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Rickard (Toyota)",
       "home_id": "534494",
       "home_name": "CLARINGTON AA U11",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534499",
       "visitor_name": "WHITBY AA U11",
-      "visitor_goals": null
+      "visitor_goals": 7
     },
     {
       "game_id": "3224635",
@@ -11002,14 +11002,14 @@
       "cohort": "U14 AA",
       "date": "Dec 9, 2026",
       "time": "8:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Miskin Law CC (South)",
       "home_id": "534523",
       "home_name": "PETERBOROUGH AA U14",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534528",
       "visitor_name": "WHITBY AA U14",
-      "visitor_goals": null
+      "visitor_goals": 2
     },
     {
       "game_id": "3225860",
