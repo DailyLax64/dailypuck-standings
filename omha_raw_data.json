@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:01:17.711844+00:00",
+  "generated_at": "2026-12-12T09:01:19.374156+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -11457,6 +11457,38 @@
       "home_goals": null,
       "visitor_id": "534525",
       "visitor_name": "BELLEVILLE AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3238705",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 18, 2026",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Rickard (B)",
+      "home_id": "534527",
+      "home_name": "CLARINGTON AA U14",
+      "home_goals": null,
+      "visitor_id": "534523",
+      "visitor_name": "PETERBOROUGH AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3238706",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Dec 18, 2026",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Uxbridge (1)",
+      "home_id": "534526",
+      "home_name": "NORTH DURHAM AA U14",
+      "home_goals": null,
+      "visitor_id": "534528",
+      "visitor_name": "WHITBY AA U14",
       "visitor_goals": null
     }
   ]
