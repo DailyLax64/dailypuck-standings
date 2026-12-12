@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:07:19.159823+00:00",
+  "generated_at": "2026-12-12T04:01:45.107517+00:00",
   "simulations_count": 25000,
   "results": {
     "U11 AA": {
@@ -18,12 +18,12 @@
           "proj_pts_avg": 40.3,
           "proj_finish": 1.3,
           "prob_1st_pct": 82.8,
-          "prob_top2_pct": 94.6,
+          "prob_top2_pct": 94.7,
           "prob_top4_pct": 99.3,
           "pool_probs": {
-            "Group A": 82.9,
-            "Group B": 12.3,
-            "Group C": 4.8
+            "Group A": 83.0,
+            "Group B": 12.4,
+            "Group C": 4.6
           },
           "completed_games": [
             {
@@ -262,12 +262,12 @@
           "proj_pts_avg": 34.8,
           "proj_finish": 3.5,
           "prob_1st_pct": 5.9,
-          "prob_top2_pct": 34.0,
-          "prob_top4_pct": 72.4,
+          "prob_top2_pct": 34.6,
+          "prob_top4_pct": 72.8,
           "pool_probs": {
-            "Group A": 15.1,
-            "Group B": 42.2,
-            "Group C": 42.7
+            "Group A": 15.2,
+            "Group B": 42.5,
+            "Group C": 42.3
           },
           "completed_games": [
             {
@@ -499,15 +499,15 @@
           "current_w": 10,
           "current_l": 3,
           "current_t": 6,
-          "proj_pts_avg": 34.0,
+          "proj_pts_avg": 34.1,
           "proj_finish": 3.8,
-          "prob_1st_pct": 3.2,
-          "prob_top2_pct": 23.0,
-          "prob_top4_pct": 67.9,
+          "prob_1st_pct": 3.3,
+          "prob_top2_pct": 22.9,
+          "prob_top4_pct": 68.0,
           "pool_probs": {
-            "Group A": 13.1,
+            "Group A": 12.9,
             "Group B": 37.2,
-            "Group C": 49.8
+            "Group C": 49.9
           },
           "completed_games": [
             {
@@ -745,15 +745,15 @@
           "current_w": 9,
           "current_l": 3,
           "current_t": 2,
-          "proj_pts_avg": 33.8,
+          "proj_pts_avg": 33.9,
           "proj_finish": 4.1,
-          "prob_1st_pct": 5.0,
-          "prob_top2_pct": 25.0,
-          "prob_top4_pct": 60.1,
+          "prob_1st_pct": 5.2,
+          "prob_top2_pct": 24.5,
+          "prob_top4_pct": 60.0,
           "pool_probs": {
             "Group A": 18.0,
-            "Group B": 40.1,
-            "Group C": 41.9
+            "Group B": 39.6,
+            "Group C": 42.4
           },
           "completed_games": [
             {
@@ -983,13 +983,13 @@
           "current_t": 1,
           "proj_pts_avg": 33.3,
           "proj_finish": 4.4,
-          "prob_1st_pct": 2.3,
+          "prob_1st_pct": 2.1,
           "prob_top2_pct": 15.9,
-          "prob_top4_pct": 54.2,
+          "prob_top4_pct": 54.1,
           "pool_probs": {
             "Group A": 17.1,
-            "Group B": 37.1,
-            "Group C": 45.8
+            "Group B": 37.3,
+            "Group C": 45.6
           },
           "completed_games": [
             {
@@ -1219,15 +1219,15 @@
           "current_w": 11,
           "current_l": 6,
           "current_t": 1,
-          "proj_pts_avg": 32.0,
+          "proj_pts_avg": 31.9,
           "proj_finish": 5.2,
           "prob_1st_pct": 0.7,
-          "prob_top2_pct": 6.4,
-          "prob_top4_pct": 33.4,
+          "prob_top2_pct": 6.1,
+          "prob_top4_pct": 32.9,
           "pool_probs": {
-            "Group A": 24.6,
-            "Group B": 33.9,
-            "Group C": 41.6
+            "Group A": 24.3,
+            "Group B": 34.0,
+            "Group C": 41.7
           },
           "completed_games": [
             {
@@ -1465,13 +1465,13 @@
           "current_t": 2,
           "proj_pts_avg": 29.2,
           "proj_finish": 6.9,
-          "prob_1st_pct": 0.1,
+          "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.7,
-          "prob_top4_pct": 6.9,
+          "prob_top4_pct": 7.2,
           "pool_probs": {
-            "Group A": 17.0,
-            "Group B": 44.8,
-            "Group C": 38.3
+            "Group A": 16.9,
+            "Group B": 44.3,
+            "Group C": 38.8
           },
           "completed_games": [
             {
@@ -1706,14 +1706,14 @@
           "current_l": 6,
           "current_t": 2,
           "proj_pts_avg": 28.6,
-          "proj_finish": 7.2,
+          "proj_finish": 7.1,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.5,
+          "prob_top2_pct": 0.6,
           "prob_top4_pct": 5.7,
           "pool_probs": {
-            "Group A": 15.4,
-            "Group B": 53.9,
-            "Group C": 30.7
+            "Group A": 15.6,
+            "Group B": 54.0,
+            "Group C": 30.3
           },
           "completed_games": [
             {
@@ -1953,9 +1953,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 43.9,
-            "Group B": 50.9,
-            "Group C": 5.2
+            "Group A": 44.3,
+            "Group B": 50.8,
+            "Group C": 4.9
           },
           "completed_games": [
             {
@@ -2195,8 +2195,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 65.0,
-            "Group B": 31.0,
+            "Group A": 64.8,
+            "Group B": 31.3,
             "Group C": 3.9
           },
           "completed_games": [
@@ -2433,15 +2433,15 @@
           "current_w": 4,
           "current_l": 9,
           "current_t": 4,
-          "proj_pts_avg": 20.4,
+          "proj_pts_avg": 20.3,
           "proj_finish": 11.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 73.1,
-            "Group B": 10.7,
-            "Group C": 16.2
+            "Group A": 72.9,
+            "Group B": 10.4,
+            "Group C": 16.6
           },
           "completed_games": [
             {
@@ -2675,15 +2675,15 @@
           "current_w": 4,
           "current_l": 11,
           "current_t": 1,
-          "proj_pts_avg": 18.6,
-          "proj_finish": 11.8,
+          "proj_pts_avg": 18.5,
+          "proj_finish": 11.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 62.9,
+            "Group A": 62.7,
             "Group B": 4.3,
-            "Group C": 32.8
+            "Group C": 33.0
           },
           "completed_games": [
             {
@@ -2921,9 +2921,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 48.6,
-            "Group B": 2.8,
-            "Group C": 48.6
+            "Group A": 48.7,
+            "Group B": 2.9,
+            "Group C": 48.4
           },
           "completed_games": [
             {
@@ -3163,9 +3163,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 2.7,
+            "Group A": 3.0,
             "Group B": 25.1,
-            "Group C": 72.1
+            "Group C": 71.9
           },
           "completed_games": [
             {
@@ -3402,7 +3402,7 @@
           "prob_top4_pct": 0.0,
           "pool_probs": {
             "Group A": 0.5,
-            "Group B": 73.9,
+            "Group B": 73.8,
             "Group C": 25.6
           },
           "completed_games": [
@@ -3637,16 +3637,16 @@
           "current_w": 13,
           "current_l": 2,
           "current_t": 0,
-          "proj_pts_avg": 40.8,
+          "proj_pts_avg": 40.9,
           "proj_finish": 1.1,
-          "prob_1st_pct": 93.8,
-          "prob_top2_pct": 98.6,
+          "prob_1st_pct": 93.5,
+          "prob_top2_pct": 98.7,
           "prob_top4_pct": 99.9,
           "pool_probs": {
-            "Pool A": 93.8,
-            "Pool B": 4.8,
+            "Pool A": 93.5,
+            "Pool B": 5.1,
             "Pool C": 1.0,
-            "Pool D": 0.4
+            "Pool D": 0.3
           },
           "completed_games": [
             {
@@ -3876,16 +3876,16 @@
           "current_w": 7,
           "current_l": 4,
           "current_t": 4,
-          "proj_pts_avg": 33.0,
+          "proj_pts_avg": 32.9,
           "proj_finish": 3.8,
-          "prob_1st_pct": 1.0,
-          "prob_top2_pct": 24.9,
-          "prob_top4_pct": 69.8,
+          "prob_1st_pct": 1.1,
+          "prob_top2_pct": 24.5,
+          "prob_top4_pct": 69.9,
           "pool_probs": {
-            "Pool A": 1.0,
-            "Pool B": 24.0,
-            "Pool C": 28.4,
-            "Pool D": 46.6
+            "Pool A": 1.1,
+            "Pool B": 23.6,
+            "Pool C": 29.2,
+            "Pool D": 46.1
           },
           "completed_games": [
             {
@@ -4115,16 +4115,16 @@
           "current_w": 10,
           "current_l": 5,
           "current_t": 2,
-          "proj_pts_avg": 32.6,
+          "proj_pts_avg": 32.5,
           "proj_finish": 3.9,
-          "prob_1st_pct": 1.2,
-          "prob_top2_pct": 23.4,
-          "prob_top4_pct": 67.2,
+          "prob_1st_pct": 1.0,
+          "prob_top2_pct": 23.0,
+          "prob_top4_pct": 66.6,
           "pool_probs": {
-            "Pool A": 1.2,
-            "Pool B": 22.3,
-            "Pool C": 28.8,
-            "Pool D": 47.8
+            "Pool A": 1.0,
+            "Pool B": 22.0,
+            "Pool C": 29.1,
+            "Pool D": 47.9
           },
           "completed_games": [
             {
@@ -4360,14 +4360,14 @@
           "current_t": 4,
           "proj_pts_avg": 32.5,
           "proj_finish": 4.0,
-          "prob_1st_pct": 1.5,
-          "prob_top2_pct": 23.4,
-          "prob_top4_pct": 62.6,
+          "prob_1st_pct": 1.4,
+          "prob_top2_pct": 23.0,
+          "prob_top4_pct": 62.7,
           "pool_probs": {
-            "Pool A": 1.5,
-            "Pool B": 22.2,
-            "Pool C": 29.1,
-            "Pool D": 47.2
+            "Pool A": 1.4,
+            "Pool B": 21.9,
+            "Pool C": 29.2,
+            "Pool D": 47.4
           },
           "completed_games": [
             {
@@ -4599,14 +4599,14 @@
           "current_t": 1,
           "proj_pts_avg": 32.5,
           "proj_finish": 4.1,
-          "prob_1st_pct": 2.3,
-          "prob_top2_pct": 23.6,
-          "prob_top4_pct": 60.3,
+          "prob_1st_pct": 2.8,
+          "prob_top2_pct": 24.2,
+          "prob_top4_pct": 60.1,
           "pool_probs": {
-            "Pool A": 2.3,
+            "Pool A": 2.8,
             "Pool B": 21.6,
-            "Pool C": 29.7,
-            "Pool D": 46.5
+            "Pool C": 29.3,
+            "Pool D": 46.3
           },
           "completed_games": [
             {
@@ -4834,16 +4834,16 @@
           "current_w": 7,
           "current_l": 4,
           "current_t": 5,
-          "proj_pts_avg": 29.1,
+          "proj_pts_avg": 29.2,
           "proj_finish": 5.9,
           "prob_1st_pct": 0.1,
-          "prob_top2_pct": 3.0,
-          "prob_top4_pct": 19.9,
+          "prob_top2_pct": 3.2,
+          "prob_top4_pct": 20.1,
           "pool_probs": {
             "Pool A": 0.1,
             "Pool B": 5.7,
-            "Pool C": 44.9,
-            "Pool D": 49.3
+            "Pool C": 44.2,
+            "Pool D": 50.0
           },
           "completed_games": [
             {
@@ -5078,12 +5078,12 @@
           "proj_pts_avg": 28.9,
           "proj_finish": 6.0,
           "prob_1st_pct": 0.1,
-          "prob_top2_pct": 3.0,
-          "prob_top4_pct": 18.5,
+          "prob_top2_pct": 3.2,
+          "prob_top4_pct": 18.9,
           "pool_probs": {
             "Pool A": 0.1,
-            "Pool B": 8.8,
-            "Pool C": 43.3,
+            "Pool B": 9.2,
+            "Pool C": 42.9,
             "Pool D": 47.8
           },
           "completed_games": [
@@ -5313,15 +5313,15 @@
           "current_l": 6,
           "current_t": 3,
           "proj_pts_avg": 25.0,
-          "proj_finish": 8.0,
+          "proj_finish": 7.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
-          "prob_top4_pct": 1.5,
+          "prob_top4_pct": 1.6,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 32.5,
-            "Pool C": 56.3,
-            "Pool D": 11.2
+            "Pool B": 32.1,
+            "Pool C": 56.8,
+            "Pool D": 11.1
           },
           "completed_games": [
             {
@@ -5556,9 +5556,9 @@
           "prob_top4_pct": 0.2,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 66.9,
-            "Pool C": 30.1,
-            "Pool D": 3.0
+            "Pool B": 67.3,
+            "Pool C": 29.8,
+            "Pool D": 2.8
           },
           "completed_games": [
             {
@@ -5797,8 +5797,8 @@
           "prob_top4_pct": 0.0,
           "pool_probs": {
             "Pool A": 1.5,
-            "Pool B": 89.7,
-            "Pool C": 8.5,
+            "Pool B": 89.9,
+            "Pool C": 8.4,
             "Pool D": 0.3
           },
           "completed_games": [
@@ -6503,10 +6503,10 @@
           "current_w": 12,
           "current_l": 1,
           "current_t": 2,
-          "proj_pts_avg": 43.3,
+          "proj_pts_avg": 43.4,
           "proj_finish": 1.2,
-          "prob_1st_pct": 83.4,
-          "prob_top2_pct": 96.0,
+          "prob_1st_pct": 83.6,
+          "prob_top2_pct": 96.1,
           "prob_top4_pct": 100.0,
           "pool_probs": {
             "Pool A": 84.3,
@@ -6749,12 +6749,12 @@
           "current_t": 2,
           "proj_pts_avg": 37.6,
           "proj_finish": 2.8,
-          "prob_1st_pct": 8.7,
-          "prob_top2_pct": 41.7,
+          "prob_1st_pct": 8.2,
+          "prob_top2_pct": 41.6,
           "prob_top4_pct": 97.5,
           "pool_probs": {
-            "Pool A": 36.5,
-            "Pool B": 63.5
+            "Pool A": 36.2,
+            "Pool B": 63.8
           },
           "completed_games": [
             {
@@ -6993,12 +6993,12 @@
           "current_t": 7,
           "proj_pts_avg": 37.4,
           "proj_finish": 2.9,
-          "prob_1st_pct": 3.7,
+          "prob_1st_pct": 3.9,
           "prob_top2_pct": 38.0,
           "prob_top4_pct": 96.9,
           "pool_probs": {
-            "Pool A": 29.2,
-            "Pool B": 70.8
+            "Pool A": 29.6,
+            "Pool B": 70.4
           },
           "completed_games": [
             {
@@ -7238,11 +7238,11 @@
           "proj_pts_avg": 36.7,
           "proj_finish": 3.2,
           "prob_1st_pct": 4.2,
-          "prob_top2_pct": 24.0,
-          "prob_top4_pct": 95.0,
+          "prob_top2_pct": 24.2,
+          "prob_top4_pct": 94.6,
           "pool_probs": {
-            "Pool A": 42.4,
-            "Pool B": 57.6
+            "Pool A": 42.1,
+            "Pool B": 57.9
           },
           "completed_games": [
             {
@@ -7482,11 +7482,11 @@
           "proj_pts_avg": 29.1,
           "proj_finish": 5.3,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
-          "prob_top4_pct": 6.9,
+          "prob_top2_pct": 0.2,
+          "prob_top4_pct": 7.4,
           "pool_probs": {
-            "Pool A": 41.7,
-            "Pool B": 58.3
+            "Pool A": 41.8,
+            "Pool B": 58.2
           },
           "completed_games": [
             {
@@ -7725,14 +7725,14 @@
           "current_w": 7,
           "current_l": 7,
           "current_t": 2,
-          "proj_pts_avg": 27.8,
-          "proj_finish": 5.6,
+          "proj_pts_avg": 27.7,
+          "proj_finish": 5.7,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
-          "prob_top4_pct": 3.7,
+          "prob_top2_pct": 0.0,
+          "prob_top4_pct": 3.5,
           "pool_probs": {
-            "Pool A": 57.2,
-            "Pool B": 42.8
+            "Pool A": 56.5,
+            "Pool B": 43.5
           },
           "completed_games": [
             {
@@ -7977,8 +7977,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 44.8,
-            "Pool B": 55.2
+            "Pool A": 45.8,
+            "Pool B": 54.2
           },
           "completed_games": [
             {
@@ -8227,8 +8227,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 63.6,
-            "Pool B": 36.4
+            "Pool A": 63.3,
+            "Pool B": 36.7
           },
           "completed_games": [
             {
@@ -8467,8 +8467,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 14.8,
-            "Pool B": 85.2
+            "Pool A": 14.6,
+            "Pool B": 85.4
           },
           "completed_games": [
             {
@@ -8711,14 +8711,14 @@
           "current_w": 1,
           "current_l": 13,
           "current_t": 1,
-          "proj_pts_avg": 6.8,
+          "proj_pts_avg": 6.9,
           "proj_finish": 9.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 85.6,
-            "Pool B": 14.4
+            "Pool A": 85.7,
+            "Pool B": 14.3
           },
           "completed_games": [
             {
@@ -8961,12 +8961,12 @@
           "current_t": 0,
           "proj_pts_avg": 42.9,
           "proj_finish": 1.2,
-          "prob_1st_pct": 81.2,
+          "prob_1st_pct": 81.0,
           "prob_top2_pct": 97.5,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Group A": 81.2,
-            "Group B": 16.3,
+            "Group A": 81.0,
+            "Group B": 16.5,
             "Group C": 2.5
           },
           "completed_games": [
@@ -9205,12 +9205,12 @@
           "current_t": 1,
           "proj_pts_avg": 40.3,
           "proj_finish": 1.9,
-          "prob_1st_pct": 16.8,
+          "prob_1st_pct": 17.2,
           "prob_top2_pct": 89.9,
-          "prob_top4_pct": 99.9,
+          "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Group A": 16.8,
-            "Group B": 73.2,
+            "Group A": 17.2,
+            "Group B": 72.8,
             "Group C": 10.0
           },
           "completed_games": [
@@ -9449,13 +9449,13 @@
           "current_t": 5,
           "proj_pts_avg": 36.1,
           "proj_finish": 3.0,
-          "prob_1st_pct": 2.0,
-          "prob_top2_pct": 12.2,
+          "prob_1st_pct": 1.8,
+          "prob_top2_pct": 12.3,
           "prob_top4_pct": 96.6,
           "pool_probs": {
-            "Group A": 2.6,
-            "Group B": 13.0,
-            "Group C": 84.4
+            "Group A": 2.5,
+            "Group B": 13.2,
+            "Group C": 84.3
           },
           "completed_games": [
             {
@@ -9681,6 +9681,244 @@
           ]
         },
         {
+          "team_name": "Guelph Gryphons",
+          "mhr_rating": 84.23,
+          "effective_rating": 84.1,
+          "gamesheet_rating": 84.04,
+          "gamesheet_weight_pct": 65.2,
+          "current_gp": 15,
+          "current_pts": 17,
+          "current_w": 7,
+          "current_l": 5,
+          "current_t": 3,
+          "proj_pts_avg": 30.1,
+          "proj_finish": 4.9,
+          "prob_1st_pct": 0.0,
+          "prob_top2_pct": 0.1,
+          "prob_top4_pct": 43.4,
+          "pool_probs": {
+            "Group A": 26.7,
+            "Group B": 28.2,
+            "Group C": 45.2
+          },
+          "completed_games": [
+            {
+              "date": "Dec 1, 2026",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": false,
+              "team_goals": 8,
+              "opp_goals": 5,
+              "result": "W",
+              "location": "Gale (4 - Centennial)"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "opponent": "Halton Hills Thunder",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "Acton (B)"
+            },
+            {
+              "date": "Dec 7, 2026",
+              "opponent": "Norfolk Knights",
+              "is_home": true,
+              "team_goals": 11,
+              "opp_goals": 7,
+              "result": "W",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Nov 14, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Chedoke (Red)"
+            },
+            {
+              "date": "Nov 16, 2026",
+              "opponent": "Oakville Rangers",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 3,
+              "result": "L",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Nov 2, 2026",
+              "opponent": "Burlington Eagles",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 1,
+              "result": "T",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Nov 7, 2026",
+              "opponent": "Milton Winterhawks",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 6,
+              "result": "L",
+              "location": "MSC (D)"
+            },
+            {
+              "date": "Nov 9, 2026",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 4,
+              "result": "T",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Oct 17, 2026",
+              "opponent": "Oakville Rangers",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 4,
+              "result": "T",
+              "location": "Joshua Creek (Red)"
+            },
+            {
+              "date": "Oct 19, 2026",
+              "opponent": "Glancaster Bombers",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Oct 23, 2026",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": true,
+              "team_goals": 5,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Oct 26, 2026",
+              "opponent": "Milton Winterhawks",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Oct 31, 2026",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": false,
+              "team_goals": 0,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "S-H SEC (Sportsplex) (1)"
+            },
+            {
+              "date": "Oct 4, 2026",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Fleming (Fleming)"
+            },
+            {
+              "date": "Oct 5, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "WERC (2)"
+            }
+          ],
+          "upcoming_games": [
+            {
+              "date": "2026-12-12",
+              "time": "13:30",
+              "opponent": "Norfolk Knights",
+              "is_home": false,
+              "location": "Port Dover"
+            },
+            {
+              "date": "2026-12-14",
+              "time": "18:15",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": true,
+              "location": "WERC (2)"
+            },
+            {
+              "date": "2026-12-16",
+              "time": "20:00",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": false,
+              "location": "Fergus (A)"
+            },
+            {
+              "date": "2026-12-18",
+              "time": "19:15",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": true,
+              "location": "West End Recreation Centre (2)"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "18:35",
+              "opponent": "Burlington Eagles",
+              "is_home": false,
+              "location": "Appleby (1)"
+            },
+            {
+              "date": "2026-12-21",
+              "time": "19:15",
+              "opponent": "Flamborough Sabres",
+              "is_home": true,
+              "location": "West End Recreation Centre (2)"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "13:40",
+              "opponent": "Glancaster Bombers",
+              "is_home": false,
+              "location": "Morgan (B)"
+            },
+            {
+              "date": "2027-01-04",
+              "time": "19:00",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": true,
+              "location": "West End Recreation Centre (1)"
+            },
+            {
+              "date": "2027-01-12",
+              "time": "19:30",
+              "opponent": "Flamborough Sabres",
+              "is_home": false,
+              "location": "Harry Howell (B)"
+            },
+            {
+              "date": "2027-01-18",
+              "time": "20:40",
+              "opponent": "Halton Hills Thunder",
+              "is_home": true,
+              "location": "South End Community Centre (2)"
+            },
+            {
+              "date": "2027-01-19",
+              "time": "19:30",
+              "opponent": "Flamborough Sabres",
+              "is_home": false,
+              "location": "Harry Howell (B)"
+            }
+          ]
+        },
+        {
           "team_name": "West Niagara Flying Aces",
           "mhr_rating": 83.4,
           "effective_rating": 83.47,
@@ -9691,15 +9929,15 @@
           "current_w": 10,
           "current_l": 5,
           "current_t": 5,
-          "proj_pts_avg": 30.2,
+          "proj_pts_avg": 30.1,
           "proj_finish": 4.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.2,
-          "prob_top4_pct": 36.0,
+          "prob_top4_pct": 35.6,
           "pool_probs": {
-            "Group A": 26.4,
-            "Group B": 37.3,
-            "Group C": 36.3
+            "Group A": 26.9,
+            "Group B": 37.1,
+            "Group C": 36.0
           },
           "completed_games": [
             {
@@ -9929,244 +10167,6 @@
           ]
         },
         {
-          "team_name": "Guelph Gryphons",
-          "mhr_rating": 84.23,
-          "effective_rating": 84.1,
-          "gamesheet_rating": 84.04,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
-          "current_pts": 17,
-          "current_w": 7,
-          "current_l": 5,
-          "current_t": 3,
-          "proj_pts_avg": 30.1,
-          "proj_finish": 4.9,
-          "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
-          "prob_top4_pct": 43.6,
-          "pool_probs": {
-            "Group A": 26.5,
-            "Group B": 28.0,
-            "Group C": 45.6
-          },
-          "completed_games": [
-            {
-              "date": "Dec 1, 2026",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": false,
-              "team_goals": 8,
-              "opp_goals": 5,
-              "result": "W",
-              "location": "Gale (4 - Centennial)"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "opponent": "Halton Hills Thunder",
-              "is_home": false,
-              "team_goals": 2,
-              "opp_goals": 5,
-              "result": "L",
-              "location": "Acton (B)"
-            },
-            {
-              "date": "Dec 7, 2026",
-              "opponent": "Norfolk Knights",
-              "is_home": true,
-              "team_goals": 11,
-              "opp_goals": 7,
-              "result": "W",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Nov 14, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": false,
-              "team_goals": 5,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Chedoke (Red)"
-            },
-            {
-              "date": "Nov 16, 2026",
-              "opponent": "Oakville Rangers",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 3,
-              "result": "L",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Nov 2, 2026",
-              "opponent": "Burlington Eagles",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 1,
-              "result": "T",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Nov 7, 2026",
-              "opponent": "Milton Winterhawks",
-              "is_home": false,
-              "team_goals": 4,
-              "opp_goals": 6,
-              "result": "L",
-              "location": "MSC (D)"
-            },
-            {
-              "date": "Nov 9, 2026",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 4,
-              "result": "T",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Oct 17, 2026",
-              "opponent": "Oakville Rangers",
-              "is_home": false,
-              "team_goals": 4,
-              "opp_goals": 4,
-              "result": "T",
-              "location": "Joshua Creek (Red)"
-            },
-            {
-              "date": "Oct 19, 2026",
-              "opponent": "Glancaster Bombers",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Oct 23, 2026",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": true,
-              "team_goals": 5,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Oct 26, 2026",
-              "opponent": "Milton Winterhawks",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Oct 31, 2026",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": false,
-              "team_goals": 0,
-              "opp_goals": 5,
-              "result": "L",
-              "location": "S-H SEC (Sportsplex) (1)"
-            },
-            {
-              "date": "Oct 4, 2026",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": false,
-              "team_goals": 4,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Fleming (Fleming)"
-            },
-            {
-              "date": "Oct 5, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 5,
-              "result": "L",
-              "location": "WERC (2)"
-            }
-          ],
-          "upcoming_games": [
-            {
-              "date": "2026-12-12",
-              "time": "13:30",
-              "opponent": "Norfolk Knights",
-              "is_home": false,
-              "location": "Port Dover"
-            },
-            {
-              "date": "2026-12-14",
-              "time": "18:15",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": true,
-              "location": "WERC (2)"
-            },
-            {
-              "date": "2026-12-16",
-              "time": "20:00",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": false,
-              "location": "Fergus (A)"
-            },
-            {
-              "date": "2026-12-18",
-              "time": "19:15",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": true,
-              "location": "West End Recreation Centre (2)"
-            },
-            {
-              "date": "2026-12-20",
-              "time": "18:35",
-              "opponent": "Burlington Eagles",
-              "is_home": false,
-              "location": "Appleby (1)"
-            },
-            {
-              "date": "2026-12-21",
-              "time": "19:15",
-              "opponent": "Flamborough Sabres",
-              "is_home": true,
-              "location": "West End Recreation Centre (2)"
-            },
-            {
-              "date": "2027-01-02",
-              "time": "13:40",
-              "opponent": "Glancaster Bombers",
-              "is_home": false,
-              "location": "Morgan (B)"
-            },
-            {
-              "date": "2027-01-04",
-              "time": "19:00",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": true,
-              "location": "West End Recreation Centre (1)"
-            },
-            {
-              "date": "2027-01-12",
-              "time": "19:30",
-              "opponent": "Flamborough Sabres",
-              "is_home": false,
-              "location": "Harry Howell (B)"
-            },
-            {
-              "date": "2027-01-18",
-              "time": "20:40",
-              "opponent": "Halton Hills Thunder",
-              "is_home": true,
-              "location": "South End Community Centre (2)"
-            },
-            {
-              "date": "2027-01-19",
-              "time": "19:30",
-              "opponent": "Flamborough Sabres",
-              "is_home": false,
-              "location": "Harry Howell (B)"
-            }
-          ]
-        },
-        {
           "team_name": "Halton Hills Thunder",
           "mhr_rating": 84.05,
           "effective_rating": 83.94,
@@ -10181,11 +10181,11 @@
           "proj_finish": 5.5,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 22.7,
+          "prob_top4_pct": 23.3,
           "pool_probs": {
-            "Group A": 44.7,
-            "Group B": 28.9,
-            "Group C": 26.4
+            "Group A": 44.4,
+            "Group B": 28.7,
+            "Group C": 26.9
           },
           "completed_games": [
             {
@@ -10421,15 +10421,15 @@
           "current_w": 6,
           "current_l": 7,
           "current_t": 5,
-          "proj_pts_avg": 24.2,
-          "proj_finish": 7.7,
+          "proj_pts_avg": 24.3,
+          "proj_finish": 7.6,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.8,
           "pool_probs": {
-            "Group A": 45.5,
-            "Group B": 26.0,
-            "Group C": 28.4
+            "Group A": 46.0,
+            "Group B": 25.7,
+            "Group C": 28.3
           },
           "completed_games": [
             {
@@ -10671,9 +10671,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.2,
           "pool_probs": {
-            "Group A": 36.1,
-            "Group B": 24.8,
-            "Group C": 39.1
+            "Group A": 35.4,
+            "Group B": 25.3,
+            "Group C": 39.3
           },
           "completed_games": [
             {
@@ -10919,9 +10919,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.2,
           "pool_probs": {
-            "Group A": 19.1,
-            "Group B": 50.3,
-            "Group C": 30.6
+            "Group A": 19.0,
+            "Group B": 50.5,
+            "Group C": 30.5
           },
           "completed_games": [
             {
@@ -11157,9 +11157,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 21.5,
+            "Group A": 21.6,
             "Group B": 44.9,
-            "Group C": 33.6
+            "Group C": 33.5
           },
           "completed_games": [
             {
@@ -11399,8 +11399,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 14.6,
-            "Group B": 45.5,
+            "Group A": 14.5,
+            "Group B": 45.6,
             "Group C": 39.9
           },
           "completed_games": [
@@ -11644,8 +11644,8 @@
           "prob_top4_pct": 0.0,
           "pool_probs": {
             "Group A": 64.8,
-            "Group B": 11.8,
-            "Group C": 23.4
+            "Group B": 11.6,
+            "Group C": 23.5
           },
           "completed_games": [
             {
@@ -12127,14 +12127,14 @@
           "current_t": 1,
           "proj_pts_avg": 38.1,
           "proj_finish": 1.7,
-          "prob_1st_pct": 60.5,
-          "prob_top2_pct": 81.7,
-          "prob_top4_pct": 97.4,
+          "prob_1st_pct": 60.2,
+          "prob_top2_pct": 81.6,
+          "prob_top4_pct": 97.2,
           "pool_probs": {
-            "Pool A": 60.5,
-            "Pool B": 21.2,
+            "Pool A": 60.2,
+            "Pool B": 21.4,
             "Pool C": 10.6,
-            "Pool D": 7.7
+            "Pool D": 7.9
           },
           "completed_games": [
             {
@@ -12372,14 +12372,14 @@
           "current_t": 1,
           "proj_pts_avg": 35.0,
           "proj_finish": 3.3,
-          "prob_1st_pct": 14.6,
-          "prob_top2_pct": 37.1,
-          "prob_top4_pct": 76.7,
+          "prob_1st_pct": 14.7,
+          "prob_top2_pct": 37.0,
+          "prob_top4_pct": 76.6,
           "pool_probs": {
-            "Pool A": 14.6,
-            "Pool B": 22.6,
-            "Pool C": 26.2,
-            "Pool D": 36.6
+            "Pool A": 14.7,
+            "Pool B": 22.4,
+            "Pool C": 26.4,
+            "Pool D": 36.5
           },
           "completed_games": [
             {
@@ -12612,15 +12612,15 @@
           "current_l": 4,
           "current_t": 1,
           "proj_pts_avg": 34.8,
-          "proj_finish": 3.5,
-          "prob_1st_pct": 11.4,
-          "prob_top2_pct": 33.6,
-          "prob_top4_pct": 73.1,
+          "proj_finish": 3.4,
+          "prob_1st_pct": 11.3,
+          "prob_top2_pct": 34.0,
+          "prob_top4_pct": 73.4,
           "pool_probs": {
-            "Pool A": 11.4,
-            "Pool B": 22.2,
+            "Pool A": 11.3,
+            "Pool B": 22.7,
             "Pool C": 25.7,
-            "Pool D": 40.6
+            "Pool D": 40.3
           },
           "completed_games": [
             {
@@ -12851,15 +12851,15 @@
           "current_l": 4,
           "current_t": 2,
           "proj_pts_avg": 33.6,
-          "proj_finish": 4.2,
+          "proj_finish": 4.3,
           "prob_1st_pct": 4.5,
-          "prob_top2_pct": 18.6,
-          "prob_top4_pct": 54.4,
+          "prob_top2_pct": 17.9,
+          "prob_top4_pct": 54.1,
           "pool_probs": {
             "Pool A": 4.5,
-            "Pool B": 14.3,
-            "Pool C": 26.7,
-            "Pool D": 54.5
+            "Pool B": 13.6,
+            "Pool C": 26.9,
+            "Pool D": 55.1
           },
           "completed_games": [
             {
@@ -13092,13 +13092,13 @@
           "proj_pts_avg": 33.4,
           "proj_finish": 4.3,
           "prob_1st_pct": 5.3,
-          "prob_top2_pct": 17.1,
-          "prob_top4_pct": 52.9,
+          "prob_top2_pct": 17.4,
+          "prob_top4_pct": 53.0,
           "pool_probs": {
             "Pool A": 5.3,
-            "Pool B": 12.0,
-            "Pool C": 26.1,
-            "Pool D": 56.6
+            "Pool B": 12.3,
+            "Pool C": 26.0,
+            "Pool D": 56.4
           },
           "completed_games": [
             {
@@ -13332,14 +13332,14 @@
           "current_t": 1,
           "proj_pts_avg": 31.9,
           "proj_finish": 5.0,
-          "prob_1st_pct": 3.7,
-          "prob_top2_pct": 11.0,
-          "prob_top4_pct": 35.4,
+          "prob_1st_pct": 4.1,
+          "prob_top2_pct": 11.2,
+          "prob_top4_pct": 35.9,
           "pool_probs": {
-            "Pool A": 3.7,
-            "Pool B": 8.9,
+            "Pool A": 4.1,
+            "Pool B": 8.8,
             "Pool C": 31.2,
-            "Pool D": 56.2
+            "Pool D": 55.9
           },
           "completed_games": [
             {
@@ -13567,14 +13567,14 @@
           "current_t": 3,
           "proj_pts_avg": 29.7,
           "proj_finish": 6.4,
-          "prob_1st_pct": 0.1,
-          "prob_top2_pct": 0.9,
-          "prob_top4_pct": 9.5,
+          "prob_1st_pct": 0.0,
+          "prob_top2_pct": 0.8,
+          "prob_top4_pct": 9.1,
           "pool_probs": {
-            "Pool A": 0.1,
-            "Pool B": 3.8,
-            "Pool C": 56.1,
-            "Pool D": 40.0
+            "Pool A": 0.0,
+            "Pool B": 4.1,
+            "Pool C": 55.7,
+            "Pool D": 40.1
           },
           "completed_games": [
             {
@@ -13814,7 +13814,7 @@
           "pool_probs": {
             "Pool A": 0.0,
             "Pool B": 30.2,
-            "Pool C": 64.5,
+            "Pool C": 64.6,
             "Pool D": 5.3
           },
           "completed_games": [
@@ -14052,9 +14052,9 @@
           "prob_top4_pct": 0.2,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 64.7,
-            "Pool C": 32.9,
-            "Pool D": 2.4
+            "Pool B": 64.5,
+            "Pool C": 33.0,
+            "Pool D": 2.5
           },
           "completed_games": [
             {
@@ -14288,8 +14288,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 25.5,
-            "Pool B": 74.5,
+            "Pool A": 25.1,
+            "Pool B": 74.9,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -14529,8 +14529,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 79.5,
-            "Pool B": 20.5,
+            "Pool A": 79.9,
+            "Pool B": 20.1,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -14762,7 +14762,7 @@
           "current_w": 0,
           "current_l": 13,
           "current_t": 0,
-          "proj_pts_avg": 5.8,
+          "proj_pts_avg": 5.7,
           "proj_finish": 11.7,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
@@ -15001,12 +15001,12 @@
           "current_t": 4,
           "proj_pts_avg": 38.5,
           "proj_finish": 1.5,
-          "prob_1st_pct": 61.9,
-          "prob_top2_pct": 89.9,
+          "prob_1st_pct": 61.6,
+          "prob_top2_pct": 90.0,
           "prob_top4_pct": 99.5,
           "pool_probs": {
-            "Pool A": 64.0,
-            "Pool B": 36.0
+            "Pool A": 63.8,
+            "Pool B": 36.2
           },
           "completed_games": [
             {
@@ -15247,14 +15247,14 @@
           "current_w": 8,
           "current_l": 2,
           "current_t": 4,
-          "proj_pts_avg": 37.0,
+          "proj_pts_avg": 37.1,
           "proj_finish": 2.1,
-          "prob_1st_pct": 29.8,
-          "prob_top2_pct": 75.1,
+          "prob_1st_pct": 30.4,
+          "prob_top2_pct": 75.4,
           "prob_top4_pct": 97.6,
           "pool_probs": {
-            "Pool A": 36.6,
-            "Pool B": 63.4
+            "Pool A": 36.9,
+            "Pool B": 63.1
           },
           "completed_games": [
             {
@@ -15489,14 +15489,14 @@
           "current_w": 8,
           "current_l": 4,
           "current_t": 3,
-          "proj_pts_avg": 32.4,
+          "proj_pts_avg": 32.3,
           "proj_finish": 3.6,
           "prob_1st_pct": 4.3,
-          "prob_top2_pct": 17.4,
-          "prob_top4_pct": 75.0,
+          "prob_top2_pct": 17.0,
+          "prob_top4_pct": 74.9,
           "pool_probs": {
-            "Pool A": 38.8,
-            "Pool B": 61.2
+            "Pool A": 38.9,
+            "Pool B": 61.1
           },
           "completed_games": [
             {
@@ -15735,12 +15735,12 @@
           "current_t": 1,
           "proj_pts_avg": 31.3,
           "proj_finish": 4.0,
-          "prob_1st_pct": 3.1,
-          "prob_top2_pct": 12.6,
-          "prob_top4_pct": 63.7,
+          "prob_1st_pct": 3.0,
+          "prob_top2_pct": 12.8,
+          "prob_top4_pct": 63.6,
           "pool_probs": {
-            "Pool A": 42.3,
-            "Pool B": 57.7
+            "Pool A": 42.0,
+            "Pool B": 58.0
           },
           "completed_games": [
             {
@@ -15978,8 +15978,8 @@
           "proj_pts_avg": 30.3,
           "proj_finish": 4.5,
           "prob_1st_pct": 0.7,
-          "prob_top2_pct": 4.4,
-          "prob_top4_pct": 44.8,
+          "prob_top2_pct": 4.3,
+          "prob_top4_pct": 45.3,
           "pool_probs": {
             "Pool A": 49.1,
             "Pool B": 50.9
@@ -16224,11 +16224,11 @@
           "proj_pts_avg": 27.9,
           "proj_finish": 5.3,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.6,
-          "prob_top4_pct": 19.3,
+          "prob_top2_pct": 0.5,
+          "prob_top4_pct": 19.0,
           "pool_probs": {
-            "Pool A": 64.1,
-            "Pool B": 35.9
+            "Pool A": 64.2,
+            "Pool B": 35.8
           },
           "completed_games": [
             {
@@ -16477,8 +16477,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 42.2,
-            "Pool B": 57.8
+            "Pool A": 41.7,
+            "Pool B": 58.3
           },
           "completed_games": [
             {
@@ -16725,10 +16725,10 @@
           "proj_finish": 7.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 0.0,
+          "prob_top4_pct": 0.1,
           "pool_probs": {
-            "Pool A": 41.9,
-            "Pool B": 58.1
+            "Pool A": 41.3,
+            "Pool B": 58.7
           },
           "completed_games": [
             {
@@ -16975,8 +16975,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 61.0,
-            "Pool B": 39.0
+            "Pool A": 61.3,
+            "Pool B": 38.7
           },
           "completed_games": [
             {
@@ -17223,8 +17223,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 60.0,
-            "Pool B": 40.0
+            "Pool A": 60.8,
+            "Pool B": 39.2
           },
           "completed_games": [
             {
