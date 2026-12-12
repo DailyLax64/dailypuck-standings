@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:01:31.724731+00:00",
+  "generated_at": "2026-12-12T02:06:55.763137+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -901,8 +901,8 @@
       "league": "Lakeshore",
       "league_id": "15493",
       "cohort": "U11 AA",
-      "team_id": "534519",
-      "team_name": "AJAX-PICKERING AA U11",
+      "team_id": "534496",
+      "team_name": "PETERBOROUGH AA U11",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -917,8 +917,8 @@
       "league": "Lakeshore",
       "league_id": "15493",
       "cohort": "U11 AA",
-      "team_id": "534496",
-      "team_name": "PETERBOROUGH AA U11",
+      "team_id": "534519",
+      "team_name": "AJAX-PICKERING AA U11",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5412,6 +5412,22 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3237362",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 17, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Waterford (Waterford)",
+      "home_id": "537296",
+      "home_name": "Norfolk Knights",
+      "home_goals": null,
+      "visitor_id": "534746",
+      "visitor_name": "Glancaster Bombers",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -8361,15 +8377,15 @@
       "league_id": "15489",
       "cohort": "U11 AA",
       "date": "Dec 11, 2026",
-      "time": "6:00 PM",
-      "status": "scheduled",
+      "time": "5:00 PM",
+      "status": "final",
       "location": "Stouffville (Pad A)",
       "home_id": "534092",
       "home_name": "Stouffville Clippers U11 AA",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534121",
       "visitor_name": "Newmarket Renegades U11 AA",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3228121",
@@ -8378,14 +8394,14 @@
       "cohort": "U14 AA",
       "date": "Dec 11, 2026",
       "time": "7:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Tony Rose (A)",
       "home_id": "534166",
       "home_name": "Orangeville Flyers U14 AA",
-      "home_goals": null,
+      "home_goals": 5,
       "visitor_id": "534100",
       "visitor_name": "Newmarket Renegades U14 AA",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3228938",
@@ -8593,6 +8609,22 @@
       "home_goals": null,
       "visitor_id": "534148",
       "visitor_name": "Upper York Admirals U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3237366",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 17, 2026",
+      "time": "8:15 PM",
+      "status": "scheduled",
+      "location": "Eddie Bush (Eddie Bush)",
+      "home_id": "534178",
+      "home_name": "Collingwood Jr. Blues 14 AA",
+      "home_goals": null,
+      "visitor_id": "534100",
+      "visitor_name": "Newmarket Renegades U14 AA",
       "visitor_goals": null
     },
     {
@@ -11146,14 +11178,14 @@
       "cohort": "U11 AA",
       "date": "Dec 11, 2026",
       "time": "6:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Healthy Planet (Gardener)",
       "home_id": "534496",
       "home_name": "PETERBOROUGH AA U11",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534560",
       "visitor_name": "QUINTE WEST AA U11",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3228128",
@@ -11162,14 +11194,14 @@
       "cohort": "U14 AA",
       "date": "Dec 11, 2026",
       "time": "6:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Miskin Law CC (Russelle Toyota)",
       "home_id": "534523",
       "home_name": "PETERBOROUGH AA U14",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534524",
       "visitor_name": "OSHAWA AA U14",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3229393",

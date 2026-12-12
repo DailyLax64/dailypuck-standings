@@ -1,84 +1,7 @@
 {
-  "updated_at": "2026-12-11T09:01:22.070857+00:00",
-  "total_season_games": 870,
+  "updated_at": "2026-12-12T02:06:48.599430+00:00",
+  "total_season_games": 857,
   "games": [
-    {
-      "game_code": "U11AA-RS--009",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-11",
-      "time": "12:40",
-      "status": "played",
-      "home": "Barrie Colts U11 AA",
-      "visitor": "Stouffville Clippers U11 AA",
-      "location": "East Bayfield Arena (Purple)"
-    },
-    {
-      "game_code": "U11AA-016",
-      "cohort": "U11 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-11",
-      "time": "13:15",
-      "status": "played",
-      "home": "BELLEVILLE AA U11",
-      "visitor": "CLARINGTON AA U11",
-      "location": "Quinte SWC (Wally Dever)"
-    },
-    {
-      "game_code": "U11AA-187",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "14:30",
-      "status": "played",
-      "home": "Flamborough Sabres",
-      "visitor": "Niagara Falls Canucks",
-      "location": "Harry Howell Arena (B)"
-    },
-    {
-      "game_code": "U11AA-28",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "15:45",
-      "status": "played",
-      "home": "West Niagara Flying Aces",
-      "visitor": "Brampton 45s",
-      "location": "Fleming Memorial Arena"
-    },
-    {
-      "game_code": "U11AA-155",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "16:00",
-      "status": "played",
-      "home": "Garden City Minor Falcons",
-      "visitor": "Stoney Creek Warriors",
-      "location": "Seymour-Hannah (1)"
-    },
-    {
-      "game_code": "U11AA-RS-43",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-11",
-      "time": "16:00",
-      "status": "played",
-      "home": "Richmond Hill Jaguars U11 AA",
-      "visitor": "Collingwood Jr. Blues 11 AA",
-      "location": "Elvis Stojko"
-    },
-    {
-      "game_code": "U11AA-49",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "17:45",
-      "status": "played",
-      "home": "Norfolk Knights",
-      "visitor": "Burlington Eagles",
-      "location": "Port Dover"
-    },
     {
       "game_code": "U11AA-170",
       "cohort": "U11 AA",
@@ -4854,72 +4777,6 @@
       "location": "Peggy Hill (Arena 2)"
     },
     {
-      "game_code": "U14AA-086",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-11",
-      "time": "14:15",
-      "status": "played",
-      "home": "OSHAWA AA U14",
-      "visitor": "KINGSTON AREA AA U14",
-      "location": "Delpark Homes (3)"
-    },
-    {
-      "game_code": "U14AA-115",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-11",
-      "time": "14:30",
-      "status": "played",
-      "home": "QUINTE WEST AA U14",
-      "visitor": "NORTH DURHAM AA U14",
-      "location": "Duncan McDonald (1)"
-    },
-    {
-      "game_code": "U14AA-117",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "16:30",
-      "status": "played",
-      "home": "Burlington Eagles",
-      "visitor": "Oakville Rangers",
-      "location": "Appleby (1)"
-    },
-    {
-      "game_code": "U14AA-143",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "17:00",
-      "status": "played",
-      "home": "West Niagara Flying Aces",
-      "visitor": "Flamborough Sabres",
-      "location": "Fleming Memorial Arena"
-    },
-    {
-      "game_code": "U14AA-029",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-11",
-      "time": "19:15",
-      "status": "played",
-      "home": "CLARINGTON AA U14",
-      "visitor": "BELLEVILLE AA U14",
-      "location": "G.B. Rickard (Toyota)"
-    },
-    {
-      "game_code": "U14AA-42",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-11",
-      "time": "19:40",
-      "status": "played",
-      "home": "Glancaster Bombers",
-      "visitor": "Garden City Minor Falcons",
-      "location": "Morgan (B)"
-    },
-    {
       "game_code": "U14AA-33",
       "cohort": "U14 AA",
       "league": "Tri-County",
@@ -7208,17 +7065,6 @@
       "location": "Quinte SWC (Wally Dever)"
     },
     {
-      "game_code": "U14AA-118",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-11-29",
-      "time": "18:45",
-      "status": "played",
-      "home": "QUINTE WEST AA U14",
-      "visitor": "OSHAWA AA U14",
-      "location": "Duncan McDonald (1)"
-    },
-    {
       "game_code": "U14AA-134",
       "cohort": "U14 AA",
       "league": "Tri-County",
@@ -8603,6 +8449,17 @@
       "home": "Barrie Colts U14 AA",
       "visitor": "TNT Tornados U14 AA",
       "location": "East Bayfield Arena (Purple)"
+    },
+    {
+      "game_code": "U14AA-118",
+      "cohort": "U14 AA",
+      "league": "Lakeshore",
+      "date": "2027-01-07",
+      "time": "18:45",
+      "status": "scheduled",
+      "home": "QUINTE WEST AA U14",
+      "visitor": "OSHAWA AA U14",
+      "location": "Duncan McDonald (1)"
     },
     {
       "game_code": "U14AA-157",
