@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:02:07.535517+00:00",
+  "generated_at": "2026-12-14T00:28:47.089909+00:00",
   "simulations_count": 25000,
   "results": {
     "U11 AA": {
@@ -16,14 +16,14 @@
           "current_l": 2,
           "current_t": 2,
           "proj_pts_avg": 39.0,
-          "proj_finish": 1.4,
-          "prob_1st_pct": 72.6,
-          "prob_top2_pct": 89.1,
-          "prob_top4_pct": 98.5,
+          "proj_finish": 1.5,
+          "prob_1st_pct": 69.0,
+          "prob_top2_pct": 87.6,
+          "prob_top4_pct": 98.2,
           "pool_probs": {
-            "Group A": 73.0,
-            "Group B": 17.6,
-            "Group C": 9.4
+            "Group A": 69.4,
+            "Group B": 19.9,
+            "Group C": 10.7
           },
           "completed_games": [
             {
@@ -242,6 +242,488 @@
           ]
         },
         {
+          "team_name": "Centre Wellington Fusion",
+          "mhr_rating": 88.4,
+          "effective_rating": 87.84,
+          "gamesheet_rating": 87.54,
+          "gamesheet_weight_pct": 65.2,
+          "current_gp": 15,
+          "current_pts": 22,
+          "current_w": 10,
+          "current_l": 3,
+          "current_t": 2,
+          "proj_pts_avg": 35.1,
+          "proj_finish": 3.4,
+          "prob_1st_pct": 12.0,
+          "prob_top2_pct": 35.3,
+          "prob_top4_pct": 75.3,
+          "pool_probs": {
+            "Group A": 20.1,
+            "Group B": 37.3,
+            "Group C": 42.6
+          },
+          "completed_games": [
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Flamborough Sabres",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Harry Howell (B)"
+            },
+            {
+              "date": "Dec 9, 2026",
+              "opponent": "Burlington Eagles",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 3,
+              "result": "T",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Nov 11, 2026",
+              "opponent": "Stoney Creek Warriors",
+              "is_home": true,
+              "team_goals": 8,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Nov 28, 2026",
+              "opponent": "Halton Hills Thunder",
+              "is_home": false,
+              "team_goals": 6,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Acton (B)"
+            },
+            {
+              "date": "Nov 29, 2026",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": true,
+              "team_goals": 0,
+              "opp_goals": 0,
+              "result": "T",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Nov 4, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Nov 7, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": false,
+              "team_goals": 6,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Parkdale (Parkdale)"
+            },
+            {
+              "date": "Oct 10, 2026",
+              "opponent": "Glancaster Bombers",
+              "is_home": false,
+              "team_goals": 7,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Morgan (B)"
+            },
+            {
+              "date": "Oct 14, 2026",
+              "opponent": "Halton Hills Thunder",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Oct 21, 2026",
+              "opponent": "Oakville Rangers",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Oct 24, 2026",
+              "opponent": "Norfolk Knights",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "Port Dover (Port Dover)"
+            },
+            {
+              "date": "Oct 25, 2026",
+              "opponent": "Burlington Eagles",
+              "is_home": false,
+              "team_goals": 0,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Appleby (1)"
+            },
+            {
+              "date": "Oct 3, 2026",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Oct 7, 2026",
+              "opponent": "Brampton 45s",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Elora (Elora)"
+            },
+            {
+              "date": "Oct 9, 2026",
+              "opponent": "Brampton 45s",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Earnscliffe (2)"
+            }
+          ],
+          "upcoming_games": [
+            {
+              "date": "2026-12-16",
+              "time": "18:35",
+              "opponent": "Flamborough Sabres",
+              "is_home": true,
+              "location": "Jefferson Elora Community Centre"
+            },
+            {
+              "date": "2026-12-19",
+              "time": "17:00",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": false,
+              "location": "Seymour-Hannah (1)"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "15:15",
+              "opponent": "Norfolk Knights",
+              "is_home": true,
+              "location": "Jefferson Elora Community Centre"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "15:30",
+              "opponent": "Stoney Creek Warriors",
+              "is_home": false,
+              "location": "Valley Park arena"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "18:30",
+              "opponent": "Guelph Gryphons",
+              "is_home": true,
+              "location": "Jefferson Elora Community Centre"
+            },
+            {
+              "date": "2027-01-09",
+              "time": "17:15",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": false,
+              "location": "Gale (4 - Centennial)"
+            },
+            {
+              "date": "2027-01-10",
+              "time": "13:30",
+              "opponent": "Oakville Rangers",
+              "is_home": false,
+              "location": "Trafalgar Park"
+            },
+            {
+              "date": "2027-01-13",
+              "time": "18:35",
+              "opponent": "Milton Winterhawks",
+              "is_home": true,
+              "location": "Jefferson Elora Community Centre"
+            },
+            {
+              "date": "2027-01-16",
+              "time": "13:30",
+              "opponent": "Guelph Gryphons",
+              "is_home": false,
+              "location": "WERC (1)"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "14:30",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": false,
+              "location": "Fleming"
+            },
+            {
+              "date": "2027-01-19",
+              "time": "18:20",
+              "opponent": "Glancaster Bombers",
+              "is_home": true,
+              "location": "Centre Wellington Community Sportsplex (Pad A)"
+            }
+          ]
+        },
+        {
+          "team_name": "Guelph Gryphons",
+          "mhr_rating": 87.2,
+          "effective_rating": 87.26,
+          "gamesheet_rating": 87.29,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
+          "current_pts": 27,
+          "current_w": 12,
+          "current_l": 3,
+          "current_t": 3,
+          "proj_pts_avg": 35.1,
+          "proj_finish": 3.4,
+          "prob_1st_pct": 9.1,
+          "prob_top2_pct": 33.9,
+          "prob_top4_pct": 76.3,
+          "pool_probs": {
+            "Group A": 17.2,
+            "Group B": 39.0,
+            "Group C": 43.8
+          },
+          "completed_games": [
+            {
+              "date": "Dec 12, 2026",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 1,
+              "result": "T",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Stoney Creek Warriors",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 4,
+              "result": "W",
+              "location": "Valley Park (Valley Park)"
+            },
+            {
+              "date": "Dec 6, 2026",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "S-H SEC (Sportsplex) (1)"
+            },
+            {
+              "date": "Dec 7, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "WERC (2)"
+            },
+            {
+              "date": "Nov 1, 2026",
+              "opponent": "Brampton 45s",
+              "is_home": true,
+              "team_goals": 5,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Nov 14, 2026",
+              "opponent": "Glancaster Bombers",
+              "is_home": true,
+              "team_goals": 5,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Nov 16, 2026",
+              "opponent": "Milton Winterhawks",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "MSC (D)"
+            },
+            {
+              "date": "Nov 23, 2026",
+              "opponent": "Oakville Rangers",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 1,
+              "result": "T",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Nov 27, 2026",
+              "opponent": "Brampton 45s",
+              "is_home": false,
+              "team_goals": 7,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "Susan Fennell (1)"
+            },
+            {
+              "date": "Nov 29, 2026",
+              "opponent": "Hamilton Steel",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Parkdale (Parkdale)"
+            },
+            {
+              "date": "Nov 7, 2026",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Nov 8, 2026",
+              "opponent": "Halton Hills Thunder",
+              "is_home": false,
+              "team_goals": 7,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Acton (B)"
+            },
+            {
+              "date": "Oct 10, 2026",
+              "opponent": "Flamborough Sabres",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 3,
+              "result": "L",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Oct 17, 2026",
+              "opponent": "Milton Winterhawks",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 2,
+              "result": "T",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Oct 18, 2026",
+              "opponent": "Flamborough Sabres",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Harry Howell (B)"
+            },
+            {
+              "date": "Oct 31, 2026",
+              "opponent": "Halton Hills Thunder",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "WERC (1)"
+            },
+            {
+              "date": "Oct 4, 2026",
+              "opponent": "West Niagara Flying Aces",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "Arena"
+            },
+            {
+              "date": "Oct 8, 2026",
+              "opponent": "Oakville Rangers",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Joshua Creek (Red)"
+            }
+          ],
+          "upcoming_games": [
+            {
+              "date": "2026-12-19",
+              "time": "13:30",
+              "opponent": "Stoney Creek Warriors",
+              "is_home": true,
+              "location": "WERC (1)"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "17:45",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": false,
+              "location": "Gale (4 - Centennial)"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "13:30",
+              "opponent": "Garden City Minor Falcons",
+              "is_home": true,
+              "location": "WERC (1)"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "17:45",
+              "opponent": "Norfolk Knights",
+              "is_home": false,
+              "location": "Port Dover Arena"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "18:30",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": false,
+              "location": "Jefferson Elora Community Centre"
+            },
+            {
+              "date": "2027-01-13",
+              "time": "19:15",
+              "opponent": "Burlington Eagles",
+              "is_home": true,
+              "location": "Victoria"
+            },
+            {
+              "date": "2027-01-16",
+              "time": "13:30",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": true,
+              "location": "WERC (1)"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "16:25",
+              "opponent": "Glancaster Bombers",
+              "is_home": false,
+              "location": "Morgan Firestone Arena (A Pad)"
+            }
+          ]
+        },
+        {
           "team_name": "Burlington Eagles",
           "mhr_rating": 87.6,
           "effective_rating": 87.54,
@@ -252,15 +734,15 @@
           "current_w": 11,
           "current_l": 3,
           "current_t": 6,
-          "proj_pts_avg": 34.8,
-          "proj_finish": 3.2,
-          "prob_1st_pct": 8.5,
-          "prob_top2_pct": 35.1,
-          "prob_top4_pct": 80.2,
+          "proj_pts_avg": 34.9,
+          "proj_finish": 3.3,
+          "prob_1st_pct": 7.8,
+          "prob_top2_pct": 31.5,
+          "prob_top4_pct": 80.8,
           "pool_probs": {
-            "Group A": 14.0,
-            "Group B": 39.5,
-            "Group C": 46.5
+            "Group A": 13.2,
+            "Group B": 36.5,
+            "Group C": 50.3
           },
           "completed_games": [
             {
@@ -490,505 +972,36 @@
           ]
         },
         {
-          "team_name": "Guelph Gryphons",
-          "mhr_rating": 87.2,
-          "effective_rating": 87.25,
-          "gamesheet_rating": 87.28,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
-          "current_pts": 25,
-          "current_w": 11,
-          "current_l": 3,
-          "current_t": 3,
-          "proj_pts_avg": 34.3,
-          "proj_finish": 3.8,
-          "prob_1st_pct": 6.3,
-          "prob_top2_pct": 27.2,
-          "prob_top4_pct": 65.8,
-          "pool_probs": {
-            "Group A": 18.5,
-            "Group B": 38.5,
-            "Group C": 43.0
-          },
-          "completed_games": [
-            {
-              "date": "Dec 12, 2026",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 1,
-              "result": "T",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 5,
-              "result": "L",
-              "location": "S-H SEC (Sportsplex) (1)"
-            },
-            {
-              "date": "Dec 7, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "WERC (2)"
-            },
-            {
-              "date": "Nov 1, 2026",
-              "opponent": "Brampton 45s",
-              "is_home": true,
-              "team_goals": 5,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Nov 14, 2026",
-              "opponent": "Glancaster Bombers",
-              "is_home": true,
-              "team_goals": 5,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Nov 16, 2026",
-              "opponent": "Milton Winterhawks",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "MSC (D)"
-            },
-            {
-              "date": "Nov 23, 2026",
-              "opponent": "Oakville Rangers",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 1,
-              "result": "T",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Nov 27, 2026",
-              "opponent": "Brampton 45s",
-              "is_home": false,
-              "team_goals": 7,
-              "opp_goals": 3,
-              "result": "W",
-              "location": "Susan Fennell (1)"
-            },
-            {
-              "date": "Nov 29, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 4,
-              "result": "L",
-              "location": "Parkdale (Parkdale)"
-            },
-            {
-              "date": "Nov 7, 2026",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Nov 8, 2026",
-              "opponent": "Halton Hills Thunder",
-              "is_home": false,
-              "team_goals": 7,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Acton (B)"
-            },
-            {
-              "date": "Oct 10, 2026",
-              "opponent": "Flamborough Sabres",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 3,
-              "result": "L",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Oct 17, 2026",
-              "opponent": "Milton Winterhawks",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 2,
-              "result": "T",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Oct 18, 2026",
-              "opponent": "Flamborough Sabres",
-              "is_home": false,
-              "team_goals": 2,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Harry Howell (B)"
-            },
-            {
-              "date": "Oct 31, 2026",
-              "opponent": "Halton Hills Thunder",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "WERC (1)"
-            },
-            {
-              "date": "Oct 4, 2026",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "Arena"
-            },
-            {
-              "date": "Oct 8, 2026",
-              "opponent": "Oakville Rangers",
-              "is_home": false,
-              "team_goals": 2,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Joshua Creek (Red)"
-            }
-          ],
-          "upcoming_games": [
-            {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "Stoney Creek Warriors",
-              "is_home": false,
-              "location": "Valley Park arena"
-            },
-            {
-              "date": "2026-12-19",
-              "time": "13:30",
-              "opponent": "Stoney Creek Warriors",
-              "is_home": true,
-              "location": "WERC (1)"
-            },
-            {
-              "date": "2026-12-20",
-              "time": "17:45",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": false,
-              "location": "Gale (4 - Centennial)"
-            },
-            {
-              "date": "2027-01-02",
-              "time": "13:30",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": true,
-              "location": "WERC (1)"
-            },
-            {
-              "date": "2027-01-03",
-              "time": "17:45",
-              "opponent": "Norfolk Knights",
-              "is_home": false,
-              "location": "Port Dover Arena"
-            },
-            {
-              "date": "2027-01-06",
-              "time": "18:30",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": false,
-              "location": "Jefferson Elora Community Centre"
-            },
-            {
-              "date": "2027-01-13",
-              "time": "19:15",
-              "opponent": "Burlington Eagles",
-              "is_home": true,
-              "location": "Victoria"
-            },
-            {
-              "date": "2027-01-16",
-              "time": "13:30",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": true,
-              "location": "WERC (1)"
-            },
-            {
-              "date": "2027-01-17",
-              "time": "16:25",
-              "opponent": "Glancaster Bombers",
-              "is_home": false,
-              "location": "Morgan Firestone Arena (A Pad)"
-            }
-          ]
-        },
-        {
-          "team_name": "Centre Wellington Fusion",
-          "mhr_rating": 88.4,
-          "effective_rating": 87.76,
-          "gamesheet_rating": 87.39,
-          "gamesheet_weight_pct": 63.6,
-          "current_gp": 14,
-          "current_pts": 20,
-          "current_w": 9,
-          "current_l": 3,
-          "current_t": 2,
-          "proj_pts_avg": 33.9,
-          "proj_finish": 4.0,
-          "prob_1st_pct": 7.7,
-          "prob_top2_pct": 25.2,
-          "prob_top4_pct": 61.4,
-          "pool_probs": {
-            "Group A": 21.6,
-            "Group B": 36.4,
-            "Group C": 42.0
-          },
-          "completed_games": [
-            {
-              "date": "Dec 9, 2026",
-              "opponent": "Burlington Eagles",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 3,
-              "result": "T",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Nov 11, 2026",
-              "opponent": "Stoney Creek Warriors",
-              "is_home": true,
-              "team_goals": 8,
-              "opp_goals": 3,
-              "result": "W",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Nov 28, 2026",
-              "opponent": "Halton Hills Thunder",
-              "is_home": false,
-              "team_goals": 6,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Acton (B)"
-            },
-            {
-              "date": "Nov 29, 2026",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": true,
-              "team_goals": 0,
-              "opp_goals": 0,
-              "result": "T",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Nov 4, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Nov 7, 2026",
-              "opponent": "Hamilton Steel",
-              "is_home": false,
-              "team_goals": 6,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Parkdale (Parkdale)"
-            },
-            {
-              "date": "Oct 10, 2026",
-              "opponent": "Glancaster Bombers",
-              "is_home": false,
-              "team_goals": 7,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Morgan (B)"
-            },
-            {
-              "date": "Oct 14, 2026",
-              "opponent": "Halton Hills Thunder",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 2,
-              "result": "L",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Oct 21, 2026",
-              "opponent": "Oakville Rangers",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Oct 24, 2026",
-              "opponent": "Norfolk Knights",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "Port Dover (Port Dover)"
-            },
-            {
-              "date": "Oct 25, 2026",
-              "opponent": "Burlington Eagles",
-              "is_home": false,
-              "team_goals": 0,
-              "opp_goals": 2,
-              "result": "L",
-              "location": "Appleby (1)"
-            },
-            {
-              "date": "Oct 3, 2026",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 4,
-              "result": "L",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Oct 7, 2026",
-              "opponent": "Brampton 45s",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Elora (Elora)"
-            },
-            {
-              "date": "Oct 9, 2026",
-              "opponent": "Brampton 45s",
-              "is_home": false,
-              "team_goals": 5,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Earnscliffe (2)"
-            }
-          ],
-          "upcoming_games": [
-            {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "Flamborough Sabres",
-              "is_home": false,
-              "location": "Harry Howell (B)"
-            },
-            {
-              "date": "2026-12-16",
-              "time": "18:35",
-              "opponent": "Flamborough Sabres",
-              "is_home": true,
-              "location": "Jefferson Elora Community Centre"
-            },
-            {
-              "date": "2026-12-19",
-              "time": "17:00",
-              "opponent": "Garden City Minor Falcons",
-              "is_home": false,
-              "location": "Seymour-Hannah (1)"
-            },
-            {
-              "date": "2026-12-20",
-              "time": "15:15",
-              "opponent": "Norfolk Knights",
-              "is_home": true,
-              "location": "Jefferson Elora Community Centre"
-            },
-            {
-              "date": "2027-01-02",
-              "time": "15:30",
-              "opponent": "Stoney Creek Warriors",
-              "is_home": false,
-              "location": "Valley Park arena"
-            },
-            {
-              "date": "2027-01-06",
-              "time": "18:30",
-              "opponent": "Guelph Gryphons",
-              "is_home": true,
-              "location": "Jefferson Elora Community Centre"
-            },
-            {
-              "date": "2027-01-09",
-              "time": "17:15",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": false,
-              "location": "Gale (4 - Centennial)"
-            },
-            {
-              "date": "2027-01-10",
-              "time": "13:30",
-              "opponent": "Oakville Rangers",
-              "is_home": false,
-              "location": "Trafalgar Park"
-            },
-            {
-              "date": "2027-01-13",
-              "time": "18:35",
-              "opponent": "Milton Winterhawks",
-              "is_home": true,
-              "location": "Jefferson Elora Community Centre"
-            },
-            {
-              "date": "2027-01-16",
-              "time": "13:30",
-              "opponent": "Guelph Gryphons",
-              "is_home": false,
-              "location": "WERC (1)"
-            },
-            {
-              "date": "2027-01-17",
-              "time": "14:30",
-              "opponent": "West Niagara Flying Aces",
-              "is_home": false,
-              "location": "Fleming"
-            },
-            {
-              "date": "2027-01-19",
-              "time": "18:20",
-              "opponent": "Glancaster Bombers",
-              "is_home": true,
-              "location": "Centre Wellington Community Sportsplex (Pad A)"
-            }
-          ]
-        },
-        {
           "team_name": "Flamborough Sabres",
           "mhr_rating": 87.4,
-          "effective_rating": 87.42,
-          "gamesheet_rating": 87.44,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
+          "effective_rating": 87.37,
+          "gamesheet_rating": 87.36,
+          "gamesheet_weight_pct": 66.7,
+          "current_gp": 16,
           "current_pts": 19,
           "current_w": 9,
-          "current_l": 5,
+          "current_l": 6,
           "current_t": 1,
-          "proj_pts_avg": 33.2,
-          "proj_finish": 4.3,
-          "prob_1st_pct": 3.5,
-          "prob_top2_pct": 16.4,
-          "prob_top4_pct": 55.0,
+          "proj_pts_avg": 32.2,
+          "proj_finish": 5.0,
+          "prob_1st_pct": 0.9,
+          "prob_top2_pct": 6.0,
+          "prob_top4_pct": 34.8,
           "pool_probs": {
-            "Group A": 18.5,
-            "Group B": 36.7,
-            "Group C": 44.7
+            "Group A": 25.6,
+            "Group B": 36.0,
+            "Group C": 38.4
           },
           "completed_games": [
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Centre Wellington Fusion",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Harry Howell (B)"
+            },
             {
               "date": "Dec 5, 2026",
               "opponent": "Norfolk Knights",
@@ -1127,13 +1140,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "Centre Wellington Fusion",
-              "is_home": true,
-              "location": "Harry Howell (B)"
-            },
-            {
               "date": "2026-12-15",
               "time": "19:45",
               "opponent": "Milton Winterhawks",
@@ -1216,15 +1222,15 @@
           "current_w": 11,
           "current_l": 6,
           "current_t": 1,
-          "proj_pts_avg": 32.0,
+          "proj_pts_avg": 31.9,
           "proj_finish": 5.1,
-          "prob_1st_pct": 1.3,
-          "prob_top2_pct": 6.6,
-          "prob_top4_pct": 33.2,
+          "prob_1st_pct": 1.2,
+          "prob_top2_pct": 5.7,
+          "prob_top4_pct": 31.1,
           "pool_probs": {
-            "Group A": 27.4,
-            "Group B": 33.1,
-            "Group C": 39.4
+            "Group A": 30.4,
+            "Group B": 32.7,
+            "Group C": 36.9
           },
           "completed_games": [
             {
@@ -1461,14 +1467,14 @@
           "current_l": 7,
           "current_t": 2,
           "proj_pts_avg": 28.3,
-          "proj_finish": 7.3,
+          "proj_finish": 7.1,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
           "prob_top4_pct": 2.4,
           "pool_probs": {
-            "Group A": 15.8,
-            "Group B": 46.3,
-            "Group C": 37.8
+            "Group A": 17.0,
+            "Group B": 39.4,
+            "Group C": 43.6
           },
           "completed_games": [
             {
@@ -1698,23 +1704,32 @@
           "mhr_rating": 86.7,
           "effective_rating": 86.51,
           "gamesheet_rating": 86.42,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
           "current_pts": 20,
           "current_w": 9,
-          "current_l": 6,
+          "current_l": 7,
           "current_t": 2,
-          "proj_pts_avg": 28.0,
-          "proj_finish": 7.3,
+          "proj_pts_avg": 27.1,
+          "proj_finish": 7.7,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.2,
-          "prob_top4_pct": 3.5,
+          "prob_top2_pct": 0.0,
+          "prob_top4_pct": 1.0,
           "pool_probs": {
-            "Group A": 15.6,
-            "Group B": 53.0,
-            "Group C": 31.4
+            "Group A": 13.3,
+            "Group B": 60.3,
+            "Group C": 26.5
           },
           "completed_games": [
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Guelph Gryphons",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "Valley Park (Valley Park)"
+            },
             {
               "date": "Dec 5, 2026",
               "opponent": "Niagara Falls Canucks",
@@ -1871,13 +1886,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "Guelph Gryphons",
-              "is_home": true,
-              "location": "Valley Park arena"
-            },
-            {
               "date": "2026-12-19",
               "time": "13:30",
               "opponent": "Guelph Gryphons",
@@ -1940,14 +1948,14 @@
           "current_l": 10,
           "current_t": 0,
           "proj_pts_avg": 23.5,
-          "proj_finish": 9.6,
+          "proj_finish": 9.5,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 44.1,
-            "Group B": 49.5,
-            "Group C": 6.4
+            "Group A": 44.7,
+            "Group B": 47.7,
+            "Group C": 7.6
           },
           "completed_games": [
             {
@@ -2187,9 +2195,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 64.4,
+            "Group A": 63.3,
             "Group B": 31.1,
-            "Group C": 4.5
+            "Group C": 5.6
           },
           "completed_games": [
             {
@@ -2425,15 +2433,15 @@
           "current_w": 4,
           "current_l": 9,
           "current_t": 4,
-          "proj_pts_avg": 20.3,
+          "proj_pts_avg": 20.4,
           "proj_finish": 11.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 71.6,
-            "Group B": 10.7,
-            "Group C": 17.7
+            "Group A": 69.0,
+            "Group B": 10.9,
+            "Group C": 20.1
           },
           "completed_games": [
             {
@@ -2660,22 +2668,22 @@
           "team_name": "Niagara Falls Canucks",
           "mhr_rating": 85.4,
           "effective_rating": 85.92,
-          "gamesheet_rating": 86.16,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
-          "current_pts": 10,
-          "current_w": 4,
+          "gamesheet_rating": 86.15,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
+          "current_pts": 12,
+          "current_w": 5,
           "current_l": 11,
           "current_t": 2,
-          "proj_pts_avg": 19.1,
-          "proj_finish": 11.7,
+          "proj_pts_avg": 19.6,
+          "proj_finish": 11.5,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 66.0,
-            "Group B": 5.2,
-            "Group C": 28.8
+            "Group A": 70.4,
+            "Group B": 6.3,
+            "Group C": 23.3
           },
           "completed_games": [
             {
@@ -2686,6 +2694,15 @@
               "opp_goals": 1,
               "result": "T",
               "location": "WERC (1)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Brampton 45s",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Gale (1 - ES Fox)"
             },
             {
               "date": "Dec 5, 2026",
@@ -2834,13 +2851,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:00",
-              "opponent": "Brampton 45s",
-              "is_home": true,
-              "location": "Gale Centre 1 - ES Fox"
-            },
-            {
               "date": "2026-12-14",
               "time": "19:30",
               "opponent": "Hamilton Steel",
@@ -2915,9 +2925,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 45.1,
+            "Group A": 42.7,
             "Group B": 3.0,
-            "Group C": 52.0
+            "Group C": 54.3
           },
           "completed_games": [
             {
@@ -3157,9 +3167,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 4.2,
-            "Group B": 9.0,
-            "Group C": 86.9
+            "Group A": 3.9,
+            "Group B": 6.1,
+            "Group C": 90.0
           },
           "completed_games": [
             {
@@ -3383,23 +3393,23 @@
         {
           "team_name": "Brampton 45s",
           "mhr_rating": 83.0,
-          "effective_rating": 83.98,
-          "gamesheet_rating": 84.44,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
+          "effective_rating": 83.92,
+          "gamesheet_rating": 84.32,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
           "current_pts": 3,
           "current_w": 1,
-          "current_l": 15,
+          "current_l": 16,
           "current_t": 1,
-          "proj_pts_avg": 8.4,
+          "proj_pts_avg": 7.8,
           "proj_finish": 14.9,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 0.1,
-            "Group B": 90.4,
-            "Group C": 9.4
+            "Group A": 0.0,
+            "Group B": 93.7,
+            "Group C": 6.3
           },
           "completed_games": [
             {
@@ -3410,6 +3420,15 @@
               "opp_goals": 6,
               "result": "L",
               "location": "Parkdale (Parkdale)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Niagara Falls Canucks",
+              "is_home": false,
+              "team_goals": 0,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Gale (1 - ES Fox)"
             },
             {
               "date": "Dec 6, 2026",
@@ -3558,13 +3577,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:00",
-              "opponent": "Niagara Falls Canucks",
-              "is_home": false,
-              "location": "Gale Centre 1 - ES Fox"
-            },
-            {
               "date": "2026-12-17",
               "time": "19:00",
               "opponent": "Niagara Falls Canucks",
@@ -3627,24 +3639,24 @@
         {
           "team_name": "South Simcoe Storm U11 AA",
           "mhr_rating": 88.6,
-          "effective_rating": 87.97,
-          "gamesheet_rating": 87.65,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
-          "current_pts": 26,
-          "current_w": 13,
+          "effective_rating": 87.94,
+          "gamesheet_rating": 87.63,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
+          "current_pts": 28,
+          "current_w": 14,
           "current_l": 3,
           "current_t": 0,
-          "proj_pts_avg": 39.4,
+          "proj_pts_avg": 39.9,
           "proj_finish": 1.1,
-          "prob_1st_pct": 89.3,
-          "prob_top2_pct": 97.0,
-          "prob_top4_pct": 99.7,
+          "prob_1st_pct": 93.1,
+          "prob_top2_pct": 98.2,
+          "prob_top4_pct": 99.9,
           "pool_probs": {
-            "Pool A": 89.3,
-            "Pool B": 7.7,
-            "Pool C": 2.0,
-            "Pool D": 1.0
+            "Pool A": 93.1,
+            "Pool B": 5.1,
+            "Pool C": 1.3,
+            "Pool D": 0.5
           },
           "completed_games": [
             {
@@ -3655,6 +3667,15 @@
               "opp_goals": 5,
               "result": "L",
               "location": "Nobleton Rec (Nobleton Rec)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Collingwood Jr. Blues 11 AA",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Innisfil Rec (Red)"
             },
             {
               "date": "Dec 5, 2026",
@@ -3794,13 +3815,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "18:00",
-              "opponent": "Collingwood Jr. Blues 11 AA",
-              "is_home": true,
-              "location": "Innisfil Rec (Red)"
-            },
-            {
               "date": "2026-12-20",
               "time": "18:00",
               "opponent": "Collingwood Jr. Blues 11 AA",
@@ -3870,22 +3884,22 @@
           "mhr_rating": 87.3,
           "effective_rating": 87.29,
           "gamesheet_rating": 87.28,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
-          "current_pts": 20,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
+          "current_pts": 21,
           "current_w": 8,
           "current_l": 4,
-          "current_t": 4,
+          "current_t": 5,
           "proj_pts_avg": 33.4,
-          "proj_finish": 3.5,
-          "prob_1st_pct": 2.8,
-          "prob_top2_pct": 31.6,
-          "prob_top4_pct": 75.6,
+          "proj_finish": 3.4,
+          "prob_1st_pct": 1.7,
+          "prob_top2_pct": 31.7,
+          "prob_top4_pct": 77.9,
           "pool_probs": {
-            "Pool A": 2.8,
-            "Pool B": 28.9,
-            "Pool C": 29.9,
-            "Pool D": 38.4
+            "Pool A": 1.7,
+            "Pool B": 30.0,
+            "Pool C": 30.1,
+            "Pool D": 38.1
           },
           "completed_games": [
             {
@@ -3896,6 +3910,15 @@
               "opp_goals": 1,
               "result": "W",
               "location": "Elvis Stojko (Elvis Stojko)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Barrie Colts U11 AA",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 4,
+              "result": "T",
+              "location": "Allandale Rec (Red)"
             },
             {
               "date": "Dec 5, 2026",
@@ -4035,13 +4058,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "13:00",
-              "opponent": "Barrie Colts U11 AA",
-              "is_home": false,
-              "location": "Allandale Recreation Centre (Red)"
-            },
-            {
               "date": "2026-12-19",
               "time": "17:30",
               "opponent": "TNT Tornados U11 AA",
@@ -4107,245 +4123,6 @@
           ]
         },
         {
-          "team_name": "Barrie Colts U11 AA",
-          "mhr_rating": 87.3,
-          "effective_rating": 87.13,
-          "gamesheet_rating": 87.03,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
-          "current_pts": 20,
-          "current_w": 8,
-          "current_l": 3,
-          "current_t": 4,
-          "proj_pts_avg": 32.6,
-          "proj_finish": 4.0,
-          "prob_1st_pct": 3.1,
-          "prob_top2_pct": 24.0,
-          "prob_top4_pct": 62.4,
-          "pool_probs": {
-            "Pool A": 3.1,
-            "Pool B": 21.3,
-            "Pool C": 30.4,
-            "Pool D": 45.2
-          },
-          "completed_games": [
-            {
-              "date": "Dec 10, 2026",
-              "opponent": "Aurora Tigers U11 AA",
-              "is_home": false,
-              "team_goals": 1,
-              "opp_goals": 3,
-              "result": "L",
-              "location": "Aurora CC (1 - Ford)"
-            },
-            {
-              "date": "Dec 5, 2026",
-              "opponent": "Richmond Hill Jaguars U11 AA",
-              "is_home": true,
-              "team_goals": 9,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "East Bayfield (Purple)"
-            },
-            {
-              "date": "Dec 6, 2026",
-              "opponent": "Upper York Admirals U11 AA",
-              "is_home": false,
-              "team_goals": 5,
-              "opp_goals": 5,
-              "result": "T",
-              "location": "Ice Palace (Blue)"
-            },
-            {
-              "date": "Nov 22, 2026",
-              "opponent": "TNT Tornados U11 AA",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "New Tecumseth Rec (NTRC 2)"
-            },
-            {
-              "date": "Nov 25, 2026",
-              "opponent": "Newmarket Renegades U11 AA",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 3,
-              "result": "W",
-              "location": "East Bayfield (Purple)"
-            },
-            {
-              "date": "Nov 28, 2026",
-              "opponent": "Collingwood Jr. Blues 11 AA",
-              "is_home": false,
-              "team_goals": 1,
-              "opp_goals": 4,
-              "result": "L",
-              "location": "Eddie Bush (Eddie Bush)"
-            },
-            {
-              "date": "Nov 29, 2026",
-              "opponent": "King Rebellion U11AA",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "East Bayfield (Purple)"
-            },
-            {
-              "date": "Nov 7, 2026",
-              "opponent": "South Simcoe Storm U11 AA",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 3,
-              "result": "L",
-              "location": "Peggy Hill (Arena 1)"
-            },
-            {
-              "date": "Oct 11, 2026",
-              "opponent": "Stouffville Clippers U11 AA",
-              "is_home": true,
-              "team_goals": 6,
-              "opp_goals": 3,
-              "result": "W",
-              "location": "East Bayfield (Purple)"
-            },
-            {
-              "date": "Oct 17, 2026",
-              "opponent": "Markham Waxers U11 AA",
-              "is_home": false,
-              "team_goals": 7,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Milliken Mills (Milliken Mills)"
-            },
-            {
-              "date": "Oct 21, 2026",
-              "opponent": "Orangeville Flyer U11 AA",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 4,
-              "result": "T",
-              "location": "Allandale Rec (Red)"
-            },
-            {
-              "date": "Oct 23, 2026",
-              "opponent": "Stouffville Clippers U11 AA",
-              "is_home": false,
-              "team_goals": 6,
-              "opp_goals": 5,
-              "result": "W",
-              "location": "Stouffville (Pad A)"
-            },
-            {
-              "date": "Oct 31, 2026",
-              "opponent": "King Rebellion U11AA",
-              "is_home": false,
-              "team_goals": 4,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Nobleton Rec (Nobleton Rec)"
-            },
-            {
-              "date": "Oct 4, 2026",
-              "opponent": "Aurora Tigers U11 AA",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 1,
-              "result": "T",
-              "location": "Allandale Rec (Red)"
-            },
-            {
-              "date": "Oct 9, 2026",
-              "opponent": "Orangeville Flyer U11 AA",
-              "is_home": false,
-              "team_goals": 5,
-              "opp_goals": 5,
-              "result": "T",
-              "location": "Alder (Red)"
-            }
-          ],
-          "upcoming_games": [
-            {
-              "date": "2026-12-13",
-              "time": "13:00",
-              "opponent": "Upper York Admirals U11 AA",
-              "is_home": true,
-              "location": "Allandale Recreation Centre (Red)"
-            },
-            {
-              "date": "2026-12-19",
-              "time": "15:30",
-              "opponent": "Orangeville Flyer U11 AA",
-              "is_home": false,
-              "location": "Alder (Red)"
-            },
-            {
-              "date": "2026-12-20",
-              "time": "12:40",
-              "opponent": "TNT Tornados U11 AA",
-              "is_home": true,
-              "location": "East Bayfield Arena (Purple)"
-            },
-            {
-              "date": "2027-01-06",
-              "time": "18:00",
-              "opponent": "Aurora Tigers U11 AA",
-              "is_home": true,
-              "location": "East Bayfield Arena (Purple)"
-            },
-            {
-              "date": "2027-01-20",
-              "time": "18:20",
-              "opponent": "TNT Tornados U11 AA",
-              "is_home": true,
-              "location": "Allandale Recreation Centre (Red)"
-            },
-            {
-              "date": "2027-01-23",
-              "time": "12:00",
-              "opponent": "Richmond Hill Jaguars U11 AA",
-              "is_home": false,
-              "location": "Elvis Stojko"
-            },
-            {
-              "date": "2027-01-24",
-              "time": "14:50",
-              "opponent": "Markham Waxers U11 AA",
-              "is_home": true,
-              "location": "Peggy Hill Team Community Centre (#2)"
-            },
-            {
-              "date": "2027-01-28",
-              "time": "18:30",
-              "opponent": "Newmarket Renegades U11 AA",
-              "is_home": false,
-              "location": "Magna Centre (Scotiabank)"
-            },
-            {
-              "date": "2027-01-30",
-              "time": "12:20",
-              "opponent": "Collingwood Jr. Blues 11 AA",
-              "is_home": false,
-              "location": "Eddie Bush Arena"
-            },
-            {
-              "date": "2027-01-31",
-              "time": "14:15",
-              "opponent": "South Simcoe Storm U11 AA",
-              "is_home": false,
-              "location": "BF - Bob Fallis Sports Centre"
-            },
-            {
-              "date": "2027-02-06",
-              "time": "13:20",
-              "opponent": "Collingwood Jr. Blues 11 AA",
-              "is_home": true,
-              "location": "Peggy Hill (Arena 2)"
-            }
-          ]
-        },
-        {
           "team_name": "Newmarket Renegades U11 AA",
           "mhr_rating": 87.1,
           "effective_rating": 87.2,
@@ -4358,14 +4135,14 @@
           "current_t": 2,
           "proj_pts_avg": 32.5,
           "proj_finish": 3.9,
-          "prob_1st_pct": 2.1,
-          "prob_top2_pct": 24.0,
-          "prob_top4_pct": 65.7,
+          "prob_1st_pct": 1.4,
+          "prob_top2_pct": 24.9,
+          "prob_top4_pct": 65.6,
           "pool_probs": {
-            "Pool A": 2.1,
-            "Pool B": 22.0,
-            "Pool C": 29.7,
-            "Pool D": 46.2
+            "Pool A": 1.4,
+            "Pool B": 23.6,
+            "Pool C": 28.1,
+            "Pool D": 46.9
           },
           "completed_games": [
             {
@@ -4589,6 +4366,247 @@
           ]
         },
         {
+          "team_name": "Barrie Colts U11 AA",
+          "mhr_rating": 87.3,
+          "effective_rating": 87.13,
+          "gamesheet_rating": 87.05,
+          "gamesheet_weight_pct": 66.7,
+          "current_gp": 16,
+          "current_pts": 21,
+          "current_w": 8,
+          "current_l": 3,
+          "current_t": 5,
+          "proj_pts_avg": 32.5,
+          "proj_finish": 4.1,
+          "prob_1st_pct": 1.9,
+          "prob_top2_pct": 21.3,
+          "prob_top4_pct": 61.8,
+          "pool_probs": {
+            "Pool A": 1.9,
+            "Pool B": 19.7,
+            "Pool C": 29.7,
+            "Pool D": 48.8
+          },
+          "completed_games": [
+            {
+              "date": "Dec 10, 2026",
+              "opponent": "Aurora Tigers U11 AA",
+              "is_home": false,
+              "team_goals": 1,
+              "opp_goals": 3,
+              "result": "L",
+              "location": "Aurora CC (1 - Ford)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Upper York Admirals U11 AA",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 4,
+              "result": "T",
+              "location": "Allandale Rec (Red)"
+            },
+            {
+              "date": "Dec 5, 2026",
+              "opponent": "Richmond Hill Jaguars U11 AA",
+              "is_home": true,
+              "team_goals": 9,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "East Bayfield (Purple)"
+            },
+            {
+              "date": "Dec 6, 2026",
+              "opponent": "Upper York Admirals U11 AA",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 5,
+              "result": "T",
+              "location": "Ice Palace (Blue)"
+            },
+            {
+              "date": "Nov 22, 2026",
+              "opponent": "TNT Tornados U11 AA",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "New Tecumseth Rec (NTRC 2)"
+            },
+            {
+              "date": "Nov 25, 2026",
+              "opponent": "Newmarket Renegades U11 AA",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "East Bayfield (Purple)"
+            },
+            {
+              "date": "Nov 28, 2026",
+              "opponent": "Collingwood Jr. Blues 11 AA",
+              "is_home": false,
+              "team_goals": 1,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Eddie Bush (Eddie Bush)"
+            },
+            {
+              "date": "Nov 29, 2026",
+              "opponent": "King Rebellion U11AA",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "East Bayfield (Purple)"
+            },
+            {
+              "date": "Nov 7, 2026",
+              "opponent": "South Simcoe Storm U11 AA",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 3,
+              "result": "L",
+              "location": "Peggy Hill (Arena 1)"
+            },
+            {
+              "date": "Oct 11, 2026",
+              "opponent": "Stouffville Clippers U11 AA",
+              "is_home": true,
+              "team_goals": 6,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "East Bayfield (Purple)"
+            },
+            {
+              "date": "Oct 17, 2026",
+              "opponent": "Markham Waxers U11 AA",
+              "is_home": false,
+              "team_goals": 7,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Milliken Mills (Milliken Mills)"
+            },
+            {
+              "date": "Oct 21, 2026",
+              "opponent": "Orangeville Flyer U11 AA",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 4,
+              "result": "T",
+              "location": "Allandale Rec (Red)"
+            },
+            {
+              "date": "Oct 23, 2026",
+              "opponent": "Stouffville Clippers U11 AA",
+              "is_home": false,
+              "team_goals": 6,
+              "opp_goals": 5,
+              "result": "W",
+              "location": "Stouffville (Pad A)"
+            },
+            {
+              "date": "Oct 31, 2026",
+              "opponent": "King Rebellion U11AA",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Nobleton Rec (Nobleton Rec)"
+            },
+            {
+              "date": "Oct 4, 2026",
+              "opponent": "Aurora Tigers U11 AA",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 1,
+              "result": "T",
+              "location": "Allandale Rec (Red)"
+            },
+            {
+              "date": "Oct 9, 2026",
+              "opponent": "Orangeville Flyer U11 AA",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 5,
+              "result": "T",
+              "location": "Alder (Red)"
+            }
+          ],
+          "upcoming_games": [
+            {
+              "date": "2026-12-19",
+              "time": "15:30",
+              "opponent": "Orangeville Flyer U11 AA",
+              "is_home": false,
+              "location": "Alder (Red)"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "12:40",
+              "opponent": "TNT Tornados U11 AA",
+              "is_home": true,
+              "location": "East Bayfield Arena (Purple)"
+            },
+            {
+              "date": "2027-01-06",
+              "time": "18:00",
+              "opponent": "Aurora Tigers U11 AA",
+              "is_home": true,
+              "location": "East Bayfield Arena (Purple)"
+            },
+            {
+              "date": "2027-01-20",
+              "time": "18:20",
+              "opponent": "TNT Tornados U11 AA",
+              "is_home": true,
+              "location": "Allandale Recreation Centre (Red)"
+            },
+            {
+              "date": "2027-01-23",
+              "time": "12:00",
+              "opponent": "Richmond Hill Jaguars U11 AA",
+              "is_home": false,
+              "location": "Elvis Stojko"
+            },
+            {
+              "date": "2027-01-24",
+              "time": "14:50",
+              "opponent": "Markham Waxers U11 AA",
+              "is_home": true,
+              "location": "Peggy Hill Team Community Centre (#2)"
+            },
+            {
+              "date": "2027-01-28",
+              "time": "18:30",
+              "opponent": "Newmarket Renegades U11 AA",
+              "is_home": false,
+              "location": "Magna Centre (Scotiabank)"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "12:20",
+              "opponent": "Collingwood Jr. Blues 11 AA",
+              "is_home": false,
+              "location": "Eddie Bush Arena"
+            },
+            {
+              "date": "2027-01-31",
+              "time": "14:15",
+              "opponent": "South Simcoe Storm U11 AA",
+              "is_home": false,
+              "location": "BF - Bob Fallis Sports Centre"
+            },
+            {
+              "date": "2027-02-06",
+              "time": "13:20",
+              "opponent": "Collingwood Jr. Blues 11 AA",
+              "is_home": true,
+              "location": "Peggy Hill (Arena 2)"
+            }
+          ]
+        },
+        {
           "team_name": "TNT Tornados U11 AA",
           "mhr_rating": 88.1,
           "effective_rating": 87.31,
@@ -4599,16 +4617,16 @@
           "current_w": 9,
           "current_l": 5,
           "current_t": 1,
-          "proj_pts_avg": 31.1,
-          "proj_finish": 4.9,
-          "prob_1st_pct": 1.9,
-          "prob_top2_pct": 13.3,
-          "prob_top4_pct": 42.5,
+          "proj_pts_avg": 31.2,
+          "proj_finish": 4.8,
+          "prob_1st_pct": 1.6,
+          "prob_top2_pct": 14.0,
+          "prob_top4_pct": 42.4,
           "pool_probs": {
-            "Pool A": 1.9,
-            "Pool B": 12.2,
-            "Pool C": 34.6,
-            "Pool D": 51.3
+            "Pool A": 1.6,
+            "Pool B": 13.0,
+            "Pool C": 33.5,
+            "Pool D": 52.0
           },
           "completed_games": [
             {
@@ -4839,15 +4857,15 @@
           "current_l": 4,
           "current_t": 5,
           "proj_pts_avg": 30.5,
-          "proj_finish": 5.3,
-          "prob_1st_pct": 0.5,
-          "prob_top2_pct": 6.5,
-          "prob_top4_pct": 32.7,
+          "proj_finish": 5.2,
+          "prob_1st_pct": 0.3,
+          "prob_top2_pct": 6.7,
+          "prob_top4_pct": 33.3,
           "pool_probs": {
-            "Pool A": 0.5,
-            "Pool B": 7.0,
-            "Pool C": 37.2,
-            "Pool D": 55.2
+            "Pool A": 0.3,
+            "Pool B": 7.3,
+            "Pool C": 34.3,
+            "Pool D": 58.0
           },
           "completed_games": [
             {
@@ -5081,16 +5099,16 @@
           "current_w": 6,
           "current_l": 5,
           "current_t": 3,
-          "proj_pts_avg": 28.9,
-          "proj_finish": 6.2,
-          "prob_1st_pct": 0.2,
+          "proj_pts_avg": 28.8,
+          "proj_finish": 6.1,
+          "prob_1st_pct": 0.1,
           "prob_top2_pct": 3.2,
-          "prob_top4_pct": 17.5,
+          "prob_top4_pct": 17.9,
           "pool_probs": {
-            "Pool A": 0.2,
-            "Pool B": 10.5,
-            "Pool C": 46.6,
-            "Pool D": 42.6
+            "Pool A": 0.1,
+            "Pool B": 10.0,
+            "Pool C": 45.6,
+            "Pool D": 44.3
           },
           "completed_games": [
             {
@@ -5310,24 +5328,24 @@
         {
           "team_name": "King Rebellion U11AA",
           "mhr_rating": 86.9,
-          "effective_rating": 86.5,
-          "gamesheet_rating": 86.29,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
+          "effective_rating": 86.36,
+          "gamesheet_rating": 86.1,
+          "gamesheet_weight_pct": 66.7,
+          "current_gp": 16,
           "current_pts": 15,
           "current_w": 6,
-          "current_l": 6,
+          "current_l": 7,
           "current_t": 3,
-          "proj_pts_avg": 26.5,
-          "proj_finish": 7.5,
+          "proj_pts_avg": 25.2,
+          "proj_finish": 8.0,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.4,
-          "prob_top4_pct": 3.7,
+          "prob_top2_pct": 0.1,
+          "prob_top4_pct": 1.1,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 21.0,
-            "Pool C": 61.1,
-            "Pool D": 17.8
+            "Pool B": 32.1,
+            "Pool C": 58.7,
+            "Pool D": 9.2
           },
           "completed_games": [
             {
@@ -5338,6 +5356,15 @@
               "opp_goals": 4,
               "result": "W",
               "location": "Nobleton Rec (Nobleton Rec)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Stouffville Clippers U11 AA",
+              "is_home": false,
+              "team_goals": 1,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Stouffville (Pad A)"
             },
             {
               "date": "Nov 14, 2026",
@@ -5468,13 +5495,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:00",
-              "opponent": "Stouffville Clippers U11 AA",
-              "is_home": false,
-              "location": "Stouffville (Pad A)"
-            },
-            {
               "date": "2026-12-19",
               "time": "13:55",
               "opponent": "Stouffville Clippers U11 AA",
@@ -5549,24 +5569,24 @@
         {
           "team_name": "Collingwood Jr. Blues 11 AA",
           "mhr_rating": 86.6,
-          "effective_rating": 86.19,
-          "gamesheet_rating": 85.99,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
+          "effective_rating": 86.26,
+          "gamesheet_rating": 86.1,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
           "current_pts": 15,
           "current_w": 6,
-          "current_l": 7,
+          "current_l": 8,
           "current_t": 3,
-          "proj_pts_avg": 22.8,
-          "proj_finish": 8.8,
+          "proj_pts_avg": 22.4,
+          "proj_finish": 9.0,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.1,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 74.9,
-            "Pool C": 23.0,
-            "Pool D": 2.1
+            "Pool B": 73.6,
+            "Pool C": 24.7,
+            "Pool D": 1.7
           },
           "completed_games": [
             {
@@ -5577,6 +5597,15 @@
               "opp_goals": 4,
               "result": "L",
               "location": "Magna (Scotiabank)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "South Simcoe Storm U11 AA",
+              "is_home": false,
+              "team_goals": 1,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Innisfil Rec (Red)"
             },
             {
               "date": "Dec 5, 2026",
@@ -5716,13 +5745,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "18:00",
-              "opponent": "South Simcoe Storm U11 AA",
-              "is_home": false,
-              "location": "Innisfil Rec (Red)"
-            },
-            {
               "date": "2026-12-19",
               "time": "13:20",
               "opponent": "Aurora Tigers U11 AA",
@@ -5790,24 +5812,24 @@
         {
           "team_name": "Stouffville Clippers U11 AA",
           "mhr_rating": 85.5,
-          "effective_rating": 85.75,
-          "gamesheet_rating": 85.88,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
-          "current_pts": 9,
-          "current_w": 2,
+          "effective_rating": 85.89,
+          "gamesheet_rating": 86.08,
+          "gamesheet_weight_pct": 66.7,
+          "current_gp": 16,
+          "current_pts": 11,
+          "current_w": 3,
           "current_l": 8,
           "current_t": 5,
-          "proj_pts_avg": 20.1,
-          "proj_finish": 9.7,
+          "proj_pts_avg": 21.5,
+          "proj_finish": 9.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 1.0,
-            "Pool B": 93.4,
-            "Pool C": 5.5,
-            "Pool D": 0.2
+            "Pool A": 0.4,
+            "Pool B": 85.2,
+            "Pool C": 13.9,
+            "Pool D": 0.5
           },
           "completed_games": [
             {
@@ -5817,6 +5839,15 @@
               "team_goals": 0,
               "opp_goals": 3,
               "result": "L",
+              "location": "Stouffville (Pad A)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "King Rebellion U11AA",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 1,
+              "result": "W",
               "location": "Stouffville (Pad A)"
             },
             {
@@ -5948,13 +5979,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:00",
-              "opponent": "King Rebellion U11AA",
-              "is_home": true,
-              "location": "Stouffville (Pad A)"
-            },
-            {
               "date": "2026-12-18",
               "time": "18:00",
               "opponent": "Orangeville Flyer U11 AA",
@@ -6037,14 +6061,14 @@
           "current_w": 0,
           "current_l": 13,
           "current_t": 2,
-          "proj_pts_avg": 9.9,
+          "proj_pts_avg": 9.8,
           "proj_finish": 11.1,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 99.0,
-            "Pool B": 1.0,
+            "Pool A": 99.6,
+            "Pool B": 0.4,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -6505,22 +6529,22 @@
         {
           "team_name": "BELLEVILLE AA U11",
           "mhr_rating": 90.0,
-          "effective_rating": 89.64,
-          "gamesheet_rating": 89.46,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
-          "current_pts": 26,
-          "current_w": 12,
+          "effective_rating": 89.7,
+          "gamesheet_rating": 89.56,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
+          "current_pts": 28,
+          "current_w": 13,
           "current_l": 2,
           "current_t": 2,
-          "proj_pts_avg": 41.9,
-          "proj_finish": 1.4,
-          "prob_1st_pct": 70.2,
-          "prob_top2_pct": 92.2,
+          "proj_pts_avg": 42.7,
+          "proj_finish": 1.3,
+          "prob_1st_pct": 71.5,
+          "prob_top2_pct": 95.2,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Pool A": 71.8,
-            "Pool B": 28.2
+            "Pool A": 71.9,
+            "Pool B": 28.1
           },
           "completed_games": [
             {
@@ -6531,6 +6555,15 @@
               "opp_goals": 4,
               "result": "L",
               "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "AJAX-PICKERING AA U11",
+              "is_home": true,
+              "team_goals": 7,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "Quinte S & WC (FDC)"
             },
             {
               "date": "Dec 5, 2026",
@@ -6670,13 +6703,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:15",
-              "opponent": "AJAX-PICKERING AA U11",
-              "is_home": true,
-              "location": "Quinte SWC (FDC)"
-            },
-            {
               "date": "2026-12-20",
               "time": "12:15",
               "opponent": "WHITBY AA U11",
@@ -6751,22 +6777,22 @@
         {
           "team_name": "WHITBY AA U11",
           "mhr_rating": 89.4,
-          "effective_rating": 89.29,
-          "gamesheet_rating": 89.23,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
-          "current_pts": 26,
-          "current_w": 12,
+          "effective_rating": 89.35,
+          "gamesheet_rating": 89.33,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
+          "current_pts": 28,
+          "current_w": 13,
           "current_l": 2,
           "current_t": 2,
-          "proj_pts_avg": 39.0,
-          "proj_finish": 2.3,
-          "prob_1st_pct": 21.3,
-          "prob_top2_pct": 63.1,
-          "prob_top4_pct": 98.8,
+          "proj_pts_avg": 40.2,
+          "proj_finish": 2.0,
+          "prob_1st_pct": 24.3,
+          "prob_top2_pct": 77.6,
+          "prob_top4_pct": 99.6,
           "pool_probs": {
-            "Pool A": 34.7,
-            "Pool B": 65.3
+            "Pool A": 29.2,
+            "Pool B": 70.8
           },
           "completed_games": [
             {
@@ -6777,6 +6803,15 @@
               "opp_goals": 1,
               "result": "W",
               "location": "IPSC (3)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "NORTH DURHAM AA U11",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Scugog (2)"
             },
             {
               "date": "Dec 2, 2026",
@@ -6916,13 +6951,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "18:15",
-              "opponent": "NORTH DURHAM AA U11",
-              "is_home": false,
-              "location": "Scugog Arena Pad 2"
-            },
-            {
               "date": "2026-12-18",
               "time": "18:00",
               "opponent": "NORTHUMBERLAND AA U11",
@@ -7007,12 +7035,12 @@
           "current_t": 1,
           "proj_pts_avg": 36.6,
           "proj_finish": 3.2,
-          "prob_1st_pct": 6.5,
-          "prob_top2_pct": 25.3,
-          "prob_top4_pct": 92.4,
+          "prob_1st_pct": 4.0,
+          "prob_top2_pct": 21.6,
+          "prob_top4_pct": 92.3,
           "pool_probs": {
-            "Pool A": 42.0,
-            "Pool B": 58.0
+            "Pool A": 34.5,
+            "Pool B": 65.5
           },
           "completed_games": [
             {
@@ -7241,22 +7269,22 @@
         {
           "team_name": "NORTH DURHAM AA U11",
           "mhr_rating": 89.4,
-          "effective_rating": 89.06,
-          "gamesheet_rating": 88.89,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
+          "effective_rating": 89.02,
+          "gamesheet_rating": 88.84,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
           "current_pts": 21,
           "current_w": 7,
-          "current_l": 2,
+          "current_l": 3,
           "current_t": 7,
-          "proj_pts_avg": 36.0,
-          "proj_finish": 3.3,
-          "prob_1st_pct": 2.0,
-          "prob_top2_pct": 19.0,
-          "prob_top4_pct": 91.0,
+          "proj_pts_avg": 35.0,
+          "proj_finish": 3.7,
+          "prob_1st_pct": 0.1,
+          "prob_top2_pct": 5.3,
+          "prob_top4_pct": 84.9,
           "pool_probs": {
-            "Pool A": 39.7,
-            "Pool B": 60.3
+            "Pool A": 48.5,
+            "Pool B": 51.5
           },
           "completed_games": [
             {
@@ -7267,6 +7295,15 @@
               "opp_goals": 6,
               "result": "L",
               "location": "IPSC (3)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "WHITBY AA U11",
+              "is_home": true,
+              "team_goals": 0,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Scugog (2)"
             },
             {
               "date": "Dec 5, 2026",
@@ -7406,13 +7443,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "18:15",
-              "opponent": "WHITBY AA U11",
-              "is_home": true,
-              "location": "Scugog Arena Pad 2"
-            },
-            {
               "date": "2026-12-19",
               "time": "14:00",
               "opponent": "CLARINGTON AA U11",
@@ -7487,22 +7517,22 @@
         {
           "team_name": "PETERBOROUGH AA U11",
           "mhr_rating": 88.6,
-          "effective_rating": 88.51,
-          "gamesheet_rating": 88.47,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
-          "current_pts": 19,
-          "current_w": 7,
+          "effective_rating": 88.52,
+          "gamesheet_rating": 88.48,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
+          "current_pts": 21,
+          "current_w": 8,
           "current_l": 5,
           "current_t": 5,
-          "proj_pts_avg": 30.5,
-          "proj_finish": 5.1,
+          "proj_pts_avg": 31.0,
+          "proj_finish": 4.9,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.3,
-          "prob_top4_pct": 14.1,
+          "prob_top2_pct": 0.2,
+          "prob_top4_pct": 20.9,
           "pool_probs": {
-            "Pool A": 36.3,
-            "Pool B": 63.7
+            "Pool A": 32.6,
+            "Pool B": 67.4
           },
           "completed_games": [
             {
@@ -7522,6 +7552,15 @@
               "opp_goals": 3,
               "result": "W",
               "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "CLARINGTON AA U11",
+              "is_home": false,
+              "team_goals": 6,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Darlington (Darlington)"
             },
             {
               "date": "Dec 5, 2026",
@@ -7661,13 +7700,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "CLARINGTON AA U11",
-              "is_home": false,
-              "location": "Darlington"
-            },
-            {
               "date": "2026-12-18",
               "time": "18:30",
               "opponent": "QUINTE WEST AA U11",
@@ -7735,24 +7767,33 @@
         {
           "team_name": "AJAX-PICKERING AA U11",
           "mhr_rating": 88.3,
-          "effective_rating": 88.33,
-          "gamesheet_rating": 88.34,
-          "gamesheet_weight_pct": 66.7,
-          "current_gp": 16,
+          "effective_rating": 88.27,
+          "gamesheet_rating": 88.26,
+          "gamesheet_weight_pct": 68.0,
+          "current_gp": 17,
           "current_pts": 16,
           "current_w": 7,
-          "current_l": 7,
+          "current_l": 8,
           "current_t": 2,
-          "proj_pts_avg": 27.8,
-          "proj_finish": 5.8,
+          "proj_pts_avg": 27.0,
+          "proj_finish": 5.9,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 0.1,
-          "prob_top4_pct": 3.7,
+          "prob_top2_pct": 0.0,
+          "prob_top4_pct": 2.2,
           "pool_probs": {
-            "Pool A": 66.5,
-            "Pool B": 33.5
+            "Pool A": 71.7,
+            "Pool B": 28.3
           },
           "completed_games": [
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "BELLEVILLE AA U11",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 7,
+              "result": "L",
+              "location": "Quinte S & WC (FDC)"
+            },
             {
               "date": "Dec 5, 2026",
               "opponent": "KINGSTON AREA AA U11",
@@ -7900,13 +7941,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:15",
-              "opponent": "BELLEVILLE AA U11",
-              "is_home": false,
-              "location": "Quinte SWC (FDC)"
-            },
-            {
               "date": "2026-12-19",
               "time": "14:15",
               "opponent": "KINGSTON AREA AA U11",
@@ -7989,14 +8023,14 @@
           "current_w": 4,
           "current_l": 10,
           "current_t": 4,
-          "proj_pts_avg": 21.4,
+          "proj_pts_avg": 21.5,
           "proj_finish": 7.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 52.1,
-            "Pool B": 47.9
+            "Pool A": 55.1,
+            "Pool B": 44.9
           },
           "completed_games": [
             {
@@ -8231,22 +8265,22 @@
         {
           "team_name": "QUINTE WEST AA U11",
           "mhr_rating": 87.3,
-          "effective_rating": 87.16,
-          "gamesheet_rating": 87.08,
-          "gamesheet_weight_pct": 63.6,
-          "current_gp": 14,
-          "current_pts": 12,
-          "current_w": 5,
+          "effective_rating": 87.05,
+          "gamesheet_rating": 86.92,
+          "gamesheet_weight_pct": 65.2,
+          "current_gp": 15,
+          "current_pts": 14,
+          "current_w": 6,
           "current_l": 7,
           "current_t": 2,
-          "proj_pts_avg": 21.0,
-          "proj_finish": 7.5,
+          "proj_pts_avg": 21.3,
+          "proj_finish": 7.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.1,
           "pool_probs": {
-            "Pool A": 56.8,
-            "Pool B": 43.2
+            "Pool A": 56.4,
+            "Pool B": 43.6
           },
           "completed_games": [
             {
@@ -8266,6 +8300,15 @@
               "opp_goals": 2,
               "result": "W",
               "location": "Duncan McDonald (1)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "NORTHUMBERLAND AA U11",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 4,
+              "result": "W",
+              "location": "CCC (Bowl)"
             },
             {
               "date": "Nov 1, 2026",
@@ -8378,13 +8421,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:30",
-              "opponent": "NORTHUMBERLAND AA U11",
-              "is_home": false,
-              "location": "CCC (Bowl)"
-            },
-            {
               "date": "2026-12-18",
               "time": "18:30",
               "opponent": "PETERBOROUGH AA U11",
@@ -8473,22 +8509,22 @@
         {
           "team_name": "CLARINGTON AA U11",
           "mhr_rating": 84.9,
-          "effective_rating": 85.31,
-          "gamesheet_rating": 85.48,
-          "gamesheet_weight_pct": 70.4,
-          "current_gp": 19,
+          "effective_rating": 85.29,
+          "gamesheet_rating": 85.45,
+          "gamesheet_weight_pct": 71.4,
+          "current_gp": 20,
           "current_pts": 6,
           "current_w": 2,
-          "current_l": 15,
+          "current_l": 16,
           "current_t": 2,
-          "proj_pts_avg": 9.0,
+          "proj_pts_avg": 8.5,
           "proj_finish": 9.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 18.5,
-            "Pool B": 81.5
+            "Pool A": 16.3,
+            "Pool B": 83.7
           },
           "completed_games": [
             {
@@ -8499,6 +8535,15 @@
               "opp_goals": 9,
               "result": "L",
               "location": "Duncan McDonald (1)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "PETERBOROUGH AA U11",
+              "is_home": true,
+              "team_goals": 0,
+              "opp_goals": 6,
+              "result": "L",
+              "location": "Darlington (Darlington)"
             },
             {
               "date": "Dec 2, 2026",
@@ -8665,13 +8710,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:30",
-              "opponent": "PETERBOROUGH AA U11",
-              "is_home": true,
-              "location": "Darlington"
-            },
-            {
               "date": "2026-12-19",
               "time": "14:00",
               "opponent": "NORTH DURHAM AA U11",
@@ -8725,24 +8763,33 @@
         {
           "team_name": "NORTHUMBERLAND AA U11",
           "mhr_rating": 83.9,
-          "effective_rating": 84.87,
-          "gamesheet_rating": 85.38,
-          "gamesheet_weight_pct": 65.2,
-          "current_gp": 15,
+          "effective_rating": 84.94,
+          "gamesheet_rating": 85.45,
+          "gamesheet_weight_pct": 66.7,
+          "current_gp": 16,
           "current_pts": 3,
           "current_w": 1,
-          "current_l": 13,
+          "current_l": 14,
           "current_t": 1,
-          "proj_pts_avg": 6.8,
+          "proj_pts_avg": 6.3,
           "proj_finish": 9.8,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 81.6,
-            "Pool B": 18.4
+            "Pool A": 83.7,
+            "Pool B": 16.3
           },
           "completed_games": [
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "QUINTE WEST AA U11",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "CCC (Bowl)"
+            },
             {
               "date": "Nov 1, 2026",
               "opponent": "CLARINGTON AA U11",
@@ -8881,13 +8928,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "14:30",
-              "opponent": "QUINTE WEST AA U11",
-              "is_home": true,
-              "location": "CCC (Bowl)"
-            },
-            {
               "date": "2026-12-14",
               "time": "19:30",
               "opponent": "OSHAWA AA U11",
@@ -8983,13 +9023,13 @@
           "current_t": 0,
           "proj_pts_avg": 42.9,
           "proj_finish": 1.3,
-          "prob_1st_pct": 75.7,
-          "prob_top2_pct": 95.8,
+          "prob_1st_pct": 76.3,
+          "prob_top2_pct": 95.9,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Group A": 75.7,
-            "Group B": 20.1,
-            "Group C": 4.2
+            "Group A": 76.3,
+            "Group B": 19.5,
+            "Group C": 4.1
           },
           "completed_games": [
             {
@@ -9227,13 +9267,13 @@
           "current_t": 1,
           "proj_pts_avg": 40.9,
           "proj_finish": 1.9,
-          "prob_1st_pct": 21.7,
-          "prob_top2_pct": 90.8,
+          "prob_1st_pct": 21.1,
+          "prob_top2_pct": 90.2,
           "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Group A": 21.7,
+            "Group A": 21.1,
             "Group B": 69.1,
-            "Group C": 9.2
+            "Group C": 9.8
           },
           "completed_games": [
             {
@@ -9474,12 +9514,12 @@
           "proj_pts_avg": 37.0,
           "proj_finish": 2.9,
           "prob_1st_pct": 2.5,
-          "prob_top2_pct": 13.3,
-          "prob_top4_pct": 99.0,
+          "prob_top2_pct": 13.8,
+          "prob_top4_pct": 98.9,
           "pool_probs": {
             "Group A": 2.7,
-            "Group B": 11.7,
-            "Group C": 85.7
+            "Group B": 12.2,
+            "Group C": 85.1
           },
           "completed_games": [
             {
@@ -9721,11 +9761,11 @@
           "proj_finish": 4.8,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
-          "prob_top4_pct": 44.8,
+          "prob_top4_pct": 45.4,
           "pool_probs": {
-            "Group A": 21.0,
-            "Group B": 34.0,
-            "Group C": 44.9
+            "Group A": 21.1,
+            "Group B": 33.3,
+            "Group C": 45.6
           },
           "completed_games": [
             {
@@ -9969,11 +10009,11 @@
           "proj_finish": 5.3,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 27.9,
+          "prob_top4_pct": 27.7,
           "pool_probs": {
-            "Group A": 38.4,
-            "Group B": 31.3,
-            "Group C": 30.3
+            "Group A": 38.3,
+            "Group B": 31.4,
+            "Group C": 30.2
           },
           "completed_games": [
             {
@@ -10213,11 +10253,11 @@
           "proj_finish": 5.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 27.0,
+          "prob_top4_pct": 26.6,
           "pool_probs": {
             "Group A": 39.5,
-            "Group B": 30.0,
-            "Group C": 30.5
+            "Group B": 30.5,
+            "Group C": 30.0
           },
           "completed_games": [
             {
@@ -10440,15 +10480,15 @@
           "current_w": 6,
           "current_l": 7,
           "current_t": 5,
-          "proj_pts_avg": 24.2,
+          "proj_pts_avg": 24.3,
           "proj_finish": 7.4,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 1.1,
+          "prob_top4_pct": 1.2,
           "pool_probs": {
-            "Group A": 52.2,
-            "Group B": 22.9,
-            "Group C": 25.0
+            "Group A": 52.1,
+            "Group B": 23.4,
+            "Group C": 24.5
           },
           "completed_games": [
             {
@@ -10688,11 +10728,11 @@
           "proj_finish": 8.1,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
-          "prob_top4_pct": 0.1,
+          "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 28.5,
-            "Group B": 29.4,
-            "Group C": 42.1
+            "Group A": 28.7,
+            "Group B": 28.9,
+            "Group C": 42.4
           },
           "completed_games": [
             {
@@ -10940,8 +10980,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.2,
           "pool_probs": {
-            "Group A": 18.7,
-            "Group B": 50.1,
+            "Group A": 18.4,
+            "Group B": 50.3,
             "Group C": 31.3
           },
           "completed_games": [
@@ -11180,8 +11220,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 21.7,
-            "Group B": 44.1,
+            "Group A": 22.0,
+            "Group B": 43.8,
             "Group C": 34.2
           },
           "completed_games": [
@@ -11423,8 +11463,8 @@
           "prob_top4_pct": 0.0,
           "pool_probs": {
             "Group A": 15.4,
-            "Group B": 45.3,
-            "Group C": 39.3
+            "Group B": 45.0,
+            "Group C": 39.6
           },
           "completed_games": [
             {
@@ -11666,9 +11706,9 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Group A": 64.4,
-            "Group B": 12.3,
-            "Group C": 23.3
+            "Group A": 64.3,
+            "Group B": 12.5,
+            "Group C": 23.2
           },
           "completed_games": [
             {
@@ -12133,24 +12173,24 @@
         {
           "team_name": "Orangeville Flyers U14 AA",
           "mhr_rating": 85.09,
-          "effective_rating": 84.83,
-          "gamesheet_rating": 84.72,
-          "gamesheet_weight_pct": 69.2,
-          "current_gp": 18,
-          "current_pts": 27,
-          "current_w": 13,
+          "effective_rating": 84.82,
+          "gamesheet_rating": 84.71,
+          "gamesheet_weight_pct": 70.4,
+          "current_gp": 19,
+          "current_pts": 29,
+          "current_w": 14,
           "current_l": 4,
           "current_t": 1,
-          "proj_pts_avg": 38.1,
-          "proj_finish": 1.8,
-          "prob_1st_pct": 55.4,
-          "prob_top2_pct": 79.2,
-          "prob_top4_pct": 97.1,
+          "proj_pts_avg": 38.9,
+          "proj_finish": 1.4,
+          "prob_1st_pct": 73.8,
+          "prob_top2_pct": 90.3,
+          "prob_top4_pct": 99.1,
           "pool_probs": {
-            "Pool A": 55.4,
-            "Pool B": 23.8,
-            "Pool C": 12.0,
-            "Pool D": 8.8
+            "Pool A": 73.8,
+            "Pool B": 16.5,
+            "Pool C": 6.0,
+            "Pool D": 3.7
           },
           "completed_games": [
             {
@@ -12161,6 +12201,15 @@
               "opp_goals": 1,
               "result": "W",
               "location": "Tony Rose (A)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "King Rebellion U14 AA",
+              "is_home": false,
+              "team_goals": 4,
+              "opp_goals": 3,
+              "result": "W",
+              "location": "Zancor (CDS)"
             },
             {
               "date": "Dec 2, 2026",
@@ -12318,13 +12367,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:00",
-              "opponent": "King Rebellion U14 AA",
-              "is_home": false,
-              "location": "Zancor (CDS)"
-            },
-            {
               "date": "2026-12-15",
               "time": "19:30",
               "opponent": "Barrie Colts U14 AA",
@@ -12378,24 +12420,24 @@
         {
           "team_name": "King Rebellion U14 AA",
           "mhr_rating": 83.79,
-          "effective_rating": 83.74,
-          "gamesheet_rating": 83.72,
-          "gamesheet_weight_pct": 68.0,
-          "current_gp": 17,
+          "effective_rating": 83.76,
+          "gamesheet_rating": 83.75,
+          "gamesheet_weight_pct": 69.2,
+          "current_gp": 18,
           "current_pts": 25,
           "current_w": 12,
-          "current_l": 4,
+          "current_l": 5,
           "current_t": 1,
-          "proj_pts_avg": 36.0,
-          "proj_finish": 2.7,
-          "prob_1st_pct": 22.2,
-          "prob_top2_pct": 49.6,
-          "prob_top4_pct": 87.1,
+          "proj_pts_avg": 35.2,
+          "proj_finish": 3.2,
+          "prob_1st_pct": 7.4,
+          "prob_top2_pct": 36.7,
+          "prob_top4_pct": 82.6,
           "pool_probs": {
-            "Pool A": 22.2,
-            "Pool B": 27.4,
-            "Pool C": 22.7,
-            "Pool D": 27.7
+            "Pool A": 7.4,
+            "Pool B": 29.3,
+            "Pool C": 27.5,
+            "Pool D": 35.8
           },
           "completed_games": [
             {
@@ -12406,6 +12448,15 @@
               "opp_goals": 2,
               "result": "W",
               "location": "Magna (Scotiabank)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "Orangeville Flyers U14 AA",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Zancor (CDS)"
             },
             {
               "date": "Dec 2, 2026",
@@ -12554,13 +12605,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "16:00",
-              "opponent": "Orangeville Flyers U14 AA",
-              "is_home": true,
-              "location": "Zancor (CDS)"
-            },
-            {
               "date": "2026-12-19",
               "time": "14:30",
               "opponent": "Stouffville Clippers U14 AA",
@@ -12631,14 +12675,14 @@
           "current_t": 1,
           "proj_pts_avg": 34.8,
           "proj_finish": 3.5,
-          "prob_1st_pct": 10.2,
-          "prob_top2_pct": 30.1,
-          "prob_top4_pct": 72.2,
+          "prob_1st_pct": 8.5,
+          "prob_top2_pct": 31.1,
+          "prob_top4_pct": 73.5,
           "pool_probs": {
-            "Pool A": 10.2,
-            "Pool B": 20.0,
-            "Pool C": 25.6,
-            "Pool D": 44.2
+            "Pool A": 8.5,
+            "Pool B": 22.7,
+            "Pool C": 26.5,
+            "Pool D": 42.3
           },
           "completed_games": [
             {
@@ -12869,15 +12913,15 @@
           "current_l": 4,
           "current_t": 2,
           "proj_pts_avg": 33.6,
-          "proj_finish": 4.3,
-          "prob_1st_pct": 4.3,
-          "prob_top2_pct": 15.8,
-          "prob_top4_pct": 54.1,
+          "proj_finish": 4.2,
+          "prob_1st_pct": 3.1,
+          "prob_top2_pct": 16.6,
+          "prob_top4_pct": 54.5,
           "pool_probs": {
-            "Pool A": 4.3,
-            "Pool B": 11.7,
-            "Pool C": 25.1,
-            "Pool D": 58.9
+            "Pool A": 3.1,
+            "Pool B": 13.6,
+            "Pool C": 25.4,
+            "Pool D": 57.9
           },
           "completed_games": [
             {
@@ -13107,16 +13151,16 @@
           "current_w": 10,
           "current_l": 4,
           "current_t": 2,
-          "proj_pts_avg": 33.5,
+          "proj_pts_avg": 33.4,
           "proj_finish": 4.3,
-          "prob_1st_pct": 4.8,
-          "prob_top2_pct": 15.8,
-          "prob_top4_pct": 52.4,
+          "prob_1st_pct": 3.9,
+          "prob_top2_pct": 15.3,
+          "prob_top4_pct": 52.1,
           "pool_probs": {
-            "Pool A": 4.8,
-            "Pool B": 11.2,
-            "Pool C": 23.5,
-            "Pool D": 60.5
+            "Pool A": 3.9,
+            "Pool B": 11.6,
+            "Pool C": 24.2,
+            "Pool D": 60.3
           },
           "completed_games": [
             {
@@ -13349,15 +13393,15 @@
           "current_l": 4,
           "current_t": 1,
           "proj_pts_avg": 31.9,
-          "proj_finish": 5.1,
-          "prob_1st_pct": 3.2,
-          "prob_top2_pct": 9.4,
-          "prob_top4_pct": 33.9,
+          "proj_finish": 5.0,
+          "prob_1st_pct": 3.3,
+          "prob_top2_pct": 9.8,
+          "prob_top4_pct": 34.6,
           "pool_probs": {
-            "Pool A": 3.2,
-            "Pool B": 7.5,
-            "Pool C": 27.4,
-            "Pool D": 61.9
+            "Pool A": 3.3,
+            "Pool B": 7.9,
+            "Pool C": 27.1,
+            "Pool D": 61.8
           },
           "completed_games": [
             {
@@ -13587,11 +13631,11 @@
           "proj_finish": 6.8,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.1,
-          "prob_top4_pct": 2.7,
+          "prob_top4_pct": 3.1,
           "pool_probs": {
             "Pool A": 0.0,
             "Pool B": 5.2,
-            "Pool C": 65.7,
+            "Pool C": 65.6,
             "Pool D": 29.2
           },
           "completed_games": [
@@ -13833,9 +13877,9 @@
           "prob_top4_pct": 0.4,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 29.7,
-            "Pool C": 64.4,
-            "Pool D": 5.9
+            "Pool B": 29.8,
+            "Pool C": 64.1,
+            "Pool D": 6.1
           },
           "completed_games": [
             {
@@ -14072,9 +14116,9 @@
           "prob_top4_pct": 0.2,
           "pool_probs": {
             "Pool A": 0.0,
-            "Pool B": 63.4,
+            "Pool B": 63.3,
             "Pool C": 33.7,
-            "Pool D": 2.9
+            "Pool D": 3.0
           },
           "completed_games": [
             {
@@ -14308,8 +14352,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 25.1,
-            "Pool B": 74.8,
+            "Pool A": 25.5,
+            "Pool B": 74.4,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -14549,8 +14593,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 79.9,
-            "Pool B": 20.1,
+            "Pool A": 79.5,
+            "Pool B": 20.5,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -14782,14 +14826,14 @@
           "current_w": 0,
           "current_l": 13,
           "current_t": 0,
-          "proj_pts_avg": 5.7,
+          "proj_pts_avg": 5.8,
           "proj_finish": 11.7,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 95.0,
-            "Pool B": 5.0,
+            "Pool A": 94.9,
+            "Pool B": 5.1,
             "Pool C": 0.0,
             "Pool D": 0.0
           },
@@ -15011,22 +15055,22 @@
         {
           "team_name": "KINGSTON AREA AA U14",
           "mhr_rating": 84.65,
-          "effective_rating": 84.61,
-          "gamesheet_rating": 84.59,
-          "gamesheet_weight_pct": 69.2,
-          "current_gp": 18,
-          "current_pts": 28,
-          "current_w": 12,
+          "effective_rating": 84.69,
+          "gamesheet_rating": 84.7,
+          "gamesheet_weight_pct": 70.4,
+          "current_gp": 19,
+          "current_pts": 30,
+          "current_w": 13,
           "current_l": 2,
           "current_t": 4,
-          "proj_pts_avg": 39.1,
-          "proj_finish": 1.3,
-          "prob_1st_pct": 79.6,
-          "prob_top2_pct": 95.3,
-          "prob_top4_pct": 99.8,
+          "proj_pts_avg": 40.3,
+          "proj_finish": 1.1,
+          "prob_1st_pct": 89.4,
+          "prob_top2_pct": 98.7,
+          "prob_top4_pct": 100.0,
           "pool_probs": {
-            "Pool A": 80.6,
-            "Pool B": 19.4
+            "Pool A": 89.6,
+            "Pool B": 10.4
           },
           "completed_games": [
             {
@@ -15037,6 +15081,15 @@
               "opp_goals": 0,
               "result": "W",
               "location": "INVISTA (CS Physio)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "PETERBOROUGH AA U14",
+              "is_home": false,
+              "team_goals": 5,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "Miskin Law CC (South)"
             },
             {
               "date": "Dec 5, 2026",
@@ -15194,13 +15247,6 @@
           ],
           "upcoming_games": [
             {
-              "date": "2026-12-13",
-              "time": "17:00",
-              "opponent": "PETERBOROUGH AA U14",
-              "is_home": false,
-              "location": "Miskin Law CC (South)"
-            },
-            {
               "date": "2026-12-16",
               "time": "19:30",
               "opponent": "BELLEVILLE AA U14",
@@ -15271,12 +15317,12 @@
           "current_t": 4,
           "proj_pts_avg": 35.1,
           "proj_finish": 2.6,
-          "prob_1st_pct": 11.7,
-          "prob_top2_pct": 57.5,
-          "prob_top4_pct": 93.5,
+          "prob_1st_pct": 7.0,
+          "prob_top2_pct": 60.6,
+          "prob_top4_pct": 94.3,
           "pool_probs": {
-            "Pool A": 25.6,
-            "Pool B": 74.4
+            "Pool A": 18.7,
+            "Pool B": 81.3
           },
           "completed_games": [
             {
@@ -15514,13 +15560,13 @@
           "current_l": 4,
           "current_t": 3,
           "proj_pts_avg": 32.4,
-          "proj_finish": 3.6,
-          "prob_1st_pct": 4.6,
-          "prob_top2_pct": 22.6,
-          "prob_top4_pct": 75.2,
+          "proj_finish": 3.5,
+          "prob_1st_pct": 2.8,
+          "prob_top2_pct": 23.5,
+          "prob_top4_pct": 78.0,
           "pool_probs": {
-            "Pool A": 36.6,
-            "Pool B": 63.4
+            "Pool A": 32.9,
+            "Pool B": 67.1
           },
           "completed_games": [
             {
@@ -15747,248 +15793,6 @@
           ]
         },
         {
-          "team_name": "PETERBOROUGH AA U14",
-          "mhr_rating": 84.57,
-          "effective_rating": 84.24,
-          "gamesheet_rating": 84.05,
-          "gamesheet_weight_pct": 63.6,
-          "current_gp": 14,
-          "current_pts": 17,
-          "current_w": 8,
-          "current_l": 5,
-          "current_t": 1,
-          "proj_pts_avg": 31.4,
-          "proj_finish": 3.9,
-          "prob_1st_pct": 3.2,
-          "prob_top2_pct": 17.4,
-          "prob_top4_pct": 65.5,
-          "pool_probs": {
-            "Pool A": 41.0,
-            "Pool B": 59.0
-          },
-          "completed_games": [
-            {
-              "date": "Dec 10, 2026",
-              "opponent": "NORTHUMBERLAND AA U14",
-              "is_home": false,
-              "team_goals": 2,
-              "opp_goals": 3,
-              "result": "L",
-              "location": "Jack Burger (Jack Burger)"
-            },
-            {
-              "date": "Dec 11, 2026",
-              "opponent": "OSHAWA AA U14",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Miskin Law CC (Russelle Toyota)"
-            },
-            {
-              "date": "Dec 9, 2026",
-              "opponent": "WHITBY AA U14",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 2,
-              "result": "T",
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "Nov 1, 2026",
-              "opponent": "QUINTE WEST AA U14",
-              "is_home": true,
-              "team_goals": 3,
-              "opp_goals": 2,
-              "result": "W",
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "Nov 14, 2026",
-              "opponent": "WHITBY AA U14",
-              "is_home": false,
-              "team_goals": 8,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "IPSC (1)"
-            },
-            {
-              "date": "Nov 19, 2026",
-              "opponent": "NORTHUMBERLAND AA U14",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Jack Burger (Jack Burger)"
-            },
-            {
-              "date": "Nov 20, 2026",
-              "opponent": "BELLEVILLE AA U14",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 2,
-              "result": "L",
-              "location": "Miskin Law CC (Russelle Toyota)"
-            },
-            {
-              "date": "Nov 21, 2026",
-              "opponent": "QUINTE WEST AA U14",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Duncan McDonald (1)"
-            },
-            {
-              "date": "Nov 22, 2026",
-              "opponent": "NORTH DURHAM AA U14",
-              "is_home": true,
-              "team_goals": 1,
-              "opp_goals": 2,
-              "result": "L",
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "Nov 28, 2026",
-              "opponent": "BELLEVILLE AA U14",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Quinte S & WC (Wally Dever)"
-            },
-            {
-              "date": "Nov 29, 2026",
-              "opponent": "AJAX-PICKERING AA U14",
-              "is_home": true,
-              "team_goals": 4,
-              "opp_goals": 0,
-              "result": "W",
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "Oct 28, 2026",
-              "opponent": "CLARINGTON AA U14",
-              "is_home": true,
-              "team_goals": 2,
-              "opp_goals": 1,
-              "result": "W",
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "Oct 3, 2026",
-              "opponent": "KINGSTON AREA AA U14",
-              "is_home": false,
-              "team_goals": 2,
-              "opp_goals": 4,
-              "result": "L",
-              "location": "Cataraqui (Kinsmen)"
-            },
-            {
-              "date": "Oct 4, 2026",
-              "opponent": "QUINTE WEST AA U14",
-              "is_home": false,
-              "team_goals": 3,
-              "opp_goals": 4,
-              "result": "L",
-              "location": "Duncan McDonald (1)"
-            }
-          ],
-          "upcoming_games": [
-            {
-              "date": "2026-12-13",
-              "time": "17:00",
-              "opponent": "KINGSTON AREA AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2026-12-18",
-              "time": "19:00",
-              "opponent": "CLARINGTON AA U14",
-              "is_home": false,
-              "location": "G.B. Rickard (Pad-B)"
-            },
-            {
-              "date": "2026-12-19",
-              "time": "12:30",
-              "opponent": "AJAX-PICKERING AA U14",
-              "is_home": false,
-              "location": "Don Beer Arena (Pad 3)"
-            },
-            {
-              "date": "2026-12-20",
-              "time": "17:00",
-              "opponent": "OSHAWA AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2026-12-22",
-              "time": "19:15",
-              "opponent": "CLARINGTON AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (Russelle Toyota)"
-            },
-            {
-              "date": "2027-01-02",
-              "time": "16:00",
-              "opponent": "NORTHUMBERLAND AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2027-01-03",
-              "time": "17:00",
-              "opponent": "NORTH DURHAM AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2027-01-17",
-              "time": "13:00",
-              "opponent": "KINGSTON AREA AA U14",
-              "is_home": false,
-              "location": "Centre 70 Arena"
-            },
-            {
-              "date": "2027-01-20",
-              "time": "20:15",
-              "opponent": "OSHAWA AA U14",
-              "is_home": false,
-              "location": "Delpark Homes Centre (Pad 3)"
-            },
-            {
-              "date": "2027-01-24",
-              "time": "17:00",
-              "opponent": "AJAX-PICKERING AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2027-01-28",
-              "time": "19:00",
-              "opponent": "WHITBY AA U14",
-              "is_home": true,
-              "location": "Miskin Law CC (South)"
-            },
-            {
-              "date": "2027-01-30",
-              "time": "16:15",
-              "opponent": "NORTH DURHAM AA U14",
-              "is_home": false,
-              "location": "Uxbridge Community Centre Pad 2"
-            },
-            {
-              "date": "2027-01-31",
-              "time": "17:00",
-              "opponent": "BELLEVILLE AA U14",
-              "is_home": false,
-              "location": "Quinte SWC (Wally Dever)"
-            }
-          ]
-        },
-        {
           "team_name": "AJAX-PICKERING AA U14",
           "mhr_rating": 83.82,
           "effective_rating": 83.84,
@@ -16000,13 +15804,13 @@
           "current_l": 5,
           "current_t": 3,
           "proj_pts_avg": 30.3,
-          "proj_finish": 4.5,
-          "prob_1st_pct": 0.8,
-          "prob_top2_pct": 6.3,
-          "prob_top4_pct": 45.9,
+          "proj_finish": 4.4,
+          "prob_1st_pct": 0.4,
+          "prob_top2_pct": 6.2,
+          "prob_top4_pct": 50.6,
           "pool_probs": {
-            "Pool A": 48.1,
-            "Pool B": 51.9
+            "Pool A": 48.2,
+            "Pool B": 51.8
           },
           "completed_games": [
             {
@@ -16235,6 +16039,250 @@
           ]
         },
         {
+          "team_name": "PETERBOROUGH AA U14",
+          "mhr_rating": 84.57,
+          "effective_rating": 84.16,
+          "gamesheet_rating": 83.94,
+          "gamesheet_weight_pct": 65.2,
+          "current_gp": 15,
+          "current_pts": 17,
+          "current_w": 8,
+          "current_l": 6,
+          "current_t": 1,
+          "proj_pts_avg": 30.2,
+          "proj_finish": 4.3,
+          "prob_1st_pct": 0.4,
+          "prob_top2_pct": 9.7,
+          "prob_top4_pct": 54.2,
+          "pool_probs": {
+            "Pool A": 44.2,
+            "Pool B": 55.8
+          },
+          "completed_games": [
+            {
+              "date": "Dec 10, 2026",
+              "opponent": "NORTHUMBERLAND AA U14",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 3,
+              "result": "L",
+              "location": "Jack Burger (Jack Burger)"
+            },
+            {
+              "date": "Dec 11, 2026",
+              "opponent": "OSHAWA AA U14",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Miskin Law CC (Russelle Toyota)"
+            },
+            {
+              "date": "Dec 13, 2026",
+              "opponent": "KINGSTON AREA AA U14",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 5,
+              "result": "L",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Dec 9, 2026",
+              "opponent": "WHITBY AA U14",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 2,
+              "result": "T",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Nov 1, 2026",
+              "opponent": "QUINTE WEST AA U14",
+              "is_home": true,
+              "team_goals": 3,
+              "opp_goals": 2,
+              "result": "W",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Nov 14, 2026",
+              "opponent": "WHITBY AA U14",
+              "is_home": false,
+              "team_goals": 8,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "IPSC (1)"
+            },
+            {
+              "date": "Nov 19, 2026",
+              "opponent": "NORTHUMBERLAND AA U14",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Jack Burger (Jack Burger)"
+            },
+            {
+              "date": "Nov 20, 2026",
+              "opponent": "BELLEVILLE AA U14",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Miskin Law CC (Russelle Toyota)"
+            },
+            {
+              "date": "Nov 21, 2026",
+              "opponent": "QUINTE WEST AA U14",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Duncan McDonald (1)"
+            },
+            {
+              "date": "Nov 22, 2026",
+              "opponent": "NORTH DURHAM AA U14",
+              "is_home": true,
+              "team_goals": 1,
+              "opp_goals": 2,
+              "result": "L",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Nov 28, 2026",
+              "opponent": "BELLEVILLE AA U14",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Quinte S & WC (Wally Dever)"
+            },
+            {
+              "date": "Nov 29, 2026",
+              "opponent": "AJAX-PICKERING AA U14",
+              "is_home": true,
+              "team_goals": 4,
+              "opp_goals": 0,
+              "result": "W",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Oct 28, 2026",
+              "opponent": "CLARINGTON AA U14",
+              "is_home": true,
+              "team_goals": 2,
+              "opp_goals": 1,
+              "result": "W",
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "Oct 3, 2026",
+              "opponent": "KINGSTON AREA AA U14",
+              "is_home": false,
+              "team_goals": 2,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Cataraqui (Kinsmen)"
+            },
+            {
+              "date": "Oct 4, 2026",
+              "opponent": "QUINTE WEST AA U14",
+              "is_home": false,
+              "team_goals": 3,
+              "opp_goals": 4,
+              "result": "L",
+              "location": "Duncan McDonald (1)"
+            }
+          ],
+          "upcoming_games": [
+            {
+              "date": "2026-12-18",
+              "time": "19:00",
+              "opponent": "CLARINGTON AA U14",
+              "is_home": false,
+              "location": "G.B. Rickard (Pad-B)"
+            },
+            {
+              "date": "2026-12-19",
+              "time": "12:30",
+              "opponent": "AJAX-PICKERING AA U14",
+              "is_home": false,
+              "location": "Don Beer Arena (Pad 3)"
+            },
+            {
+              "date": "2026-12-20",
+              "time": "17:00",
+              "opponent": "OSHAWA AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "2026-12-22",
+              "time": "19:15",
+              "opponent": "CLARINGTON AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (Russelle Toyota)"
+            },
+            {
+              "date": "2027-01-02",
+              "time": "16:00",
+              "opponent": "NORTHUMBERLAND AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "2027-01-03",
+              "time": "17:00",
+              "opponent": "NORTH DURHAM AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "2027-01-17",
+              "time": "13:00",
+              "opponent": "KINGSTON AREA AA U14",
+              "is_home": false,
+              "location": "Centre 70 Arena"
+            },
+            {
+              "date": "2027-01-20",
+              "time": "20:15",
+              "opponent": "OSHAWA AA U14",
+              "is_home": false,
+              "location": "Delpark Homes Centre (Pad 3)"
+            },
+            {
+              "date": "2027-01-24",
+              "time": "17:00",
+              "opponent": "AJAX-PICKERING AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "2027-01-28",
+              "time": "19:00",
+              "opponent": "WHITBY AA U14",
+              "is_home": true,
+              "location": "Miskin Law CC (South)"
+            },
+            {
+              "date": "2027-01-30",
+              "time": "16:15",
+              "opponent": "NORTH DURHAM AA U14",
+              "is_home": false,
+              "location": "Uxbridge Community Centre Pad 2"
+            },
+            {
+              "date": "2027-01-31",
+              "time": "17:00",
+              "opponent": "BELLEVILLE AA U14",
+              "is_home": false,
+              "location": "Quinte SWC (Wally Dever)"
+            }
+          ]
+        },
+        {
           "team_name": "BELLEVILLE AA U14",
           "mhr_rating": 83.38,
           "effective_rating": 83.67,
@@ -16246,13 +16294,13 @@
           "current_l": 8,
           "current_t": 1,
           "proj_pts_avg": 28.0,
-          "proj_finish": 5.3,
+          "proj_finish": 5.2,
           "prob_1st_pct": 0.0,
-          "prob_top2_pct": 1.0,
-          "prob_top4_pct": 19.9,
+          "prob_top2_pct": 1.2,
+          "prob_top4_pct": 22.8,
           "pool_probs": {
-            "Pool A": 63.6,
-            "Pool B": 36.4
+            "Pool A": 61.7,
+            "Pool B": 38.3
           },
           "completed_games": [
             {
@@ -16501,8 +16549,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 40.2,
-            "Pool B": 59.8
+            "Pool A": 40.4,
+            "Pool B": 59.6
           },
           "completed_games": [
             {
@@ -16751,8 +16799,8 @@
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 44.3,
-            "Pool B": 55.7
+            "Pool A": 44.5,
+            "Pool B": 55.5
           },
           "completed_games": [
             {
@@ -16995,14 +17043,14 @@
           "current_w": 5,
           "current_l": 12,
           "current_t": 2,
-          "proj_pts_avg": 18.1,
+          "proj_pts_avg": 18.2,
           "proj_finish": 8.6,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 51.4,
-            "Pool B": 48.6
+            "Pool A": 51.5,
+            "Pool B": 48.5
           },
           "completed_games": [
             {
@@ -17247,14 +17295,14 @@
           "current_w": 3,
           "current_l": 11,
           "current_t": 3,
-          "proj_pts_avg": 16.5,
+          "proj_pts_avg": 16.6,
           "proj_finish": 9.2,
           "prob_1st_pct": 0.0,
           "prob_top2_pct": 0.0,
           "prob_top4_pct": 0.0,
           "pool_probs": {
-            "Pool A": 68.7,
-            "Pool B": 31.3
+            "Pool A": 68.3,
+            "Pool B": 31.7
           },
           "completed_games": [
             {
