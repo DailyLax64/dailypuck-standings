@@ -1,18 +1,7 @@
 {
-  "updated_at": "2026-12-14T11:39:00.533808+00:00",
-  "total_season_games": 852,
+  "updated_at": "2026-12-15T04:01:15.049311+00:00",
+  "total_season_games": 847,
   "games": [
-    {
-      "game_code": "U11AA-166",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-14",
-      "time": "18:35",
-      "status": "played",
-      "home": "Centre Wellington Fusion",
-      "visitor": "Halton Hills Thunder",
-      "location": "Jefferson Elora Community Centre"
-    },
     {
       "game_code": "U11AA-RS-14",
       "cohort": "U11 AA",
@@ -4755,50 +4744,6 @@
       "location": "Peggy Hill (Arena 2)"
     },
     {
-      "game_code": "U14AA-132",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-14",
-      "time": "19:15",
-      "status": "played",
-      "home": "Garden City Minor Falcons",
-      "visitor": "Niagara Falls Canucks",
-      "location": "Walkers Sports and Abilities Centre Rink 2"
-    },
-    {
-      "game_code": "U14AA-154",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-14",
-      "time": "19:15",
-      "status": "played",
-      "home": "Halton Hills Thunder",
-      "visitor": "West Niagara Flying Aces",
-      "location": "Acton (Main)"
-    },
-    {
-      "game_code": "U14AA-RS-120",
-      "cohort": "U14 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-14",
-      "time": "19:30",
-      "status": "played",
-      "home": "Caledon Hawks U14 AA",
-      "visitor": "Orangeville Flyers U14 AA",
-      "location": "Caledon East (1)"
-    },
-    {
-      "game_code": "U14AA-162",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-14",
-      "time": "20:00",
-      "status": "played",
-      "home": "Centre Wellington Fusion",
-      "visitor": "Hamilton Steel",
-      "location": "Fergus (A)"
-    },
-    {
       "game_code": "U14AA-070",
       "cohort": "U14 AA",
       "league": "Lakeshore",
@@ -7978,17 +7923,6 @@
       "location": "Seymour-Hannah (1)"
     },
     {
-      "game_code": "U14AA-24",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-12-20",
-      "time": "18:35",
-      "status": "scheduled",
-      "home": "Burlington Eagles",
-      "visitor": "Guelph Gryphons",
-      "location": "Appleby (1)"
-    },
-    {
       "game_code": "U14AA-125",
       "cohort": "U14 AA",
       "league": "Lakeshore",
@@ -7998,6 +7932,17 @@
       "home": "WHITBY AA U14",
       "visitor": "CLARINGTON AA U14",
       "location": "Fieldgate (1)"
+    },
+    {
+      "game_code": "U14AA-24",
+      "cohort": "U14 AA",
+      "league": "Tri-County",
+      "date": "2026-12-20",
+      "time": "18:55",
+      "status": "scheduled",
+      "home": "Burlington Eagles",
+      "visitor": "Guelph Gryphons",
+      "location": "Appleby (1)"
     },
     {
       "game_code": "U14AA-075",
@@ -8209,6 +8154,17 @@
       "location": "Seymour-Hannah (1)"
     },
     {
+      "game_code": "U14AA-108",
+      "cohort": "U14 AA",
+      "league": "Tri-County",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "status": "scheduled",
+      "home": "Burlington Eagles",
+      "visitor": "Garden City Minor Falcons",
+      "location": "Appleby (1)"
+    },
+    {
       "game_code": "U14AA-052",
       "cohort": "U14 AA",
       "league": "Lakeshore",
@@ -8284,17 +8240,6 @@
       "home": "Upper York Admirals U14 AA",
       "visitor": "Markham Waxers U14 AA",
       "location": "Georgina Sutton Arena - White"
-    },
-    {
-      "game_code": "U14AA-108",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2027-01-03",
-      "time": "17:30",
-      "status": "scheduled",
-      "home": "Burlington Eagles",
-      "visitor": "Garden City Minor Falcons",
-      "location": "Appleby (1)"
     },
     {
       "game_code": "U14AA-035",
@@ -8565,7 +8510,7 @@
       "cohort": "U14 AA",
       "league": "Tri-County",
       "date": "2027-01-10",
-      "time": "17:15",
+      "time": "17:45",
       "status": "scheduled",
       "home": "Burlington Eagles",
       "visitor": "Hamilton Steel",
