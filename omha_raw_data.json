@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:16:25.700661+00:00",
+  "generated_at": "2026-12-17T02:11:06.366034+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -69,8 +69,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
-      "team_id": "537288",
-      "team_name": "Centre Wellington Fusion",
+      "team_id": "534725",
+      "team_name": "Flamborough Sabres",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -85,8 +85,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
-      "team_id": "534725",
-      "team_name": "Flamborough Sabres",
+      "team_id": "537288",
+      "team_name": "Centre Wellington Fusion",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -1029,6 +1029,22 @@
       "league": "Lakeshore",
       "league_id": "15493",
       "cohort": "U14 AA",
+      "team_id": "534529",
+      "team_name": "AJAX-PICKERING AA U14",
+      "gp": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pts": 0,
+      "gf": 0,
+      "ga": 0,
+      "diff": 0,
+      "pim": 0
+    },
+    {
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
       "team_id": "534524",
       "team_name": "OSHAWA AA U14",
       "gp": 0,
@@ -1047,22 +1063,6 @@
       "cohort": "U14 AA",
       "team_id": "534527",
       "team_name": "CLARINGTON AA U14",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pts": 0,
-      "gf": 0,
-      "ga": 0,
-      "diff": 0,
-      "pim": 0
-    },
-    {
-      "league": "Lakeshore",
-      "league_id": "15493",
-      "cohort": "U14 AA",
-      "team_id": "534529",
-      "team_name": "AJAX-PICKERING AA U14",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5082,14 +5082,14 @@
       "cohort": "U11 AA",
       "date": "Dec 12, 2026",
       "time": "2:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Valley Park (Valley Park)",
       "home_id": "534778",
       "home_name": "Stoney Creek Warriors",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534701",
       "visitor_name": "Garden City Minor Falcons",
-      "visitor_goals": null
+      "visitor_goals": 2
     },
     {
       "game_id": "3229631",
@@ -5338,14 +5338,14 @@
       "cohort": "U11 AA",
       "date": "Dec 16, 2026",
       "time": "6:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "MMSP (D)",
       "home_id": "534724",
       "home_name": "Halton Hills Thunder",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "537289",
       "visitor_name": "Norfolk Knights",
-      "visitor_goals": null
+      "visitor_goals": 2
     },
     {
       "game_id": "3236177",
@@ -5354,14 +5354,14 @@
       "cohort": "U11 AA",
       "date": "Dec 16, 2026",
       "time": "6:35 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Elora (Elora)",
       "home_id": "537288",
       "home_name": "Centre Wellington Fusion",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534725",
       "visitor_name": "Flamborough Sabres",
-      "visitor_goals": null
+      "visitor_goals": 4
     },
     {
       "game_id": "3236207",
@@ -9066,14 +9066,14 @@
       "cohort": "U11 AA",
       "date": "Dec 16, 2026",
       "time": "6:00 PM",
-      "status": "scheduled",
-      "location": "",
+      "status": "final",
+      "location": "Millken community center",
       "home_id": "534123",
       "home_name": "Markham Waxers U11 AA",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534090",
       "visitor_name": "Aurora Tigers U11 AA",
-      "visitor_goals": null
+      "visitor_goals": 6
     },
     {
       "game_id": "3236081",
@@ -9082,14 +9082,14 @@
       "cohort": "U14 AA",
       "date": "Dec 16, 2026",
       "time": "7:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Caledon East (1)",
       "home_id": "534165",
       "home_name": "Caledon Hawks U14 AA",
-      "home_goals": null,
+      "home_goals": 1,
       "visitor_id": "534148",
       "visitor_name": "Upper York Admirals U14 AA",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3237366",
@@ -12169,15 +12169,15 @@
       "league_id": "15493",
       "cohort": "U14 AA",
       "date": "Dec 16, 2026",
-      "time": "7:30 PM",
-      "status": "scheduled",
+      "time": "6:30 PM",
+      "status": "final",
       "location": "Rickard (Toyota)",
       "home_id": "534527",
       "home_name": "CLARINGTON AA U14",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534529",
       "visitor_name": "AJAX-PICKERING AA U14",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3236116",
@@ -12186,14 +12186,14 @@
       "cohort": "U14 AA",
       "date": "Dec 16, 2026",
       "time": "7:30 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "INVISTA (Desjardins)",
       "home_id": "534521",
       "home_name": "KINGSTON AREA AA U14",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534525",
       "visitor_name": "BELLEVILLE AA U14",
-      "visitor_goals": null
+      "visitor_goals": 1
     },
     {
       "game_id": "3238725",
