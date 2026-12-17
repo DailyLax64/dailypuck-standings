@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:01:23.737844+00:00",
+  "generated_at": "2026-12-17T15:36:12.567406+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -5369,15 +5369,15 @@
       "league_id": "15497",
       "cohort": "U14 AA",
       "date": "Dec 16, 2026",
-      "time": "7:30 PM",
-      "status": "scheduled",
+      "time": "6:30 PM",
+      "status": "final",
       "location": "Acton (Main)",
       "home_id": "534740",
       "home_name": "Halton Hills Thunder",
-      "home_goals": null,
+      "home_goals": 4,
       "visitor_id": "534747",
       "visitor_name": "Burlington Eagles",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3236208",
@@ -5889,6 +5889,38 @@
       "home_goals": null,
       "visitor_id": "534746",
       "visitor_name": "Glancaster Bombers",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3249135",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Dec 23, 2026",
+      "time": "6:30 PM",
+      "status": "scheduled",
+      "location": "Harry Howell (B)",
+      "home_id": "534725",
+      "home_name": "Flamborough Sabres",
+      "home_goals": null,
+      "visitor_id": "534727",
+      "visitor_name": "West Niagara Flying Aces",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3249097",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Dec 23, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Port Dover (Port Dover)",
+      "home_id": "537296",
+      "home_name": "Norfolk Knights",
+      "home_goals": null,
+      "visitor_id": "534797",
+      "visitor_name": "Niagara Falls Canucks",
       "visitor_goals": null
     },
     {
@@ -9361,6 +9393,22 @@
       "home_goals": null,
       "visitor_id": "534140",
       "visitor_name": "South Simcoe Storm U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3249111",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Dec 23, 2026",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Caledon East (1)",
+      "home_id": "534165",
+      "home_name": "Caledon Hawks U14 AA",
+      "home_goals": null,
+      "visitor_id": "534101",
+      "visitor_name": "Stouffville Clippers U14 AA",
       "visitor_goals": null
     },
     {

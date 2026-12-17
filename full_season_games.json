@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:01:15.017887+00:00",
+  "updated_at": "2026-12-17T15:36:03.294244+00:00",
   "total_season_games": 837,
   "games": [
     {
@@ -4106,6 +4106,17 @@
       "location": "Fleming"
     },
     {
+      "game_code": "U11AA-027",
+      "cohort": "U11 AA",
+      "league": "Lakeshore",
+      "date": "2027-01-17",
+      "time": "14:30",
+      "status": "scheduled",
+      "home": "BELLEVILLE AA U11",
+      "visitor": "WHITBY AA U11",
+      "location": "Quinte SWC (Wally Dever)"
+    },
+    {
       "game_code": "U11AA-073",
       "cohort": "U11 AA",
       "league": "Lakeshore",
@@ -4126,17 +4137,6 @@
       "home": "Upper York Admirals U11 AA",
       "visitor": "Aurora Tigers U11 AA",
       "location": "Georgina Ice Palace - Blue"
-    },
-    {
-      "game_code": "U11AA-027",
-      "cohort": "U11 AA",
-      "league": "Lakeshore",
-      "date": "2027-01-17",
-      "time": "15:45",
-      "status": "scheduled",
-      "home": "BELLEVILLE AA U11",
-      "visitor": "WHITBY AA U11",
-      "location": "Quinte SWC (Wally Dever)"
     },
     {
       "game_code": "U11AA-8",
