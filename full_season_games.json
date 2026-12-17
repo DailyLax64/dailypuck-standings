@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T02:10:59.554836+00:00",
-  "total_season_games": 828,
+  "updated_at": "2026-12-17T04:01:09.547601+00:00",
+  "total_season_games": 837,
   "games": [
     {
       "game_code": "U11AA-043",
@@ -22,7 +22,7 @@
       "status": "played",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "Upper York Admirals U11 AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-120",
@@ -66,7 +66,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Norfolk Knights",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-RS-52",
@@ -132,7 +132,7 @@
       "status": "played",
       "home": "Upper York Admirals U11 AA",
       "visitor": "Orangeville Flyer U11 AA",
-      "location": "Georgina Ice Palace - Blue"
+      "location": "Ice Palace (Blue)"
     },
     {
       "game_code": "U11AA-087",
@@ -176,7 +176,7 @@
       "status": "played",
       "home": "Glancaster Bombers",
       "visitor": "Stoney Creek Warriors",
-      "location": "Morgan Firestone Arena (A Pad)"
+      "location": "Morgan (A)"
     },
     {
       "game_code": "U11AA-115",
@@ -330,7 +330,7 @@
       "status": "played",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "Aurora Tigers U11 AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-RS-39",
@@ -363,7 +363,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Milton Winterhawks",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-004",
@@ -506,7 +506,7 @@
       "status": "played",
       "home": "Niagara Falls Canucks",
       "visitor": "Stoney Creek Warriors",
-      "location": "Gale Centre 1 - ES Fox"
+      "location": "Gale (1 - ES Fox)"
     },
     {
       "game_code": "U11AA-26",
@@ -561,7 +561,7 @@
       "status": "played",
       "home": "CLARINGTON AA U11",
       "visitor": "NORTHUMBERLAND AA U11",
-      "location": "Rickard (Toyota)"
+      "location": "G.B. Rickard (Toyota)"
     },
     {
       "game_code": "U11AA-RS-28",
@@ -682,7 +682,7 @@
       "status": "played",
       "home": "Hamilton Steel",
       "visitor": "Stoney Creek Warriors",
-      "location": "Pat Quinn-Parkdale Arena"
+      "location": "Pat Quinn (Parkdale)"
     },
     {
       "game_code": "U11AA-53",
@@ -748,7 +748,7 @@
       "status": "played",
       "home": "NORTHUMBERLAND AA U11",
       "visitor": "CLARINGTON AA U11",
-      "location": "CCC-Bowl"
+      "location": "CCC (Bowl)"
     },
     {
       "game_code": "U11AA-RS--065",
@@ -1078,7 +1078,7 @@
       "status": "played",
       "home": "Centre Wellington Fusion",
       "visitor": "Stoney Creek Warriors",
-      "location": "Jefferson Elora Community Centre"
+      "location": "Elora"
     },
     {
       "game_code": "U11AA-149",
@@ -1100,7 +1100,7 @@
       "status": "played",
       "home": "Aurora Tigers U11 AA",
       "visitor": "Orangeville Flyer U11 AA",
-      "location": "Aurora CC (1 - McAlpine Ford)"
+      "location": "Aurora Community Centre - Ford"
     },
     {
       "game_code": "U11AA-114",
@@ -1254,7 +1254,7 @@
       "status": "played",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "King Rebellion U11AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-46",
@@ -1276,7 +1276,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Brampton 45s",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-131",
@@ -1400,6 +1400,17 @@
       "location": "MSC (D)"
     },
     {
+      "game_code": "U11AA-RS-08",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2026-11-17",
+      "time": "18:00",
+      "status": "played",
+      "home": "Richmond Hill Jaguars U11 AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Elvis Stojko"
+    },
+    {
       "game_code": "U11AA-171",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -1452,7 +1463,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Oakville Rangers",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-151",
@@ -1738,7 +1749,7 @@
       "status": "played",
       "home": "Flamborough Sabres",
       "visitor": "Stoney Creek Warriors",
-      "location": "Harry Howell Arena (B)"
+      "location": "Harry Howell (B)"
     },
     {
       "game_code": "U11AA-089",
@@ -1782,7 +1793,7 @@
       "status": "played",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "TNT Tornados U11 AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-91",
@@ -1936,7 +1947,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Flamborough Sabres",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-133",
@@ -1969,7 +1980,7 @@
       "status": "played",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "Markham Waxers U11 AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-56",
@@ -2068,7 +2079,18 @@
       "status": "played",
       "home": "West Niagara Flying Aces",
       "visitor": "Stoney Creek Warriors",
-      "location": "Fleming Memorial Arena"
+      "location": "Fleming"
+    },
+    {
+      "game_code": "U11AA-RS--019",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2026-11-29",
+      "time": "16:00",
+      "status": "played",
+      "home": "Orangeville Flyer U11 AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Tony Rose (A)"
     },
     {
       "game_code": "U11AA-38",
@@ -2277,7 +2299,7 @@
       "status": "played",
       "home": "Stoney Creek Warriors",
       "visitor": "Niagara Falls Canucks",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-042",
@@ -2442,7 +2464,7 @@
       "status": "played",
       "home": "Milton Winterhawks",
       "visitor": "Stoney Creek Warriors",
-      "location": "Milton Sports Centre - Rink D"
+      "location": "MSC (D)"
     },
     {
       "game_code": "U11AA-183",
@@ -2454,6 +2476,17 @@
       "home": "Oakville Rangers",
       "visitor": "Brampton 45s",
       "location": "Trafalgar Park"
+    },
+    {
+      "game_code": "U11AA-RS-00",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2026-12-09",
+      "time": "18:00",
+      "status": "played",
+      "home": "Markham Waxers U11 AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Centennial"
     },
     {
       "game_code": "U11AA-041",
@@ -2574,7 +2607,7 @@
       "status": "played",
       "home": "TNT Tornados U11 AA",
       "visitor": "Orangeville Flyer U11 AA",
-      "location": "Alliston NTRC (2)"
+      "location": "New Tecumseth Rec (NTRC 2)"
     },
     {
       "game_code": "U11AA-113",
@@ -2698,6 +2731,17 @@
       "location": "Gale Centre 1 - ES Fox"
     },
     {
+      "game_code": "U11AA-148",
+      "cohort": "U11 AA",
+      "league": "Tri-County",
+      "date": "2026-12-13",
+      "time": "16:30",
+      "status": "played",
+      "home": "Stoney Creek Warriors",
+      "visitor": "Guelph Gryphons",
+      "location": "Valley Park arena"
+    },
+    {
       "game_code": "U11AA-47",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -2707,17 +2751,6 @@
       "home": "Flamborough Sabres",
       "visitor": "Centre Wellington Fusion",
       "location": "Harry Howell (B)"
-    },
-    {
-      "game_code": "U11AA-148",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-12-13",
-      "time": "16:30",
-      "status": "played",
-      "home": "Stoney Creek Warriors",
-      "visitor": "Guelph Gryphons",
-      "location": "Valley Park"
     },
     {
       "game_code": "U11AA-037",
@@ -2852,6 +2885,17 @@
       "location": "Susan Fennell (3)"
     },
     {
+      "game_code": "U11AA-RS-70",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "status": "scheduled",
+      "home": "Stouffville Clippers U11 AA",
+      "visitor": "Orangeville Flyer U11 AA",
+      "location": "Stouffville Arena Pad A"
+    },
+    {
       "game_code": "U11AA-081",
       "cohort": "U11 AA",
       "league": "Lakeshore",
@@ -2904,7 +2948,7 @@
       "status": "scheduled",
       "home": "Guelph Gryphons",
       "visitor": "Stoney Creek Warriors",
-      "location": "West End Recreation Centre (1)"
+      "location": "WERC (1)"
     },
     {
       "game_code": "U11AA-105",
@@ -2916,6 +2960,17 @@
       "home": "PETERBOROUGH AA U11",
       "visitor": "OSHAWA AA U11",
       "location": "Miskin Law CC (South)"
+    },
+    {
+      "game_code": "U11AA-RS-09",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2026-12-19",
+      "time": "13:55",
+      "status": "scheduled",
+      "home": "King Rebellion U11AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Nobleton Rec"
     },
     {
       "game_code": "U11AA-059",
@@ -3190,7 +3245,7 @@
       "status": "scheduled",
       "home": "Norfolk Knights",
       "visitor": "Stoney Creek Warriors",
-      "location": "Port Dover Arena"
+      "location": "Port Dover"
     },
     {
       "game_code": "U11AA-184",
@@ -3344,7 +3399,7 @@
       "status": "scheduled",
       "home": "Stoney Creek Warriors",
       "visitor": "Centre Wellington Fusion",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-116",
@@ -3479,6 +3534,17 @@
       "location": "Scugog Arena Pad 2"
     },
     {
+      "game_code": "U11AA-RS--004",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-03",
+      "time": "19:15",
+      "status": "scheduled",
+      "home": "South Simcoe Storm U11 AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Innisfil Rec (Red)"
+    },
+    {
       "game_code": "U11AA-107",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -3499,6 +3565,17 @@
       "home": "Barrie Colts U11 AA",
       "visitor": "Aurora Tigers U11 AA",
       "location": "East Bayfield Arena (Purple)"
+    },
+    {
+      "game_code": "U11AA-RS-29",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-06",
+      "time": "18:00",
+      "status": "scheduled",
+      "home": "Markham Waxers U11 AA",
+      "visitor": "Stouffville Clippers U11 AA",
+      "location": "Centennial"
     },
     {
       "game_code": "U11AA-173",
@@ -3545,6 +3622,17 @@
       "location": "Aurora CC (1 - McAlpine Ford)"
     },
     {
+      "game_code": "U11AA-RS--066",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-08",
+      "time": "18:00",
+      "status": "scheduled",
+      "home": "Orangeville Flyer U11 AA",
+      "visitor": "TNT Tornados U11 AA",
+      "location": "Alder Red"
+    },
+    {
       "game_code": "U11AA-RS-13",
       "cohort": "U11 AA",
       "league": "York-Simcoe",
@@ -3554,17 +3642,6 @@
       "home": "Stouffville Clippers U11 AA",
       "visitor": "Upper York Admirals U11 AA",
       "location": "Stouffville (Pad A)"
-    },
-    {
-      "game_code": "U11AA-RS--066",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2027-01-08",
-      "time": "18:00",
-      "status": "scheduled",
-      "home": "Orangeville Flyer U11 AA",
-      "visitor": "TNT Tornados U11 AA",
-      "location": "Alder (Red)"
     },
     {
       "game_code": "U11AA-131",
@@ -3608,7 +3685,7 @@
       "status": "scheduled",
       "home": "King Rebellion U11AA",
       "visitor": "Orangeville Flyer U11 AA",
-      "location": "Nobleton Arena"
+      "location": "Nobleton Rec"
     },
     {
       "game_code": "U11AA-009",
@@ -3850,7 +3927,7 @@
       "status": "scheduled",
       "home": "Stoney Creek Warriors",
       "visitor": "Glancaster Bombers",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-94",
@@ -3905,7 +3982,7 @@
       "status": "scheduled",
       "home": "Aurora Tigers U11 AA",
       "visitor": "Orangeville Flyer U11 AA",
-      "location": "Aurora CC (1 - McAlpine Ford)"
+      "location": "Aurora Community Centre - Ford"
     },
     {
       "game_code": "U11AA-RS--021",
@@ -3982,7 +4059,7 @@
       "status": "scheduled",
       "home": "Orangeville Flyer U11 AA",
       "visitor": "Richmond Hill Jaguars U11 AA",
-      "location": "Alder (Red)"
+      "location": "Alder Red"
     },
     {
       "game_code": "U11AA-186",
@@ -4004,7 +4081,7 @@
       "status": "scheduled",
       "home": "Stoney Creek Warriors",
       "visitor": "Halton Hills Thunder",
-      "location": "Valley Park"
+      "location": "Valley Park arena"
     },
     {
       "game_code": "U11AA-022",
@@ -4169,7 +4246,7 @@
       "status": "scheduled",
       "home": "Stouffville Clippers U11 AA",
       "visitor": "Markham Waxers U11 AA",
-      "location": "Stouffville Arena (A)"
+      "location": "Stouffville Arena Pad A"
     },
     {
       "game_code": "U11AA-115",
@@ -4280,6 +4357,17 @@
       "home": "WHITBY AA U11",
       "visitor": "PETERBOROUGH AA U11",
       "location": "IPSC (4)"
+    },
+    {
+      "game_code": "U11AA-RS-66",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-24",
+      "time": "14:00",
+      "status": "scheduled",
+      "home": "Stouffville Clippers U11 AA",
+      "visitor": "Richmond Hill Jaguars U11 AA",
+      "location": "Stouffville Arena Pad A"
     },
     {
       "game_code": "U11AA-069",
@@ -4401,6 +4489,17 @@
       "home": "Aurora Tigers U11 AA",
       "visitor": "TNT Tornados U11 AA",
       "location": "Aurora CC (1 - McAlpine Ford)"
+    },
+    {
+      "game_code": "U11AA-RS-34",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-29",
+      "time": "19:30",
+      "status": "scheduled",
+      "home": "Stouffville Clippers U11 AA",
+      "visitor": "Richmond Hill Jaguars U11 AA",
+      "location": "Stouffville Arena Pad A"
     },
     {
       "game_code": "U11AA-RS--052",
