@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:01:38.993015+00:00",
+  "generated_at": "2026-12-18T15:34:35.670668+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -133,6 +133,22 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
+      "team_id": "534795",
+      "team_name": "Niagara Falls Canucks",
+      "gp": 0,
+      "w": 0,
+      "l": 0,
+      "t": 0,
+      "pts": 0,
+      "gf": 0,
+      "ga": 0,
+      "diff": 0,
+      "pim": 0
+    },
+    {
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
       "team_id": "534728",
       "team_name": "Glancaster Bombers",
       "gp": 0,
@@ -151,22 +167,6 @@
       "cohort": "U11 AA",
       "team_id": "534727",
       "team_name": "West Niagara Flying Aces",
-      "gp": 0,
-      "w": 0,
-      "l": 0,
-      "t": 0,
-      "pts": 0,
-      "gf": 0,
-      "ga": 0,
-      "diff": 0,
-      "pim": 0
-    },
-    {
-      "league": "Tri-County",
-      "league_id": "15497",
-      "cohort": "U11 AA",
-      "team_id": "534795",
-      "team_name": "Niagara Falls Canucks",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5402,14 +5402,14 @@
       "cohort": "U11 AA",
       "date": "Dec 17, 2026",
       "time": "7:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Susan Fennell (3)",
       "home_id": "534781",
       "home_name": "Brampton 45s",
-      "home_goals": null,
+      "home_goals": 1,
       "visitor_id": "534795",
       "visitor_name": "Niagara Falls Canucks",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3237362",
