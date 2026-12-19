@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:01:32.971002+00:00",
+  "generated_at": "2026-12-19T09:01:27.292460+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -405,8 +405,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "534744",
-      "team_name": "Flamborough Sabres",
+      "team_id": "534797",
+      "team_name": "Niagara Falls Canucks",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -421,8 +421,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "534797",
-      "team_name": "Niagara Falls Canucks",
+      "team_id": "534744",
+      "team_name": "Flamborough Sabres",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5450,14 +5450,14 @@
       "cohort": "U14 AA",
       "date": "Dec 18, 2026",
       "time": "7:15 PM",
-      "status": "scheduled",
-      "location": "WERC (2)",
+      "status": "final",
+      "location": "WERC (2)mstrong",
       "home_id": "537298",
       "home_name": "Guelph Gryphons",
-      "home_goals": null,
+      "home_goals": 5,
       "visitor_id": "534797",
       "visitor_name": "Niagara Falls Canucks",
-      "visitor_goals": null
+      "visitor_goals": 6
     },
     {
       "game_id": "3240257",
