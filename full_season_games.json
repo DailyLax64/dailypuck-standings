@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:51:54.300644+00:00",
+  "updated_at": "2026-12-19T23:09:36.033817+00:00",
   "total_season_games": 801,
   "games": [
     {
@@ -2731,17 +2731,6 @@
       "location": "John Tonelli"
     },
     {
-      "game_code": "U11AA-RS--016",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-12-19",
-      "time": "13:20",
-      "status": "scheduled",
-      "home": "Collingwood Jr. Blues 11 AA",
-      "visitor": "Aurora Tigers U11 AA",
-      "location": "Eddie Bush Arena"
-    },
-    {
       "game_code": "U11AA-43",
       "cohort": "U11 AA",
       "league": "Tri-County",
@@ -3268,6 +3257,17 @@
       "home": "NORTHUMBERLAND AA U11",
       "visitor": "PETERBOROUGH AA U11",
       "location": "CCC (Bowl)"
+    },
+    {
+      "game_code": "U11AA-RS--016",
+      "cohort": "U11 AA",
+      "league": "York-Simcoe",
+      "date": "2027-01-03",
+      "time": "15:10",
+      "status": "scheduled",
+      "home": "Collingwood Jr. Blues 11 AA",
+      "visitor": "Aurora Tigers U11 AA",
+      "location": "Eddie Bush Arena"
     },
     {
       "game_code": "U11AA-121",
