@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:16:38.288667+00:00",
+  "generated_at": "2026-12-23T04:01:18.560811+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -389,8 +389,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "537295",
-      "team_name": "Oakville Rangers",
+      "team_id": "534797",
+      "team_name": "Niagara Falls Canucks",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -405,8 +405,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U14 AA",
-      "team_id": "534797",
-      "team_name": "Niagara Falls Canucks",
+      "team_id": "537295",
+      "team_name": "Oakville Rangers",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5850,14 +5850,14 @@
       "cohort": "U14 AA",
       "date": "Dec 22, 2026",
       "time": "7:00 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Gale (4 - Centennial)",
       "home_id": "534797",
       "home_name": "Niagara Falls Canucks",
-      "home_goals": null,
+      "home_goals": 7,
       "visitor_id": "537296",
       "visitor_name": "Norfolk Knights",
-      "visitor_goals": null
+      "visitor_goals": 2
     },
     {
       "game_id": "3246394",
@@ -5882,14 +5882,14 @@
       "cohort": "U14 AA",
       "date": "Dec 22, 2026",
       "time": "8:05 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Fergus (B)",
       "home_id": "537297",
       "home_name": "Centre Wellington Fusion",
-      "home_goals": null,
+      "home_goals": 3,
       "visitor_id": "534746",
       "visitor_name": "Glancaster Bombers",
-      "visitor_goals": null
+      "visitor_goals": 3
     },
     {
       "game_id": "3249135",
@@ -12570,14 +12570,14 @@
       "cohort": "U14 AA",
       "date": "Dec 22, 2026",
       "time": "7:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Miskin Law CC (Russelle Toyota)",
       "home_id": "534523",
       "home_name": "PETERBOROUGH AA U14",
-      "home_goals": null,
+      "home_goals": 2,
       "visitor_id": "534527",
       "visitor_name": "CLARINGTON AA U14",
-      "visitor_goals": null
+      "visitor_goals": 1
     }
   ]
 }
