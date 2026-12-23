@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:28:16.645257+00:00",
+  "generated_at": "2026-12-23T01:16:38.288667+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -69,8 +69,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
-      "team_id": "537288",
-      "team_name": "Centre Wellington Fusion",
+      "team_id": "534725",
+      "team_name": "Flamborough Sabres",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -85,8 +85,8 @@
       "league": "Tri-County",
       "league_id": "15497",
       "cohort": "U11 AA",
-      "team_id": "534725",
-      "team_name": "Flamborough Sabres",
+      "team_id": "537288",
+      "team_name": "Centre Wellington Fusion",
       "gp": 0,
       "w": 0,
       "l": 0,
@@ -5818,14 +5818,14 @@
       "cohort": "U11 AA",
       "date": "Dec 22, 2026",
       "time": "6:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Harry Howell (B)",
       "home_id": "534725",
       "home_name": "Flamborough Sabres",
-      "home_goals": null,
+      "home_goals": 9,
       "visitor_id": "534787",
       "visitor_name": "Hamilton Steel",
-      "visitor_goals": null
+      "visitor_goals": 0
     },
     {
       "game_id": "3246376",
@@ -5834,14 +5834,14 @@
       "cohort": "U11 AA",
       "date": "Dec 22, 2026",
       "time": "6:15 PM",
-      "status": "scheduled",
+      "status": "final",
       "location": "Central (Central)",
       "home_id": "534784",
       "home_name": "Burlington Eagles",
-      "home_goals": null,
+      "home_goals": 0,
       "visitor_id": "534701",
       "visitor_name": "Garden City Minor Falcons",
-      "visitor_goals": null
+      "visitor_goals": 4
     },
     {
       "game_id": "3246393",
