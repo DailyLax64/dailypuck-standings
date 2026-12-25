@@ -1,128 +1,7 @@
 {
-  "updated_at": "2026-12-24T16:06:03.041169+00:00",
-  "total_season_games": 783,
+  "updated_at": "2026-12-25T04:01:25.972161+00:00",
+  "total_season_games": 765,
   "games": [
-    {
-      "game_code": "U11AA-RS--001",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "11:30",
-      "status": "played",
-      "home": "South Simcoe Storm U11 AA",
-      "visitor": "Upper York Admirals U11 AA",
-      "location": "BLC - PAUL DOSSEY"
-    },
-    {
-      "game_code": "U11AA-84",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "12:30",
-      "status": "played",
-      "home": "Norfolk Knights",
-      "visitor": "Centre Wellington Fusion",
-      "location": "Port Dover"
-    },
-    {
-      "game_code": "U11AA-061",
-      "cohort": "U11 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-24",
-      "time": "13:30",
-      "status": "played",
-      "home": "NORTH DURHAM AA U11",
-      "visitor": "NORTHUMBERLAND AA U11",
-      "location": "Uxbridge Community Centre Pad 1"
-    },
-    {
-      "game_code": "U11AA-RS--063",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "14:00",
-      "status": "played",
-      "home": "Orangeville Flyer U11 AA",
-      "visitor": "Aurora Tigers U11 AA",
-      "location": "Alder Red"
-    },
-    {
-      "game_code": "U11AA-RS-39",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "14:00",
-      "status": "played",
-      "home": "King Rebellion U11AA",
-      "visitor": "Collingwood Jr. Blues 11 AA",
-      "location": "Nobleton Rec"
-    },
-    {
-      "game_code": "U11AA-RS--061",
-      "cohort": "U11 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "15:00",
-      "status": "played",
-      "home": "TNT Tornados U11 AA",
-      "visitor": "Richmond Hill Jaguars U11 AA",
-      "location": "Alliston NTRC (1)"
-    },
-    {
-      "game_code": "U11AA-135",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "15:30",
-      "status": "played",
-      "home": "Stoney Creek Warriors",
-      "visitor": "Milton Winterhawks",
-      "location": "Valley Park arena"
-    },
-    {
-      "game_code": "U11AA-004",
-      "cohort": "U11 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-24",
-      "time": "15:45",
-      "status": "played",
-      "home": "AJAX-PICKERING AA U11",
-      "visitor": "KINGSTON AREA AA U11",
-      "location": "Don Beer Arena (Pad 1)"
-    },
-    {
-      "game_code": "U11AA-7",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "17:00",
-      "status": "played",
-      "home": "Garden City Minor Falcons",
-      "visitor": "Halton Hills Thunder",
-      "location": "Seymour-Hannah (1)"
-    },
-    {
-      "game_code": "U11AA-74",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "17:25",
-      "status": "played",
-      "home": "Glancaster Bombers",
-      "visitor": "Niagara Falls Canucks",
-      "location": "Glanbrook Arena"
-    },
-    {
-      "game_code": "U11AA-86",
-      "cohort": "U11 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "17:30",
-      "status": "played",
-      "home": "Burlington Eagles",
-      "visitor": "Brampton 45s",
-      "location": "Appleby (2)"
-    },
     {
       "game_code": "U11AA-050",
       "cohort": "U11 AA",
@@ -3989,11 +3868,11 @@
       "cohort": "U11 AA",
       "league": "York-Simcoe",
       "date": "2027-01-23",
-      "time": "12:00",
+      "time": "13:00",
       "status": "scheduled",
       "home": "Richmond Hill Jaguars U11 AA",
       "visitor": "Barrie Colts U11 AA",
-      "location": "Elvis Stojko"
+      "location": "Elgin Barrow (East)"
     },
     {
       "game_code": "U11AA-RS--011",
@@ -4401,83 +4280,6 @@
       "home": "Barrie Colts U11 AA",
       "visitor": "Collingwood Jr. Blues 11 AA",
       "location": "Peggy Hill (Arena 2)"
-    },
-    {
-      "game_code": "U14AA-001",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-24",
-      "time": "14:15",
-      "status": "played",
-      "home": "AJAX-PICKERING AA U14",
-      "visitor": "BELLEVILLE AA U14",
-      "location": "Ajax Community Centre (Pad 3)"
-    },
-    {
-      "game_code": "U14AA-22",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "14:30",
-      "status": "played",
-      "home": "Hamilton Steel",
-      "visitor": "Norfolk Knights",
-      "location": "Chedoke Twin Pad - Red"
-    },
-    {
-      "game_code": "U14AA-156",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "14:45",
-      "status": "played",
-      "home": "Niagara Falls Canucks",
-      "visitor": "Centre Wellington Fusion",
-      "location": "Gale (2 - Lifetime)"
-    },
-    {
-      "game_code": "U14AA-128",
-      "cohort": "U14 AA",
-      "league": "Lakeshore",
-      "date": "2026-10-24",
-      "time": "16:00",
-      "status": "played",
-      "home": "WHITBY AA U14",
-      "visitor": "NORTH DURHAM AA U14",
-      "location": "IPSC (1)"
-    },
-    {
-      "game_code": "U14AA-72",
-      "cohort": "U14 AA",
-      "league": "Tri-County",
-      "date": "2026-10-24",
-      "time": "16:15",
-      "status": "played",
-      "home": "Milton Winterhawks",
-      "visitor": "Garden City Minor Falcons",
-      "location": "MSC (D)"
-    },
-    {
-      "game_code": "U14AA-RS-054",
-      "cohort": "U14 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "16:30",
-      "status": "played",
-      "home": "TNT Tornados U14 AA",
-      "visitor": "King Rebellion U14 AA",
-      "location": "New Tecumseth Rec (NTRC 1)"
-    },
-    {
-      "game_code": "U14AA-RS-135",
-      "cohort": "U14 AA",
-      "league": "York-Simcoe",
-      "date": "2026-10-24",
-      "time": "18:30",
-      "status": "played",
-      "home": "Newmarket Renegades U14 AA",
-      "visitor": "Markham Waxers U14 AA",
-      "location": "Magna Centre (Scotiabank)"
     },
     {
       "game_code": "U14AA-RS-081",
