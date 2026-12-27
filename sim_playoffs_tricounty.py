@@ -15,6 +15,12 @@ HOME_ICE_ADVANTAGE = 0.35
 VOLATILITY_FACTOR = 0.70
 BASE_GOALS = 3.2
 
+# Blended League Last-10 Rating Parameters (matches simulate_season.py)
+LAST_10_GAMES = 10
+LAST_10_WEIGHT = 0.70
+MAX_MARGIN_CAP = 7.0
+MARGIN_TO_RATING_FACTOR = 0.75
+
 # Pool-stage Overtime rule:
 # When regulation ends tied, there is a chance OT ends in a tie (1 pt each).
 # Otherwise, someone scores in OT (winner gets 2 pts, loser gets 1 pt).
@@ -319,6 +325,66 @@ def get_live_playoff_games(cohort, omha_games, resolver):
     return completed
 
 
+def compute_blended_last10_ratings(teams_data, mhr_map, live_completed):
+    """
+    Computes blended rating: 70% League Last-10 (opponent-adjusted, ±7 goal cap) + 30% season MHR.
+    Automatically includes completed playoff league games once live mode begins.
+    """
+    # Build per-team chronological league game list
+    team_games = defaultdict(list)
+    for t in teams_data:
+        name = t["team_name"]
+        for cg in t.get("completed_games", []):
+            tg = cg.get("team_goals")
+            og = cg.get("opp_goals")
+            if tg is not None and og is not None:
+                team_games[name].append({
+                    "date": str(cg.get("date", "")),
+                    "opponent": cg.get("opponent"),
+                    "team_goals": int(tg),
+                    "opp_goals": int(og)
+                })
+
+    for cg in live_completed:
+        team_games[cg["home"]].append({
+            "date": cg["date"],
+            "opponent": cg["visitor"],
+            "team_goals": cg["home_goals"],
+            "opp_goals": cg["visitor_goals"]
+        })
+        team_games[cg["visitor"]].append({
+            "date": cg["date"],
+            "opponent": cg["home"],
+            "team_goals": cg["visitor_goals"],
+            "opp_goals": cg["home_goals"]
+        })
+
+    blended = {}
+    for t in teams_data:
+        name = t["team_name"]
+        r_mhr = mhr_map.get(name, 82.0)
+        games = sorted(team_games.get(name, []), key=lambda x: x["date"])
+        recent = games[-LAST_10_GAMES:]
+
+        if recent:
+            opp_rtgs = [mhr_map.get(g["opponent"], 82.0) for g in recent]
+            margins = [
+                max(-MAX_MARGIN_CAP, min(MAX_MARGIN_CAP, float(g["team_goals"] - g["opp_goals"])))
+                for g in recent
+            ]
+            avg_opp = sum(opp_rtgs) / len(opp_rtgs)
+            avg_mgn = sum(margins) / len(margins)
+            r_last10 = avg_opp + (avg_mgn * MARGIN_TO_RATING_FACTOR)
+
+            w_actual = LAST_10_WEIGHT * (len(recent) / float(LAST_10_GAMES))
+            w_mhr = 1.0 - w_actual
+            blended[name] = (w_mhr * r_mhr) + (w_actual * r_last10)
+        else:
+            blended[name] = r_mhr
+
+    return blended
+
+
 # ==============================================================================
 # 4. MAIN MONTE CARLO ENGINE
 # ==============================================================================
@@ -329,11 +395,11 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
         key=lambda x: (x.get("proj_finish", 99.0), -x.get("proj_pts_avg", 0.0))
     )
 
-    ratings = {}
+    mhr_ratings = {}
     seeds = {}
     for rank, t in enumerate(sorted_teams, 1):
         name = t["team_name"]
-        ratings[name] = float(t.get("effective_rating") or t.get("mhr_rating") or 82.0)
+        mhr_ratings[name] = float(t.get("mhr_rating") or 82.0)
         seeds[name] = rank
 
     # Exact same seed-to-pool mapping as POOL_DEFINITIONS in index.html
@@ -351,6 +417,9 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
     # Check if we are in Live Mode (games exist after Jan 24)
     live_completed = get_live_playoff_games(cohort, omha_games, resolver)
     mode = "live" if len(live_completed) > 0 else "projected"
+
+    # Compute blended League Last-10 ratings (70% L10 / 30% MHR, ±7 goal cap)
+    ratings = compute_blended_last10_ratings(sorted_teams, mhr_ratings, live_completed)
 
     # Build base pool schedule and subtract any already-completed live pool games
     pool_schedules = {g: build_pool_schedule(members, seeds) for g, members in pool_map.items()}
@@ -592,6 +661,8 @@ def main():
         "simulations_count": SIMULATION_RUNS,
         "regular_season_cutoff": REGULAR_SEASON_END_STR,
         "ot_tie_prob": OT_TIE_PROB,
+        "last_10_weight": LAST_10_WEIGHT,
+        "max_margin_cap": MAX_MARGIN_CAP,
         "cohorts": {}
     }
 
@@ -605,12 +676,12 @@ def main():
         final_payload["cohorts"][cohort] = res
 
         print(f"\n🏆 Tri-County Playoff Projections: [{cohort}]  (Mode: {res['mode'].upper()} | {SIMULATION_RUNS:,} runs)")
-        print(f"{'Seed':<4} | {'Pool':<7} | {'Team':<25} | {'PoolPts':<7} | {'Adv %':<6} | {'Semis %':<7} | {'Final %':<7} | {'OMHA %':<7} | {'Title %'}")
-        print("-" * 98)
+        print(f"{'Seed':<4} | {'Pool':<7} | {'Team':<25} | {'EffRtg':<6} | {'PoolPts':<7} | {'Adv %':<6} | {'Semis %':<7} | {'Final %':<7} | {'OMHA %':<7} | {'Title %'}")
+        print("-" * 107)
         for row in res["teams"]:
             print(
                 f"#{row['reg_season_seed']:<3} | {row['pool']:<7} | {row['team_name'][:23]:<25} | "
-                f"{row['proj_pool_pts']:<7.1f} | {row['advance_to_knockout_pct']:<5.1f}% | "
+                f"{row['effective_rating']:<6.2f} | {row['proj_pool_pts']:<7.1f} | {row['advance_to_knockout_pct']:<5.1f}% | "
                 f"{row['reach_semis_pct']:<6.1f}% | {row['reach_finals_pct']:<6.1f}% | "
                 f"{row['omha_champs_pct']:<6.1f}% | {row['win_title_pct']:<5.1f}%"
             )
