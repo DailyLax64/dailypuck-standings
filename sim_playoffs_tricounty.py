@@ -118,6 +118,47 @@ def simulate_knockout_game(r_home, r_away):
     return resolve_ot_winner(r_home, r_away) == "home"
 
 
+def calc_series_win_prob(team_a, team_b, ratings, seeds, w_a=0, w_b=0, runs=4000):
+    """Estimates exact best-of-3 series win probability for team_a vs team_b."""
+    if w_a >= 2:
+        return 100.0, 0.0
+    if w_b >= 2:
+        return 0.0, 100.0
+
+    if seeds[team_a] <= seeds[team_b]:
+        hi, lo = team_a, team_b
+        start_hi, start_lo = w_a, w_b
+        a_is_hi = True
+    else:
+        hi, lo = team_b, team_a
+        start_hi, start_lo = w_b, w_a
+        a_is_hi = False
+
+    r_hi, r_lo = ratings[hi], ratings[lo]
+    hi_wins = 0
+    for _ in range(runs):
+        wh, wl = start_hi, start_lo
+        g = wh + wl + 1
+        while wh < 2 and wl < 2:
+            if g in (1, 3):
+                if simulate_knockout_game(r_hi, r_lo):
+                    wh += 1
+                else:
+                    wl += 1
+            else:
+                if simulate_knockout_game(r_lo, r_hi):
+                    wl += 1
+                else:
+                    wh += 1
+            g += 1
+        if wh == 2:
+            hi_wins += 1
+
+    p_hi = round((hi_wins / runs) * 100.0, 1)
+    p_lo = round(100.0 - p_hi, 1)
+    return (p_hi, p_lo) if a_is_hi else (p_lo, p_hi)
+
+
 def simulate_best_of_3(team_a, team_b, ratings, seeds):
     """
     Best-of-3 series. Higher regular-season seed (smaller seed number)
@@ -141,7 +182,6 @@ def simulate_best_of_3(team_a, team_b, ratings, seeds):
             else:
                 w_lo += 1
         else:
-            # lo is home
             if simulate_knockout_game(r_lo, r_hi):
                 w_lo += 1
             else:
@@ -164,10 +204,8 @@ def build_pool_schedule(pool_teams, seeds):
     for i in range(n):
         for j in range(i + 1, n):
             t_hi, t_lo = ordered[i], ordered[j]
-            # Standard home-and-home
             schedule.append((t_hi, t_lo))
             schedule.append((t_lo, t_hi))
-            # Triple round-robin extra game for 4-team pools (higher seed hosts)
             if n == 4:
                 schedule.append((t_hi, t_lo))
 
@@ -317,8 +355,11 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
     # Build base pool schedule and subtract any already-completed live pool games
     pool_schedules = {g: build_pool_schedule(members, seeds) for g, members in pool_map.items()}
 
+    base_gp = defaultdict(int)
     base_pts = defaultdict(int)
     base_wins = defaultdict(int)
+    base_losses = defaultdict(int)
+    base_ties = defaultdict(int)
     base_gf = defaultdict(int)
     base_ga = defaultdict(int)
     base_h2h = defaultdict(int)
@@ -330,6 +371,8 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
             hg, vg = cg["home_goals"], cg["visitor_goals"]
             pool_name = team_to_pool.get(h)
             if pool_name and team_to_pool.get(v) == pool_name:
+                base_gp[h] += 1
+                base_gp[v] += 1
                 base_gf[h] += hg
                 base_ga[h] += vg
                 base_gf[v] += vg
@@ -337,15 +380,18 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
                 if hg > vg:
                     base_pts[h] += 2
                     base_wins[h] += 1
+                    base_losses[v] += 1
                     base_h2h[(h, v)] += 2
-                    # Note: if game went to OT, 3-pt detection requires GameSheet OT flag
                 elif vg > hg:
                     base_pts[v] += 2
                     base_wins[v] += 1
+                    base_losses[h] += 1
                     base_h2h[(v, h)] += 2
                 else:
                     base_pts[h] += 1
                     base_pts[v] += 1
+                    base_ties[h] += 1
+                    base_ties[v] += 1
                     base_h2h[(h, v)] += 1
                     base_h2h[(v, h)] += 1
 
@@ -355,6 +401,7 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
 
     # Counters
     pool_pts_sum = defaultdict(float)
+    pool_rank_sum = defaultdict(float)
     cnt_advance = defaultdict(int)
     cnt_bye = defaultdict(int)
     cnt_semis = defaultdict(int)
@@ -387,11 +434,11 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
                 h2h[(h, v)] = h2h.get((h, v), 0) + hp
                 h2h[(v, h)] = h2h.get((v, h), 0) + vp
 
-            for t in members:
-                pool_pts_sum[t] += pts[t]
-
             comp = make_tiebreaker(pts, wins, gf, ga, h2h)
             ranked_pool = sorted(members, key=cmp_to_key(comp), reverse=True)
+            for p_rk, t in enumerate(ranked_pool, 1):
+                pool_pts_sum[t] += pts[t]
+                pool_rank_sum[t] += p_rk
             advancing.extend(ranked_pool[:2])
 
         for t in advancing:
@@ -429,17 +476,28 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
         cnt_bronze[bronze_w] += 1
         cnt_omha[bronze_w] += 1
 
-    # Compile output rows
+    # Compile output team rows
     output_teams = []
+    team_by_name = {}
     for t in sorted_teams:
         name = t["team_name"]
-        output_teams.append({
+        gp = base_gp[name]
+        pts = base_pts[name]
+        pt_pct = round((pts / (gp * 2)) * 100.0, 1) if gp > 0 else 0.0
+        row = {
             "team_name": name,
             "reg_season_seed": seeds[name],
             "pool": team_to_pool[name],
             "effective_rating": round(ratings[name], 2),
             "pool_gp": 8 if len(pool_map[team_to_pool[name]]) == 5 else 9,
+            "current_gp": gp,
+            "current_w": base_wins[name],
+            "current_l": base_losses[name],
+            "current_t": base_ties[name],
+            "current_pts": pts,
+            "pt_pct": pt_pct,
             "proj_pool_pts": round(pool_pts_sum[name] / SIMULATION_RUNS, 1),
+            "proj_pool_fin": round(pool_rank_sum[name] / SIMULATION_RUNS, 1),
             "advance_to_knockout_pct": round((cnt_advance[name] / SIMULATION_RUNS) * 100.0, 1),
             "bye_to_semis_pct": round((cnt_bye[name] / SIMULATION_RUNS) * 100.0, 1),
             "reach_semis_pct": round((cnt_semis[name] / SIMULATION_RUNS) * 100.0, 1),
@@ -447,14 +505,80 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
             "win_bronze_pct": round((cnt_bronze[name] / SIMULATION_RUNS) * 100.0, 1),
             "omha_champs_pct": round((cnt_omha[name] / SIMULATION_RUNS) * 100.0, 1),
             "win_title_pct": round((cnt_title[name] / SIMULATION_RUNS) * 100.0, 1)
-        })
+        }
+        output_teams.append(row)
+        team_by_name[name] = row
+
+    # Build Projected Knockout Bracket from top 2 projected teams per pool
+    proj_adv = []
+    for group_name, members in pool_map.items():
+        ranked_m = sorted(
+            members,
+            key=lambda n: (team_by_name[n]["advance_to_knockout_pct"], team_by_name[n]["proj_pool_pts"]),
+            reverse=True
+        )
+        proj_adv.extend(ranked_m[:2])
+
+    p_seeded = sorted(proj_adv, key=lambda n: seeds[n])
+    ps1, ps2, ps3, ps4, ps5, ps6 = p_seeded
+
+    qf1_p1, qf1_p2 = calc_series_win_prob(ps3, ps6, ratings, seeds)
+    qf2_p1, qf2_p2 = calc_series_win_prob(ps4, ps5, ratings, seeds)
+
+    qf1_fav = ps3 if qf1_p1 >= qf1_p2 else ps6
+    qf2_fav = ps4 if qf2_p1 >= qf2_p2 else ps5
+    proj_semis = sorted([ps1, ps2, qf1_fav, qf2_fav], key=lambda n: seeds[n])
+
+    sf1_p1, sf1_p2 = calc_series_win_prob(proj_semis[0], proj_semis[3], ratings, seeds)
+    sf2_p1, sf2_p2 = calc_series_win_prob(proj_semis[1], proj_semis[2], ratings, seeds)
+
+    sf1_w = proj_semis[0] if sf1_p1 >= sf1_p2 else proj_semis[3]
+    sf1_l = proj_semis[3] if sf1_p1 >= sf1_p2 else proj_semis[0]
+    sf2_w = proj_semis[1] if sf2_p1 >= sf2_p2 else proj_semis[2]
+    sf2_l = proj_semis[2] if sf2_p1 >= sf2_p2 else proj_semis[1]
+
+    gf_p1, gf_p2 = calc_series_win_prob(sf1_w, sf2_w, ratings, seeds)
+    br_p1, br_p2 = calc_series_win_prob(sf1_l, sf2_l, ratings, seeds)
+
+    def make_series_obj(label, t1, t2, p1, p2, w1=0, w2=0, active=False):
+        return {
+            "label": label,
+            "active": active,
+            "team1": {"name": t1, "seed": seeds[t1], "pool": team_to_pool[t1], "adv_pct": p1, "wins": w1},
+            "team2": {"name": t2, "seed": seeds[t2], "pool": team_to_pool[t2], "adv_pct": p2, "wins": w2}
+        }
+
+    bracket = {
+        "byes": [
+            {"name": ps1, "seed": seeds[ps1], "pool": team_to_pool[ps1]},
+            {"name": ps2, "seed": seeds[ps2], "pool": team_to_pool[ps2]}
+        ],
+        "quarterfinals": [
+            make_series_obj("QF 1 (Best of 3)", ps3, ps6, qf1_p1, qf1_p2),
+            make_series_obj("QF 2 (Best of 3)", ps4, ps5, qf2_p1, qf2_p2)
+        ],
+        "semifinals": [
+            make_series_obj("SF 1 (Best of 3)", proj_semis[0], proj_semis[3], sf1_p1, sf1_p2),
+            make_series_obj("SF 2 (Best of 3)", proj_semis[1], proj_semis[2], sf2_p1, sf2_p2)
+        ],
+        "finals": make_series_obj("Gold Medal Final (Best of 3)", sf1_w, sf2_w, gf_p1, gf_p2),
+        "bronze": make_series_obj("Bronze Medal Series (Best of 3)", sf1_l, sf2_l, br_p1, br_p2)
+    }
+
+    # Export remaining pool games for post-Jan 24 Simulator mode
+    remaining_fixtures = []
+    for group_name, sched in pool_schedules.items():
+        for h, v in sched:
+            remaining_fixtures.append({"pool": group_name, "home": h, "away": v})
 
     output_teams.sort(key=lambda x: (x["win_title_pct"], x["omha_champs_pct"]), reverse=True)
     return {
         "mode": mode,
         "live_completed_games": len(live_completed),
         "pools": pool_map,
-        "teams": output_teams
+        "teams": output_teams,
+        "bracket": bracket,
+        "remaining_pool_games": remaining_fixtures
     }
 
 
