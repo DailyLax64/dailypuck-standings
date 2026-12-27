@@ -192,11 +192,11 @@
                         <span>🏒</span> Playoff Odds & Knockout Bracket
                     </h2>
                     <p id="playoffs-view-subtitle" class="text-xs font-mono text-slate-500 mt-0.5">
-                        25,000 Monte Carlo playoff simulations (3-point pool OT rules • Best-of-3 knockout series).
+                        25,000 Monte Carlo playoff simulations (Best-of-3 knockout series).
                     </p>
                 </div>
                 <div id="playoffs-mode-badge" class="px-3 py-1.5 rounded-lg text-xs font-mono font-black uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-300 w-fit">
-                    Projected (Pre-Jan 24)
+                    Projected
                 </div>
             </div>
 
@@ -304,8 +304,9 @@
         // Simulator State: Map of game_id -> 'home' | 'tie' | 'away' (or null if auto)
         let userGamePicks = {};
 
-        // Loaded Playoff Simulation JSON for Tri-County
+        // Loaded Playoff Simulation JSONs
         let triCountyPlayoffsData = null;
+        let yorkSimcoePlayoffsData = null;
 
         // Official Expected Regular Season Game Counts by League
         const EXPECTED_GAMES_BY_LEAGUE = {
@@ -317,7 +318,7 @@
         // League-Specific Regular Season Cutoff Dates
         const REGULAR_SEASON_CUTOFFS = {
             "Tri-County": "Jan 24",
-            "York-Simcoe": "Feb 7",
+            "York-Simcoe": "Feb 9",
             "Lakeshore": "Jan 31"
         };
 
@@ -349,7 +350,7 @@
             const l = (league || currentLeague || '').toLowerCase();
             if (l.includes('york') || l.includes('simcoe')) {
                 if (month === 1) return true;
-                if (month === 2 && day >= 1 && day <= 7) return true;
+                if (month === 2 && day >= 1 && day <= 9) return true;
                 return false;
             }
             if (l.includes('lake')) {
@@ -360,9 +361,15 @@
             return false;
         }
 
-        function isTriCountyPlayoffLiveMode() {
-            const cohortObj = triCountyPlayoffsData?.cohorts?.[currentCohort];
-            return currentLeague === "Tri-County" && cohortObj && cohortObj.mode === "live";
+        function getActivePlayoffCohortObj() {
+            if (currentLeague === "Tri-County") return triCountyPlayoffsData?.cohorts?.[currentCohort] || null;
+            if (currentLeague === "York-Simcoe") return yorkSimcoePlayoffsData?.cohorts?.[currentCohort] || null;
+            return null;
+        }
+
+        function isPlayoffLiveMode() {
+            const cohortObj = getActivePlayoffCohortObj();
+            return !!(cohortObj && cohortObj.mode === "live");
         }
 
         // Normalizes dates from any input format to standard YYYY-MM-DD
@@ -447,16 +454,14 @@
             },
             "York-Simcoe": {
                 "U11 AA": {
-                    "Pool A": { seeds: [1, 11, 12], desc: "Seeds 1, 11, 12 (1st to Semis)" },
-                    "Pool B": { seeds: [2, 9, 10], desc: "Seeds 2, 9, 10 (1st to Semis)" },
-                    "Pool C": { seeds: [3, 7, 8], desc: "Seeds 3, 7, 8 (1st to Semis)" },
-                    "Pool D": { seeds: [4, 5, 6], desc: "Seeds 4, 5, 6 (1st to Semis)" }
+                    "Pool A": { seeds: [1, 6, 7, 12], desc: "Seeds 1, 6, 7, 12 (Double RR • 6 Games)" },
+                    "Pool B": { seeds: [2, 5, 8, 11], desc: "Seeds 2, 5, 8, 11 (Double RR • 6 Games)" },
+                    "Pool C": { seeds: [3, 4, 9, 10], desc: "Seeds 3, 4, 9, 10 (Double RR • 6 Games)" }
                 },
                 "U14 AA": {
-                    "Pool A": { seeds: [1, 11, 12], desc: "Seeds 1, 11, 12 (1st to Semis)" },
-                    "Pool B": { seeds: [2, 9, 10], desc: "Seeds 2, 9, 10 (1st to Semis)" },
-                    "Pool C": { seeds: [3, 7, 8], desc: "Seeds 3, 7, 8 (1st to Semis)" },
-                    "Pool D": { seeds: [4, 5, 6], desc: "Seeds 4, 5, 6 (1st to Semis)" }
+                    "Pool A": { seeds: [1, 6, 7, 12], desc: "Seeds 1, 6, 7, 12 (Double RR • 6 Games)" },
+                    "Pool B": { seeds: [2, 5, 8, 11], desc: "Seeds 2, 5, 8, 11 (Double RR • 6 Games)" },
+                    "Pool C": { seeds: [3, 4, 9, 10], desc: "Seeds 3, 4, 9, 10 (Double RR • 6 Games)" }
                 }
             },
             "Lakeshore": {
@@ -791,9 +796,9 @@
             
             const pillEl = document.getElementById('pools-qualification-pill');
             if (currentLeague === 'Tri-County') {
-                pillEl.innerText = "Top 2 in each pool advance to Semifinals (Seeds 1 & 2 receive round-robin byes)";
+                pillEl.innerText = "Top 2 in each pool advance to Knockout (Seeds 1 & 2 receive semifinal byes)";
             } else if (currentLeague === 'York-Simcoe') {
-                pillEl.innerText = "1st Place in each pool moves on to YMSHL Semifinals";
+                pillEl.innerText = "3 Pool Winners + Best 2nd-Place Wild Card advance to YSMHL Semifinals (Top 3 to OMHAs)";
             } else {
                 pillEl.innerText = "Top 2 teams in each pool advance to Crossover Semifinals";
             }
@@ -886,28 +891,38 @@
         function renderPlayoffsTab() {
             const container = document.getElementById('playoffs-content-container');
             const titleEl = document.getElementById('playoffs-view-title');
+            const subEl = document.getElementById('playoffs-view-subtitle');
             const modeBadge = document.getElementById('playoffs-mode-badge');
 
             titleEl.innerHTML = `<span>🏆</span> [${currentCohort}] ${currentLeague} Playoff Odds & Bracket`;
 
-            if (currentLeague !== 'Tri-County') {
+            if (currentLeague === 'Lakeshore') {
                 modeBadge.className = "px-3 py-1.5 rounded-lg text-xs font-mono font-black uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-300 w-fit";
                 modeBadge.innerText = "Coming Soon";
+                subEl.innerText = "Playoff simulation rules for Lakeshore are coming next.";
                 container.innerHTML = `
                     <div class="bg-white rounded-2xl border border-teal-200 neon-card-glow p-8 text-center space-y-2">
                         <div class="text-3xl">🚧</div>
-                        <h3 class="text-base font-black uppercase text-teal-950">${currentLeague} Playoff Simulator Coming Soon</h3>
-                        <p class="text-xs font-mono text-slate-500">Tri-County AA playoff simulations are live now. Switch the League selector to <strong>Tri-County</strong> to view the pool odds and knockout bracket.</p>
+                        <h3 class="text-base font-black uppercase text-teal-950">Lakeshore Playoff Simulator Coming Soon</h3>
+                        <p class="text-xs font-mono text-slate-500">Tri-County and York-Simcoe playoff simulations are live now. Switch the League selector to view their pool odds and knockout brackets.</p>
                     </div>
                 `;
                 return;
             }
 
-            const cohortObj = triCountyPlayoffsData?.cohorts?.[currentCohort];
+            const isTC = currentLeague === 'Tri-County';
+            const cutoffLabel = isTC ? 'Pre-Jan 24' : 'Pre-Feb 9';
+            subEl.innerText = isTC
+                ? "25,000 Monte Carlo playoff simulations (3-point pool OT rules • Top 2 per pool advance • Best-of-3 knockout)."
+                : "25,000 Monte Carlo playoff simulations (No OT in pool play • 3 pool winners + Wild Card • Best-of-3 knockout with OT).";
+
+            const cohortObj = getActivePlayoffCohortObj();
+            const jsonFile = isTC ? 'playoffs_tricounty.json' : 'playoffs_yorksimcoe.json';
+
             if (!cohortObj) {
                 container.innerHTML = `
                     <div class="bg-white rounded-2xl border border-teal-200 neon-card-glow p-8 text-center space-y-2">
-                        <p class="text-xs font-mono text-slate-500">Loading <code>playoffs_tricounty.json</code>... Run the GitHub Actions workflow if this file has not been generated yet.</p>
+                        <p class="text-xs font-mono text-slate-500">Loading <code>${jsonFile}</code>... Run the GitHub Actions workflow if this file has not been generated yet.</p>
                     </div>
                 `;
                 return;
@@ -919,11 +934,12 @@
                 modeBadge.innerText = `LIVE • ${cohortObj.live_completed_games} Playoff Games Final`;
             } else {
                 modeBadge.className = "px-3 py-1.5 rounded-lg text-xs font-mono font-black uppercase tracking-wider bg-amber-100 text-amber-900 border border-amber-300 w-fit";
-                modeBadge.innerText = "Projected (Based on Regular Season Sim • Pre-Jan 24)";
+                modeBadge.innerText = `Projected (Based on Regular Season Sim • ${cutoffLabel})`;
             }
 
             // Build Pool-Grouped Standings Tables
             const poolNames = Object.keys(cohortObj.pools || {});
+            const poolSubLabel = isTC ? "Top 2 Advance to Knockout" : "Winner + Best 2nd-Place Wild Card Advance";
             let tablesHtml = '<div class="grid grid-cols-1 gap-5">';
 
             poolNames.forEach(poolName => {
@@ -960,7 +976,7 @@
                     <div class="bg-white rounded-2xl border border-teal-200 neon-card-glow overflow-hidden shadow-sm">
                         <div class="px-4 py-3 border-b border-teal-100 bg-gradient-to-r from-teal-50/70 to-emerald-50/50 flex items-center justify-between">
                             <h3 class="text-sm font-black uppercase tracking-tight text-teal-950">${poolName} — Playoff Standings & Odds</h3>
-                            <span class="text-[10px] font-mono font-bold text-teal-700 uppercase">Top 2 Advance to Knockout</span>
+                            <span class="text-[10px] font-mono font-bold text-teal-700 uppercase">${poolSubLabel}</span>
                         </div>
                         <div class="overflow-x-auto touch-scroll">
                             <table class="w-full text-left border-collapse whitespace-nowrap text-xs">
@@ -987,7 +1003,7 @@
             // Build Knockout Bracket Section
             const br = cohortObj.bracket;
             let bracketHtml = '';
-            if (br) {
+            if (br && isTC) {
                 const byePills = (br.byes || []).map(b => `
                     <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-teal-50 border border-teal-200 text-xs font-black uppercase text-teal-950">
                         <span class="px-1 rounded bg-teal-600 text-white font-mono text-[10px]">#${b.seed}</span> ${b.name}
@@ -1008,21 +1024,53 @@
                         </div>
 
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
-                            <!-- Round 1: Quarterfinals -->
                             <div class="space-y-3">
                                 <div class="text-[11px] font-mono font-black uppercase tracking-wider text-slate-500">Quarterfinals (S3–S6)</div>
                                 ${(br.quarterfinals || []).map(s => renderSeriesCard(s, "border-slate-200")).join('')}
                             </div>
 
-                            <!-- Round 2: Semifinals -->
                             <div class="space-y-3">
                                 <div class="text-[11px] font-mono font-black uppercase tracking-wider text-slate-500">Semifinals (Re-Seeded)</div>
                                 ${(br.semifinals || []).map(s => renderSeriesCard(s, "border-teal-200")).join('')}
                             </div>
 
-                            <!-- Round 3: Gold & Bronze -->
                             <div class="space-y-3">
                                 <div class="text-[11px] font-mono font-black uppercase tracking-wider text-amber-700">Medal Series (OMHA Berths)</div>
+                                ${renderSeriesCard(br.finals, "border-amber-300")}
+                                ${renderSeriesCard(br.bronze, "border-orange-200")}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            } else if (br && !isTC) {
+                const wc = br.wildcard;
+                const wcPill = wc ? `
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-cyan-50 border border-cyan-200 text-xs font-black uppercase text-cyan-950">
+                        <span class="px-1 rounded bg-cyan-600 text-white font-mono text-[10px]">#${wc.seed}</span> ${wc.name} (${wc.pool})
+                    </span>
+                ` : '';
+
+                bracketHtml = `
+                    <div class="bg-white rounded-2xl border border-teal-200 neon-card-glow p-4 sm:p-5 space-y-4">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-teal-100 pb-3">
+                            <div>
+                                <h3 class="text-sm sm:text-base font-black uppercase tracking-tight text-teal-950">Projected Knockout Bracket (Best-of-3 with OT)</h3>
+                                <p class="text-[11px] font-mono text-slate-500">3 pool winners + best 2nd-place team (winning %) re-seeded by regular season standings. Gold, Silver & Bronze advance to OMHA Championships.</p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <span class="text-[10px] font-mono font-bold uppercase text-slate-400 mr-1">Projected Wild Card:</span>
+                                ${wcPill}
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start">
+                            <div class="space-y-3">
+                                <div class="text-[11px] font-mono font-black uppercase tracking-wider text-slate-500">Semifinals (Re-Seeded #1v#4, #2v#3)</div>
+                                ${(br.semifinals || []).map(s => renderSeriesCard(s, "border-teal-200")).join('')}
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="text-[11px] font-mono font-black uppercase tracking-wider text-amber-700">Medal Series (3 OMHA Berths)</div>
                                 ${renderSeriesCard(br.finals, "border-amber-300")}
                                 ${renderSeriesCard(br.bronze, "border-orange-200")}
                             </div>
@@ -1074,8 +1122,8 @@
         }
 
         function extractMasterScheduledFixtures(cohort, league) {
-            if (isTriCountyPlayoffLiveMode()) {
-                const cohortObj = triCountyPlayoffsData.cohorts[cohort];
+            if (isPlayoffLiveMode()) {
+                const cohortObj = getActivePlayoffCohortObj();
                 return (cohortObj.remaining_pool_games || []).map((g, i) => ({
                     id: `PO_${i}_${g.home}_${g.away}`,
                     date: 'Playoffs',
@@ -1124,9 +1172,9 @@
         function renderSimulatorTab() {
             const titleEl = document.getElementById('sim-view-title');
             const subEl = document.getElementById('sim-view-subtitle');
-            if (isTriCountyPlayoffLiveMode()) {
-                titleEl.innerText = "Playoff What-If Simulator (Tri-County)";
-                subEl.innerText = "Regular season complete (post-Jan 24). Pick remaining Tri-County playoff games to simulate advancement odds.";
+            if (isPlayoffLiveMode()) {
+                titleEl.innerText = `Playoff What-If Simulator (${currentLeague})`;
+                subEl.innerText = `Regular season complete. Pick remaining ${currentLeague} playoff games to simulate advancement odds.`;
             } else {
                 titleEl.innerText = "Interactive What-If Simulator";
                 subEl.innerText = "Pick game winners below or leave them as \"Simulate\". Projections recalculate across 10,000 iterations in real time.";
@@ -1356,12 +1404,21 @@
             }
 
             try {
-                const pRes = await fetch('./playoffs_tricounty.json?v=' + Date.now());
-                if (pRes.ok) {
-                    triCountyPlayoffsData = await pRes.json();
+                const tcRes = await fetch('./playoffs_tricounty.json?v=' + Date.now());
+                if (tcRes.ok) {
+                    triCountyPlayoffsData = await tcRes.json();
                 }
             } catch (err) {
                 console.log("Tri-County playoff data not yet available.");
+            }
+
+            try {
+                const ysRes = await fetch('./playoffs_yorksimcoe.json?v=' + Date.now());
+                if (ysRes.ok) {
+                    yorkSimcoePlayoffsData = await ysRes.json();
+                }
+            } catch (err) {
+                console.log("York-Simcoe playoff data not yet available.");
             }
 
             renderCurrentView();
