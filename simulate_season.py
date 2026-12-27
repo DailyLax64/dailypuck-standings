@@ -13,9 +13,10 @@ HOME_ICE_ADVANTAGE = 0.35      # MHR rating bonus for home ice
 DEFAULT_MHR_RATING = 82.0       # Fallback rating if unranked
 VOLATILITY_FACTOR = 0.70        # Softened delta factor (0.70) accounts for kid hockey volatility
 
-# Bayesian Dynamic Rating Parameters
-BAYESIAN_K = 8                  # Half-life: at 8 GP, weight is 50% MHR / 50% GameSheet performance
-MAX_MARGIN_CAP = 5.0            # Caps blowout scores at ±5 goals (OMHA tournament standard)
+# Blended League Last-10 Dynamic Rating Parameters
+LAST_10_GAMES = 10              # Number of most recent completed league games to use
+LAST_10_WEIGHT = 0.70           # 70% League Last-10 performance / 30% season MHR prior
+MAX_MARGIN_CAP = 7.0            # Caps blowout scores at ±7 goals
 MARGIN_TO_RATING_FACTOR = 0.75  # Conversion of average goal margin to MHR rating points
 
 # Expected Regular Season Games by League
@@ -54,7 +55,7 @@ LAKESHORE_POOLS = {
 def parse_date_obj(d_str):
     if not d_str or str(d_str).strip() in ["-", "TBD", "None", ""]:
         return None
-    s = str(date_str).strip() if (date_str := d_str) else ""
+    s = str(d_str).strip()
     m = re.search(r'(\d{4})[-/](\d{1,2})[-/](\d{1,2})', s)
     if m:
         try:
@@ -79,9 +80,9 @@ def parse_date_obj(d_str):
 
 def is_regular_season_date(date_str, league=None):
     """Returns True if the date falls within the league's regular season window:
-       - Tri-County: Oct 1 - Jan 24 inclusive
-       - Lakeshore: Oct 1 - Jan 31 inclusive
-       - York-Simcoe: Oct 1 - Feb 7 inclusive
+    - Tri-County: Oct 1 - Jan 24 inclusive
+    - Lakeshore: Oct 1 - Jan 31 inclusive
+    - York-Simcoe: Oct 1 - Feb 7 inclusive
     """
     d = parse_date_obj(date_str)
     if not d:
@@ -96,17 +97,14 @@ def is_regular_season_date(date_str, league=None):
 
     l = str(league or "").lower()
     if "york" in l or "simcoe" in l:
-        # Oct 1 - Feb 7
         if month == 1:
             return True
         if month == 2 and 1 <= day <= 7:
             return True
     elif "lake" in l:
-        # Oct 1 - Jan 31
         if month == 1 and 1 <= day <= 31:
             return True
     else:
-        # Tri-County default: Oct 1 - Jan 24
         if month == 1 and 1 <= day <= 24:
             return True
 
@@ -230,8 +228,6 @@ def simulate():
     base_ga = defaultdict(int)
     base_h2h_pts = defaultdict(int)
 
-    team_opponents = defaultdict(list)
-    team_margins = defaultdict(list)
     team_completed_games = defaultdict(list)
     team_upcoming_games = defaultdict(list)
 
@@ -281,12 +277,6 @@ def simulate():
         base_ga[(cohort, h_can)] += v_g
         base_gf[(cohort, v_can)] += v_g
         base_ga[(cohort, v_can)] += h_g
-
-        margin = max(-MAX_MARGIN_CAP, min(MAX_MARGIN_CAP, float(h_g - v_g)))
-        team_margins[(cohort, h_can)].append(margin)
-        team_margins[(cohort, v_can)].append(-margin)
-        team_opponents[(cohort, h_can)].append(v_can)
-        team_opponents[(cohort, v_can)].append(h_can)
 
         h_res = "W" if h_g > v_g else ("L" if h_g < v_g else "T")
         v_res = "W" if v_g > h_g else ("L" if v_g < h_g else "T")
@@ -350,7 +340,6 @@ def simulate():
             if not is_regular_season_date(date_val, game_league):
                 continue
 
-            # Precise rollover check: Same home, same visitor, scheduled on same day (0) or +1 day later
             sched_d = parse_date_obj(date_val)
             match_key = (cohort, h_can, v_can)
             if sched_d and match_key in completed_matchup_dates:
@@ -383,7 +372,7 @@ def simulate():
                 "location": str(g.get("location") or "Away Arena")
             })
 
-    # 3. Calculate Bayesian Blended Ratings (MHR Prior + GameSheet Likelihood)
+    # 3. Calculate Blended League Last-10 Ratings (70% Last-10 League Games + 30% MHR Prior, ±7 Goal Cap)
     effective_ratings = {}
     actual_ratings = {}
     actual_weights = {}
@@ -392,26 +381,35 @@ def simulate():
         for team_name in master_db[cohort]:
             k = (cohort, team_name)
             r_mhr = get_team_rating(master_db, cohort, team_name)
-            gp = base_gp[k]
-            opps = team_opponents[k]
-            margins = team_margins[k]
 
-            if gp > 0 and len(opps) > 0:
-                opp_ratings = [get_team_rating(master_db, cohort, opp) for opp in opps]
+            # Sort completed league games chronologically (newest last) and take the last 10
+            comp_games = sorted(
+                team_completed_games.get(k, []),
+                key=lambda x: str(x.get("date", ""))
+            )
+            recent_games = comp_games[-LAST_10_GAMES:]
+
+            if recent_games:
+                opp_ratings = [get_team_rating(master_db, cohort, cg["opponent"]) for cg in recent_games]
+                margins = [
+                    max(-MAX_MARGIN_CAP, min(MAX_MARGIN_CAP, float(cg["team_goals"] - cg["opp_goals"])))
+                    for cg in recent_games
+                ]
                 avg_opp_rating = sum(opp_ratings) / len(opp_ratings)
                 avg_margin = sum(margins) / len(margins)
-                r_actual = avg_opp_rating + (avg_margin * MARGIN_TO_RATING_FACTOR)
+                r_last10 = avg_opp_rating + (avg_margin * MARGIN_TO_RATING_FACTOR)
 
-                w_mhr = BAYESIAN_K / (BAYESIAN_K + gp)
-                w_actual = 1.0 - w_mhr
-                r_eff = (w_mhr * r_mhr) + (w_actual * r_actual)
+                # Scale weight smoothly if fewer than 10 league games played so far
+                w_actual = LAST_10_WEIGHT * (len(recent_games) / float(LAST_10_GAMES))
+                w_mhr = 1.0 - w_actual
+                r_eff = (w_mhr * r_mhr) + (w_actual * r_last10)
             else:
-                r_actual = r_mhr
+                r_last10 = r_mhr
                 r_eff = r_mhr
                 w_actual = 0.0
 
             effective_ratings[k] = r_eff
-            actual_ratings[k] = r_actual
+            actual_ratings[k] = r_last10
             actual_weights[k] = w_actual
 
     total_teams_count = len(master_db.get("U11 AA", {})) + len(master_db.get("U14 AA", {}))
@@ -423,11 +421,11 @@ def simulate():
     print(f"Teams with Standings Computed:        {matched_teams_count} / {total_teams_count}")
     print(f"Remaining Games to Simulate:          {len(remaining_games)} ({dropped_duplicates} ghost games purged)")
     print(f"League Cutoffs:                       Tri-County: Jan 24 | Lakeshore: Jan 31 | York-Simcoe: Feb 7")
-    print(f"Engine Calibration:                   Bayesian blend active (MHR prior + GameSheet MOV, K={BAYESIAN_K})")
+    print(f"Engine Calibration:                   Blended Last-{LAST_10_GAMES} ({int(LAST_10_WEIGHT*100)}% L10 / {int((1-LAST_10_WEIGHT)*100)}% MHR, Cap ±{MAX_MARGIN_CAP:.0f})")
     print(f"Kid Hockey Volatility Factor:         Margin delta = {VOLATILITY_FACTOR:.2f} (Upsets enabled)")
     print("=" * 105)
 
-    # Build scheduled matchups using the effective Bayesian rating
+    # Build scheduled matchups using the blended Last-10 effective rating
     scheduled_matchups = []
     for g in remaining_games:
         cohort = g["cohort"]
