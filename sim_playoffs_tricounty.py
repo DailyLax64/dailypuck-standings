@@ -299,14 +299,39 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
         ratings[name] = float(t.get("effective_rating") or t.get("mhr_rating") or 82.0)
         seeds[name] = rank
 
-    # Assign teams to Tri-County Groups A, B, C based on seed
-    pool_map = {}
+    # Assign teams to Tri-County Groups A, B, C using the SAME pool_probs logic as index.html
+    # while respecting exact pool capacities (5/5/5 for U11 AA; 5/4/4 for U14 AA)
+    pool_capacities = {g: len(s_list) for g, s_list in TRI_COUNTY_POOLS[cohort].items()}
+    pool_map = {g: [] for g in TRI_COUNTY_POOLS[cohort]}
     team_to_pool = {}
-    for group_name, seed_list in TRI_COUNTY_POOLS[cohort].items():
-        members = [t["team_name"] for t in sorted_teams if seeds[t["team_name"]] in seed_list]
-        pool_map[group_name] = members
-        for m in members:
-            team_to_pool[m] = group_name
+
+    # Build list of (probability, team_name, pool_name) sorted highest probability first
+    candidates = []
+    for t in sorted_teams:
+        name = t["team_name"]
+        probs = t.get("pool_probs", {})
+        for g_name in TRI_COUNTY_POOLS[cohort]:
+            candidates.append((float(probs.get(g_name, 0.0)), name, g_name))
+
+    candidates.sort(key=lambda x: x[0], reverse=True)
+
+    # First pass: assign each team to its highest-probability pool that still has room
+    for prob, name, g_name in candidates:
+        if name in team_to_pool:
+            continue
+        if len(pool_map[g_name]) < pool_capacities[g_name]:
+            pool_map[g_name].append(name)
+            team_to_pool[name] = g_name
+
+    # Safety fallback: if any team remains unassigned, place into first pool with space
+    for t in sorted_teams:
+        name = t["team_name"]
+        if name not in team_to_pool:
+            for g_name, cap in pool_capacities.items():
+                if len(pool_map[g_name]) < cap:
+                    pool_map[g_name].append(name)
+                    team_to_pool[name] = g_name
+                    break
 
     # Check if we are in Live Mode (games exist after Jan 24)
     live_completed = get_live_playoff_games(cohort, omha_games, resolver)
