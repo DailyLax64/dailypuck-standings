@@ -285,11 +285,10 @@ def get_live_playoff_games(cohort, omha_games, resolver):
 # 4. MAIN MONTE CARLO ENGINE
 # ==============================================================================
 def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
-    # Sort by projected regular-season points (matches simulate_season.py output)
+    # Match index.html renderPoolCards() EXACTLY: sort by proj_finish ascending
     sorted_teams = sorted(
         teams_data,
-        key=lambda x: (x.get("proj_pts_avg", 0.0), -x.get("proj_finish", 99.0)),
-        reverse=True
+        key=lambda x: (x.get("proj_finish", 99.0), -x.get("proj_pts_avg", 0.0))
     )
 
     ratings = {}
@@ -299,39 +298,17 @@ def run_cohort_simulation(cohort, teams_data, omha_games, resolver):
         ratings[name] = float(t.get("effective_rating") or t.get("mhr_rating") or 82.0)
         seeds[name] = rank
 
-    # Assign teams to Tri-County Groups A, B, C using the SAME pool_probs logic as index.html
-    # while respecting exact pool capacities (5/5/5 for U11 AA; 5/4/4 for U14 AA)
-    pool_capacities = {g: len(s_list) for g, s_list in TRI_COUNTY_POOLS[cohort].items()}
-    pool_map = {g: [] for g in TRI_COUNTY_POOLS[cohort]}
+    # Exact same seed-to-pool mapping as POOL_DEFINITIONS in index.html
+    pool_map = {}
     team_to_pool = {}
-
-    # Build list of (probability, team_name, pool_name) sorted highest probability first
-    candidates = []
-    for t in sorted_teams:
-        name = t["team_name"]
-        probs = t.get("pool_probs", {})
-        for g_name in TRI_COUNTY_POOLS[cohort]:
-            candidates.append((float(probs.get(g_name, 0.0)), name, g_name))
-
-    candidates.sort(key=lambda x: x[0], reverse=True)
-
-    # First pass: assign each team to its highest-probability pool that still has room
-    for prob, name, g_name in candidates:
-        if name in team_to_pool:
-            continue
-        if len(pool_map[g_name]) < pool_capacities[g_name]:
-            pool_map[g_name].append(name)
-            team_to_pool[name] = g_name
-
-    # Safety fallback: if any team remains unassigned, place into first pool with space
-    for t in sorted_teams:
-        name = t["team_name"]
-        if name not in team_to_pool:
-            for g_name, cap in pool_capacities.items():
-                if len(pool_map[g_name]) < cap:
-                    pool_map[g_name].append(name)
-                    team_to_pool[name] = g_name
-                    break
+    for group_name, seed_list in TRI_COUNTY_POOLS[cohort].items():
+        members = []
+        for s in seed_list:
+            if 1 <= s <= len(sorted_teams):
+                team_name = sorted_teams[s - 1]["team_name"]
+                members.append(team_name)
+                team_to_pool[team_name] = group_name
+        pool_map[group_name] = members
 
     # Check if we are in Live Mode (games exist after Jan 24)
     live_completed = get_live_playoff_games(cohort, omha_games, resolver)
