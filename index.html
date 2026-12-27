@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VSN4PXL5FZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-VSN4PXL5FZ');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Daily Puck Standings | OMHA Analytics & Playoff Projections</title>
@@ -254,7 +263,7 @@
 
     <!-- Global Layout Footer -->
     <footer class="bg-white text-center py-4 text-[10px] sm:text-xs font-mono text-slate-500 border-t border-teal-200 mt-auto uppercase tracking-wider">
-        &copy; 2026 Daily Puck Standings & Analytics &bull; Connected to OMHA GameSheet & Team Webcals
+        © 2026 Daily Puck Standings & Analytics • Connected to OMHA GameSheet & Team Webcals
     </footer>
 
     <!-- JavaScript Application Logic -->
@@ -638,7 +647,7 @@
 
                 let poolOddsStr = "";
                 if (t.pool_probs) {
-                    poolOddsStr = Object.entries(t.pool_probs).map(([k, v]) => `${k.replace('Group ', 'G').replace('Pool ', 'P')}: ${v.toFixed(0)}%`).join(' &bull; ');
+                    poolOddsStr = Object.entries(t.pool_probs).map(([k, v]) => `${k.replace('Group ', 'G').replace('Pool ', 'P')}: ${v.toFixed(0)}%`).join(' • ');
                 }
 
                 const top4Cell = isYorkSimcoe ? `<td class="py-3 px-3 text-center font-mono font-bold text-slate-800">${t.prob_top4_pct.toFixed(1)}%</td>` : '';
@@ -780,7 +789,7 @@
             if (poolSummaryEl) {
                 const leaguePools = POOL_DEFINITIONS[currentLeague]?.[currentCohort] || {};
                 const parts = Object.entries(leaguePools).map(([pName, pData]) => `<strong>${pName}:</strong> Ranks ${pData.seeds.join(', ')}`);
-                poolSummaryEl.innerHTML = `<span class="text-teal-900 font-bold uppercase tracking-wider text-[11px]">Pool Placement by Rank:</span> ${parts.join(' &nbsp; &bull; &nbsp; ')}`;
+                poolSummaryEl.innerHTML = `<span class="text-teal-900 font-bold uppercase tracking-wider text-[11px]">Pool Placement by Rank:</span> ${parts.join('   •   ')}`;
             }
         }
 
