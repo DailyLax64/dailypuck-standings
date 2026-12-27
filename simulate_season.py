@@ -41,10 +41,9 @@ TRI_COUNTY_POOLS = {
 }
 
 YORK_SIMCOE_POOLS = {
-    "Pool A": {1, 11, 12},
-    "Pool B": {2, 9, 10},
-    "Pool C": {3, 7, 8},
-    "Pool D": {4, 5, 6}
+    "Pool A": {1, 6, 7, 12},
+    "Pool B": {2, 5, 8, 11},
+    "Pool C": {3, 4, 9, 10}
 }
 
 LAKESHORE_POOLS = {
@@ -82,7 +81,7 @@ def is_regular_season_date(date_str, league=None):
     """Returns True if the date falls within the league's regular season window:
     - Tri-County: Oct 1 - Jan 24 inclusive
     - Lakeshore: Oct 1 - Jan 31 inclusive
-    - York-Simcoe: Oct 1 - Feb 7 inclusive
+    - York-Simcoe: Oct 1 - Feb 9 inclusive
     """
     d = parse_date_obj(date_str)
     if not d:
@@ -99,7 +98,7 @@ def is_regular_season_date(date_str, league=None):
     if "york" in l or "simcoe" in l:
         if month == 1:
             return True
-        if month == 2 and 1 <= day <= 7:
+        if month == 2 and 1 <= day <= 9:
             return True
     elif "lake" in l:
         if month == 1 and 1 <= day <= 31:
@@ -420,7 +419,7 @@ def simulate():
     print(f"GameSheet Matches Processed:          {valid_final_games}")
     print(f"Teams with Standings Computed:        {matched_teams_count} / {total_teams_count}")
     print(f"Remaining Games to Simulate:          {len(remaining_games)} ({dropped_duplicates} ghost games purged)")
-    print(f"League Cutoffs:                       Tri-County: Jan 24 | Lakeshore: Jan 31 | York-Simcoe: Feb 7")
+    print(f"League Cutoffs:                       Tri-County: Jan 24 | Lakeshore: Jan 31 | York-Simcoe: Feb 9")
     print(f"Engine Calibration:                   Blended Last-{LAST_10_GAMES} ({int(LAST_10_WEIGHT*100)}% L10 / {int((1-LAST_10_WEIGHT)*100)}% MHR, Cap ±{MAX_MARGIN_CAP:.0f})")
     print(f"Kid Hockey Volatility Factor:         Margin delta = {VOLATILITY_FACTOR:.2f} (Upsets enabled)")
     print("=" * 105)
