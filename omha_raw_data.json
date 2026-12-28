@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:01:38.736489+00:00",
+  "generated_at": "2026-12-28T19:43:06.920119+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -6132,6 +6132,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3264052",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Jan 3, 2027",
+      "time": "5:00 PM",
+      "status": "scheduled",
+      "location": "Fleming (Fleming)",
+      "home_id": "534710",
+      "home_name": "West Niagara Flying Aces",
+      "home_goals": null,
+      "visitor_id": "534746",
+      "visitor_name": "Glancaster Bombers",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3264006",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Jan 3, 2027",
+      "time": "5:45 PM",
+      "status": "scheduled",
+      "location": "Port Dover (Port Dover)",
+      "home_id": "537289",
+      "home_name": "Norfolk Knights",
+      "home_goals": null,
+      "visitor_id": "534702",
+      "visitor_name": "Guelph Gryphons",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -9764,6 +9796,54 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3264037",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Jan 3, 2027",
+      "time": "5:00 PM",
+      "status": "scheduled",
+      "location": "Stouffville (Pad A)",
+      "home_id": "534101",
+      "home_name": "Stouffville Clippers U14 AA",
+      "home_goals": null,
+      "visitor_id": "534100",
+      "visitor_name": "Newmarket Renegades U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3264038",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Jan 3, 2027",
+      "time": "5:15 PM",
+      "status": "scheduled",
+      "location": "Georgina Sutton (Georgina Sutton)",
+      "home_id": "534148",
+      "home_name": "Upper York Admirals U14 AA",
+      "home_goals": null,
+      "visitor_id": "534182",
+      "visitor_name": "Markham Waxers U14 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3264031",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U11 AA",
+      "date": "Jan 3, 2027",
+      "time": "7:15 PM",
+      "status": "scheduled",
+      "location": "Innisfil Rec (Red)",
+      "home_id": "534137",
+      "home_name": "South Simcoe Storm U11 AA",
+      "home_goals": null,
+      "visitor_id": "534092",
+      "visitor_name": "Stouffville Clippers U11 AA",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032658",
       "league": "Lakeshore",
       "league_id": "15493",
@@ -13137,6 +13217,38 @@
       "home_goals": null,
       "visitor_id": "534526",
       "visitor_name": "NORTH DURHAM AA U14",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3263969",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U11 AA",
+      "date": "Jan 3, 2027",
+      "time": "6:15 PM",
+      "status": "scheduled",
+      "location": "Scugog (2)",
+      "home_id": "534498",
+      "home_name": "NORTH DURHAM AA U11",
+      "home_goals": null,
+      "visitor_id": "534519",
+      "visitor_name": "AJAX-PICKERING AA U11",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3263995",
+      "league": "Lakeshore",
+      "league_id": "15493",
+      "cohort": "U14 AA",
+      "date": "Jan 3, 2027",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Rickard (Toyota)",
+      "home_id": "534527",
+      "home_name": "CLARINGTON AA U14",
+      "home_goals": null,
+      "visitor_id": "534524",
+      "visitor_name": "OSHAWA AA U14",
       "visitor_goals": null
     }
   ]
