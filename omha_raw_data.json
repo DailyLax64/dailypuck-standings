@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:01:19.576671+00:00",
+  "generated_at": "2026-12-29T16:56:33.009827+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -6164,6 +6164,38 @@
       "visitor_goals": null
     },
     {
+      "game_id": "3267663",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Jan 4, 2027",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "WERC (1)",
+      "home_id": "537298",
+      "home_name": "Guelph Gryphons",
+      "home_goals": null,
+      "visitor_id": "537297",
+      "visitor_name": "Centre Wellington Fusion",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3267681",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U11 AA",
+      "date": "Jan 4, 2027",
+      "time": "7:45 PM",
+      "status": "scheduled",
+      "location": "MSC (D)",
+      "home_id": "534777",
+      "home_name": "Milton Winterhawks",
+      "home_goals": null,
+      "visitor_id": "537289",
+      "visitor_name": "Norfolk Knights",
+      "visitor_goals": null
+    },
+    {
       "game_id": "3032678",
       "league": "York-Simcoe",
       "league_id": "15489",
@@ -9841,6 +9873,22 @@
       "home_goals": null,
       "visitor_id": "534092",
       "visitor_name": "Stouffville Clippers U11 AA",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3267660",
+      "league": "York-Simcoe",
+      "league_id": "15489",
+      "cohort": "U14 AA",
+      "date": "Jan 4, 2027",
+      "time": "6:00 PM",
+      "status": "scheduled",
+      "location": "Aurora Rec Complex (Toyota)",
+      "home_id": "534102",
+      "home_name": "Aurora Tigers U14 AA",
+      "home_goals": null,
+      "visitor_id": "534103",
+      "visitor_name": "TNT Tornados U14 AA",
       "visitor_goals": null
     },
     {
