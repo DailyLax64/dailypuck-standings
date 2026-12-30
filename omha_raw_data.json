@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:56:33.009827+00:00",
+  "generated_at": "2026-12-30T04:01:36.874317+00:00",
   "standings": [
     {
       "league": "Tri-County",
@@ -6193,6 +6193,38 @@
       "home_goals": null,
       "visitor_id": "537289",
       "visitor_name": "Norfolk Knights",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3269366",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Jan 5, 2027",
+      "time": "7:00 PM",
+      "status": "scheduled",
+      "location": "Gale (4 - Centennial)",
+      "home_id": "534797",
+      "home_name": "Niagara Falls Canucks",
+      "home_goals": null,
+      "visitor_id": "537295",
+      "visitor_name": "Oakville Rangers",
+      "visitor_goals": null
+    },
+    {
+      "game_id": "3269367",
+      "league": "Tri-County",
+      "league_id": "15497",
+      "cohort": "U14 AA",
+      "date": "Jan 5, 2027",
+      "time": "7:30 PM",
+      "status": "scheduled",
+      "location": "Harry Howell (B)",
+      "home_id": "534744",
+      "home_name": "Flamborough Sabres",
+      "home_goals": null,
+      "visitor_id": "534740",
+      "visitor_name": "Halton Hills Thunder",
       "visitor_goals": null
     },
     {
