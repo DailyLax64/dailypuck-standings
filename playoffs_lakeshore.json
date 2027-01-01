@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:01:52.995098+00:00",
+  "generated_at": "2027-01-01T17:05:22.314293+00:00",
   "league": "Lakeshore",
   "simulations_count": 25000,
   "regular_season_cutoff": "2027-01-31",
@@ -41,10 +41,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 17.2,
           "proj_pool_fin": 1.7,
-          "advance_to_knockout_pct": 80.8,
-          "reach_finals_pct": 46.8,
-          "omha_champs_pct": 46.8,
-          "win_title_pct": 27.6
+          "advance_to_knockout_pct": 80.9,
+          "reach_finals_pct": 47.1,
+          "omha_champs_pct": 47.1,
+          "win_title_pct": 27.8
         },
         {
           "team_name": "WHITBY AA U11",
@@ -61,8 +61,8 @@
           "proj_pool_pts": 16.0,
           "proj_pool_fin": 2.0,
           "advance_to_knockout_pct": 72.6,
-          "reach_finals_pct": 42.1,
-          "omha_champs_pct": 42.1,
+          "reach_finals_pct": 42.4,
+          "omha_champs_pct": 42.4,
           "win_title_pct": 23.8
         },
         {
@@ -79,10 +79,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 15.7,
           "proj_pool_fin": 2.0,
-          "advance_to_knockout_pct": 70.9,
-          "reach_finals_pct": 39.9,
-          "omha_champs_pct": 39.9,
-          "win_title_pct": 21.4
+          "advance_to_knockout_pct": 70.7,
+          "reach_finals_pct": 40.2,
+          "omha_champs_pct": 40.2,
+          "win_title_pct": 21.5
         },
         {
           "team_name": "NORTH DURHAM AA U11",
@@ -98,10 +98,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 16.3,
           "proj_pool_fin": 2.0,
-          "advance_to_knockout_pct": 73.1,
-          "reach_finals_pct": 38.2,
-          "omha_champs_pct": 38.2,
-          "win_title_pct": 17.7
+          "advance_to_knockout_pct": 73.0,
+          "reach_finals_pct": 37.3,
+          "omha_champs_pct": 37.3,
+          "win_title_pct": 17.4
         },
         {
           "team_name": "PETERBOROUGH AA U11",
@@ -117,9 +117,9 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 12.8,
           "proj_pool_fin": 2.8,
-          "advance_to_knockout_pct": 37.1,
-          "reach_finals_pct": 14.4,
-          "omha_champs_pct": 14.4,
+          "advance_to_knockout_pct": 37.7,
+          "reach_finals_pct": 14.5,
+          "omha_champs_pct": 14.5,
           "win_title_pct": 4.8
         },
         {
@@ -134,12 +134,12 @@
           "current_t": 0,
           "current_pts": 0,
           "pt_pct": 0.0,
-          "proj_pool_pts": 13.2,
+          "proj_pool_pts": 13.1,
           "proj_pool_fin": 2.8,
           "advance_to_knockout_pct": 35.4,
-          "reach_finals_pct": 11.5,
-          "omha_champs_pct": 11.5,
-          "win_title_pct": 3.2
+          "reach_finals_pct": 11.7,
+          "omha_champs_pct": 11.7,
+          "win_title_pct": 3.3
         },
         {
           "team_name": "KINGSTON AREA AA U11",
@@ -155,10 +155,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 10.6,
           "proj_pool_fin": 3.4,
-          "advance_to_knockout_pct": 19.0,
-          "reach_finals_pct": 5.2,
-          "omha_champs_pct": 5.2,
-          "win_title_pct": 1.2
+          "advance_to_knockout_pct": 18.7,
+          "reach_finals_pct": 5.1,
+          "omha_champs_pct": 5.1,
+          "win_title_pct": 1.1
         },
         {
           "team_name": "QUINTE WEST AA U11",
@@ -174,10 +174,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 9.9,
           "proj_pool_fin": 3.6,
-          "advance_to_knockout_pct": 10.6,
+          "advance_to_knockout_pct": 10.7,
           "reach_finals_pct": 1.7,
           "omha_champs_pct": 1.7,
-          "win_title_pct": 0.2
+          "win_title_pct": 0.3
         },
         {
           "team_name": "CLARINGTON AA U11",
@@ -191,7 +191,7 @@
           "current_t": 0,
           "current_pts": 0,
           "pt_pct": 0.0,
-          "proj_pool_pts": 4.0,
+          "proj_pool_pts": 3.9,
           "proj_pool_fin": 4.8,
           "advance_to_knockout_pct": 0.4,
           "reach_finals_pct": 0.0,
@@ -212,7 +212,7 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 2.6,
           "proj_pool_fin": 4.9,
-          "advance_to_knockout_pct": 0.1,
+          "advance_to_knockout_pct": 0.0,
           "reach_finals_pct": 0.0,
           "omha_champs_pct": 0.0,
           "win_title_pct": 0.0
@@ -227,14 +227,14 @@
               "name": "BELLEVILLE AA U11",
               "seed": 1,
               "pool": "Pool A",
-              "adv_pct": 54.5,
+              "adv_pct": 53.8,
               "wins": 0
             },
             "team2": {
               "name": "OSHAWA AA U11",
               "seed": 3,
               "pool": "Pool B",
-              "adv_pct": 45.5,
+              "adv_pct": 46.2,
               "wins": 0
             }
           },
@@ -245,14 +245,14 @@
               "name": "WHITBY AA U11",
               "seed": 2,
               "pool": "Pool B",
-              "adv_pct": 58.3,
+              "adv_pct": 56.8,
               "wins": 0
             },
             "team2": {
               "name": "NORTH DURHAM AA U11",
               "seed": 4,
               "pool": "Pool A",
-              "adv_pct": 41.7,
+              "adv_pct": 43.2,
               "wins": 0
             }
           }
@@ -264,14 +264,14 @@
             "name": "BELLEVILLE AA U11",
             "seed": 1,
             "pool": "Pool A",
-            "adv_pct": 52.7,
+            "adv_pct": 53.5,
             "wins": 0
           },
           "team2": {
             "name": "WHITBY AA U11",
             "seed": 2,
             "pool": "Pool B",
-            "adv_pct": 47.3,
+            "adv_pct": 46.5,
             "wins": 0
           }
         }
@@ -513,10 +513,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 16.1,
           "proj_pool_fin": 1.8,
-          "advance_to_knockout_pct": 78.6,
-          "reach_finals_pct": 50.9,
-          "omha_champs_pct": 50.9,
-          "win_title_pct": 32.5
+          "advance_to_knockout_pct": 78.9,
+          "reach_finals_pct": 51.0,
+          "omha_champs_pct": 51.0,
+          "win_title_pct": 32.4
         },
         {
           "team_name": "KINGSTON AREA AA U14",
@@ -532,10 +532,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 15.5,
           "proj_pool_fin": 1.9,
-          "advance_to_knockout_pct": 74.6,
-          "reach_finals_pct": 45.0,
-          "omha_champs_pct": 45.0,
-          "win_title_pct": 27.2
+          "advance_to_knockout_pct": 74.4,
+          "reach_finals_pct": 44.9,
+          "omha_champs_pct": 44.9,
+          "win_title_pct": 27.1
         },
         {
           "team_name": "PETERBOROUGH AA U14",
@@ -551,10 +551,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 14.0,
           "proj_pool_fin": 2.3,
-          "advance_to_knockout_pct": 60.2,
-          "reach_finals_pct": 31.1,
-          "omha_champs_pct": 31.1,
-          "win_title_pct": 13.6
+          "advance_to_knockout_pct": 60.1,
+          "reach_finals_pct": 31.2,
+          "omha_champs_pct": 31.2,
+          "win_title_pct": 14.1
         },
         {
           "team_name": "CLARINGTON AA U14",
@@ -568,11 +568,11 @@
           "current_t": 0,
           "current_pts": 0,
           "pt_pct": 0.0,
-          "proj_pool_pts": 13.9,
-          "proj_pool_fin": 2.4,
-          "advance_to_knockout_pct": 59.6,
-          "reach_finals_pct": 29.7,
-          "omha_champs_pct": 29.7,
+          "proj_pool_pts": 14.0,
+          "proj_pool_fin": 2.3,
+          "advance_to_knockout_pct": 60.0,
+          "reach_finals_pct": 30.4,
+          "omha_champs_pct": 30.4,
           "win_title_pct": 13.6
         },
         {
@@ -589,10 +589,10 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 12.2,
           "proj_pool_fin": 2.9,
-          "advance_to_knockout_pct": 39.6,
-          "reach_finals_pct": 16.6,
-          "omha_champs_pct": 16.6,
-          "win_title_pct": 6.0
+          "advance_to_knockout_pct": 39.5,
+          "reach_finals_pct": 16.2,
+          "omha_champs_pct": 16.2,
+          "win_title_pct": 5.8
         },
         {
           "team_name": "BELLEVILLE AA U14",
@@ -606,11 +606,11 @@
           "current_t": 0,
           "current_pts": 0,
           "pt_pct": 0.0,
-          "proj_pool_pts": 11.8,
+          "proj_pool_pts": 11.7,
           "proj_pool_fin": 3.0,
-          "advance_to_knockout_pct": 35.9,
-          "reach_finals_pct": 13.9,
-          "omha_champs_pct": 13.9,
+          "advance_to_knockout_pct": 35.4,
+          "reach_finals_pct": 13.5,
+          "omha_champs_pct": 13.5,
           "win_title_pct": 4.3
         },
         {
@@ -627,9 +627,9 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 10.0,
           "proj_pool_fin": 3.5,
-          "advance_to_knockout_pct": 20.9,
-          "reach_finals_pct": 6.0,
-          "omha_champs_pct": 6.0,
+          "advance_to_knockout_pct": 20.8,
+          "reach_finals_pct": 6.2,
+          "omha_champs_pct": 6.2,
           "win_title_pct": 1.6
         },
         {
@@ -644,12 +644,12 @@
           "current_t": 0,
           "current_pts": 0,
           "pt_pct": 0.0,
-          "proj_pool_pts": 8.5,
-          "proj_pool_fin": 4.0,
-          "advance_to_knockout_pct": 11.4,
-          "reach_finals_pct": 2.7,
-          "omha_champs_pct": 2.7,
-          "win_title_pct": 0.5
+          "proj_pool_pts": 8.6,
+          "proj_pool_fin": 3.9,
+          "advance_to_knockout_pct": 11.8,
+          "reach_finals_pct": 2.8,
+          "omha_champs_pct": 2.8,
+          "win_title_pct": 0.6
         },
         {
           "team_name": "NORTH DURHAM AA U14",
@@ -664,11 +664,11 @@
           "current_pts": 0,
           "pt_pct": 0.0,
           "proj_pool_pts": 8.1,
-          "proj_pool_fin": 4.0,
-          "advance_to_knockout_pct": 10.3,
+          "proj_pool_fin": 4.1,
+          "advance_to_knockout_pct": 9.7,
           "reach_finals_pct": 2.2,
           "omha_champs_pct": 2.2,
-          "win_title_pct": 0.3
+          "win_title_pct": 0.4
         },
         {
           "team_name": "WHITBY AA U14",
@@ -684,7 +684,7 @@
           "pt_pct": 0.0,
           "proj_pool_pts": 7.8,
           "proj_pool_fin": 4.2,
-          "advance_to_knockout_pct": 9.0,
+          "advance_to_knockout_pct": 9.3,
           "reach_finals_pct": 1.8,
           "omha_champs_pct": 1.8,
           "win_title_pct": 0.3
@@ -699,14 +699,14 @@
               "name": "KINGSTON AREA AA U14",
               "seed": 1,
               "pool": "Pool A",
-              "adv_pct": 60.2,
+              "adv_pct": 59.3,
               "wins": 0
             },
             "team2": {
               "name": "PETERBOROUGH AA U14",
               "seed": 5,
               "pool": "Pool B",
-              "adv_pct": 39.8,
+              "adv_pct": 40.7,
               "wins": 0
             }
           },
@@ -717,14 +717,14 @@
               "name": "OSHAWA AA U14",
               "seed": 2,
               "pool": "Pool B",
-              "adv_pct": 63.4,
+              "adv_pct": 64.2,
               "wins": 0
             },
             "team2": {
               "name": "CLARINGTON AA U14",
               "seed": 4,
               "pool": "Pool A",
-              "adv_pct": 36.6,
+              "adv_pct": 35.8,
               "wins": 0
             }
           }
@@ -736,14 +736,14 @@
             "name": "KINGSTON AREA AA U14",
             "seed": 1,
             "pool": "Pool A",
-            "adv_pct": 49.4,
+            "adv_pct": 48.9,
             "wins": 0
           },
           "team2": {
             "name": "OSHAWA AA U14",
             "seed": 2,
             "pool": "Pool B",
-            "adv_pct": 50.6,
+            "adv_pct": 51.1,
             "wins": 0
           }
         }
